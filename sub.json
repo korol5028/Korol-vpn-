@@ -1988,6 +1988,39 @@
         "settings": {
           "vnext": [
             {
+              "address": "176.108.240.151",
+              "port": 9871,
+              "users": [
+                {
+                  "id": "5dd0841a-7668-4e0a-a46e-1151032f4ae6",
+                  "encryption": "none"
+                }
+              ]
+            }
+          ]
+        },
+        "streamSettings": {
+          "network": "grpc",
+          "security": "reality",
+          "realitySettings": {
+            "serverName": "lamoda.ru",
+            "fingerprint": "qq",
+            "publicKey": "Dfgu8Ey0M8Hz4gXGZAwQ3H9jLt2HByVsjAOTWiuKDB0",
+            "shortId": "aa",
+            "spiderX": ""
+          },
+          "grpcSettings": {
+            "serviceName": "grpc-tunnel",
+            "multiMode": true
+          }
+        },
+        "tag": "srv-75"
+      },
+      {
+        "protocol": "vless",
+        "settings": {
+          "vnext": [
+            {
               "address": "95.143.190.197",
               "port": 3443,
               "users": [
@@ -2011,7 +2044,7 @@
             "spiderX": "/"
           }
         },
-        "tag": "srv-75"
+        "tag": "srv-76"
       },
       {
         "protocol": "vless",
@@ -2045,7 +2078,7 @@
             "mode": "auto"
           }
         },
-        "tag": "srv-76"
+        "tag": "srv-77"
       },
       {
         "protocol": "vless",
@@ -2075,7 +2108,7 @@
             "spiderX": "/"
           }
         },
-        "tag": "srv-77"
+        "tag": "srv-78"
       },
       {
         "protocol": "vless",
@@ -2109,7 +2142,7 @@
             "mode": "auto"
           }
         },
-        "tag": "srv-78"
+        "tag": "srv-79"
       },
       {
         "protocol": "vless",
@@ -2139,7 +2172,7 @@
             "spiderX": ""
           }
         },
-        "tag": "srv-79"
+        "tag": "srv-80"
       },
       {
         "protocol": "vless",
@@ -2169,7 +2202,7 @@
             "spiderX": ""
           }
         },
-        "tag": "srv-80"
+        "tag": "srv-81"
       },
       {
         "protocol": "vless",
@@ -2201,7 +2234,7 @@
             "serviceName": "telemetry.v1.IngestService/StreamEvents"
           }
         },
-        "tag": "srv-81"
+        "tag": "srv-82"
       },
       {
         "protocol": "trojan",
@@ -2225,7 +2258,7 @@
             "spiderX": ""
           }
         },
-        "tag": "srv-82"
+        "tag": "srv-83"
       },
       {
         "protocol": "vless",
@@ -2257,7 +2290,7 @@
             "serviceName": "3ed14bc3ade6"
           }
         },
-        "tag": "srv-83"
+        "tag": "srv-84"
       },
       {
         "protocol": "vless",
@@ -2288,7 +2321,7 @@
             ]
           }
         },
-        "tag": "srv-84"
+        "tag": "srv-85"
       },
       {
         "protocol": "vless",
@@ -2318,7 +2351,7 @@
             "spiderX": "/"
           }
         },
-        "tag": "srv-85"
+        "tag": "srv-86"
       },
       {
         "protocol": "vless",
@@ -2348,7 +2381,7 @@
             "spiderX": ""
           }
         },
-        "tag": "srv-86"
+        "tag": "srv-87"
       },
       {
         "protocol": "vless",
@@ -2378,7 +2411,7 @@
             "spiderX": ""
           }
         },
-        "tag": "srv-87"
+        "tag": "srv-88"
       },
       {
         "protocol": "vless",
@@ -2408,7 +2441,7 @@
             "spiderX": ""
           }
         },
-        "tag": "srv-88"
+        "tag": "srv-89"
       },
       {
         "protocol": "vless",
@@ -2438,7 +2471,7 @@
             "spiderX": ""
           }
         },
-        "tag": "srv-89"
+        "tag": "srv-90"
       },
       {
         "protocol": "vless",
@@ -2463,36 +2496,6 @@
           "tlsSettings": {
             "serverName": "figuno.karzino-connected.com",
             "fingerprint": "firefox"
-          }
-        },
-        "tag": "srv-90"
-      },
-      {
-        "protocol": "vless",
-        "settings": {
-          "vnext": [
-            {
-              "address": "90.156.218.126",
-              "port": 17109,
-              "users": [
-                {
-                  "id": "80bed87c-a7bb-402f-a278-79b656ef42d2",
-                  "encryption": "none",
-                  "flow": "xtls-rprx-vision"
-                }
-              ]
-            }
-          ]
-        },
-        "streamSettings": {
-          "network": "tcp",
-          "security": "reality",
-          "realitySettings": {
-            "serverName": "il.chick-chirik.com",
-            "fingerprint": "firefox",
-            "publicKey": "MuM-561LS982i10yHWrEFgsKZiackG-saxV_6VKYRgA",
-            "shortId": "4623bc9c878dcd5b",
-            "spiderX": ""
           }
         },
         "tag": "srv-91"
@@ -6210,6 +6213,39 @@
         "settings": {
           "vnext": [
             {
+              "address": "176.108.240.151",
+              "port": 9871,
+              "users": [
+                {
+                  "id": "5dd0841a-7668-4e0a-a46e-1151032f4ae6",
+                  "encryption": "none"
+                }
+              ]
+            }
+          ]
+        },
+        "streamSettings": {
+          "network": "grpc",
+          "security": "reality",
+          "realitySettings": {
+            "serverName": "lamoda.ru",
+            "fingerprint": "qq",
+            "publicKey": "Dfgu8Ey0M8Hz4gXGZAwQ3H9jLt2HByVsjAOTWiuKDB0",
+            "shortId": "aa",
+            "spiderX": ""
+          },
+          "grpcSettings": {
+            "serviceName": "grpc-tunnel",
+            "multiMode": true
+          }
+        },
+        "tag": "srv-75"
+      },
+      {
+        "protocol": "vless",
+        "settings": {
+          "vnext": [
+            {
               "address": "95.143.190.197",
               "port": 3443,
               "users": [
@@ -6233,7 +6269,7 @@
             "spiderX": "/"
           }
         },
-        "tag": "srv-75"
+        "tag": "srv-76"
       },
       {
         "protocol": "vless",
@@ -6267,7 +6303,7 @@
             "mode": "auto"
           }
         },
-        "tag": "srv-76"
+        "tag": "srv-77"
       },
       {
         "protocol": "vless",
@@ -6297,7 +6333,7 @@
             "spiderX": "/"
           }
         },
-        "tag": "srv-77"
+        "tag": "srv-78"
       },
       {
         "protocol": "vless",
@@ -6331,7 +6367,7 @@
             "mode": "auto"
           }
         },
-        "tag": "srv-78"
+        "tag": "srv-79"
       },
       {
         "protocol": "vless",
@@ -6361,7 +6397,7 @@
             "spiderX": ""
           }
         },
-        "tag": "srv-79"
+        "tag": "srv-80"
       },
       {
         "protocol": "vless",
@@ -6391,7 +6427,7 @@
             "spiderX": ""
           }
         },
-        "tag": "srv-80"
+        "tag": "srv-81"
       },
       {
         "protocol": "vless",
@@ -6423,7 +6459,7 @@
             "serviceName": "telemetry.v1.IngestService/StreamEvents"
           }
         },
-        "tag": "srv-81"
+        "tag": "srv-82"
       },
       {
         "protocol": "trojan",
@@ -6447,7 +6483,7 @@
             "spiderX": ""
           }
         },
-        "tag": "srv-82"
+        "tag": "srv-83"
       },
       {
         "protocol": "vless",
@@ -6479,7 +6515,7 @@
             "serviceName": "3ed14bc3ade6"
           }
         },
-        "tag": "srv-83"
+        "tag": "srv-84"
       },
       {
         "protocol": "vless",
@@ -6510,7 +6546,7 @@
             ]
           }
         },
-        "tag": "srv-84"
+        "tag": "srv-85"
       },
       {
         "protocol": "vless",
@@ -6540,7 +6576,7 @@
             "spiderX": "/"
           }
         },
-        "tag": "srv-85"
+        "tag": "srv-86"
       },
       {
         "protocol": "vless",
@@ -6570,7 +6606,7 @@
             "spiderX": ""
           }
         },
-        "tag": "srv-86"
+        "tag": "srv-87"
       },
       {
         "protocol": "vless",
@@ -6600,7 +6636,7 @@
             "spiderX": ""
           }
         },
-        "tag": "srv-87"
+        "tag": "srv-88"
       },
       {
         "protocol": "vless",
@@ -6630,7 +6666,7 @@
             "spiderX": ""
           }
         },
-        "tag": "srv-88"
+        "tag": "srv-89"
       },
       {
         "protocol": "vless",
@@ -6660,7 +6696,7 @@
             "spiderX": ""
           }
         },
-        "tag": "srv-89"
+        "tag": "srv-90"
       },
       {
         "protocol": "vless",
@@ -6685,36 +6721,6 @@
           "tlsSettings": {
             "serverName": "figuno.karzino-connected.com",
             "fingerprint": "firefox"
-          }
-        },
-        "tag": "srv-90"
-      },
-      {
-        "protocol": "vless",
-        "settings": {
-          "vnext": [
-            {
-              "address": "90.156.218.126",
-              "port": 17109,
-              "users": [
-                {
-                  "id": "80bed87c-a7bb-402f-a278-79b656ef42d2",
-                  "encryption": "none",
-                  "flow": "xtls-rprx-vision"
-                }
-              ]
-            }
-          ]
-        },
-        "streamSettings": {
-          "network": "tcp",
-          "security": "reality",
-          "realitySettings": {
-            "serverName": "il.chick-chirik.com",
-            "fingerprint": "firefox",
-            "publicKey": "MuM-561LS982i10yHWrEFgsKZiackG-saxV_6VKYRgA",
-            "shortId": "4623bc9c878dcd5b",
-            "spiderX": ""
           }
         },
         "tag": "srv-91"
@@ -10432,6 +10438,39 @@
         "settings": {
           "vnext": [
             {
+              "address": "176.108.240.151",
+              "port": 9871,
+              "users": [
+                {
+                  "id": "5dd0841a-7668-4e0a-a46e-1151032f4ae6",
+                  "encryption": "none"
+                }
+              ]
+            }
+          ]
+        },
+        "streamSettings": {
+          "network": "grpc",
+          "security": "reality",
+          "realitySettings": {
+            "serverName": "lamoda.ru",
+            "fingerprint": "qq",
+            "publicKey": "Dfgu8Ey0M8Hz4gXGZAwQ3H9jLt2HByVsjAOTWiuKDB0",
+            "shortId": "aa",
+            "spiderX": ""
+          },
+          "grpcSettings": {
+            "serviceName": "grpc-tunnel",
+            "multiMode": true
+          }
+        },
+        "tag": "srv-75"
+      },
+      {
+        "protocol": "vless",
+        "settings": {
+          "vnext": [
+            {
               "address": "95.143.190.197",
               "port": 3443,
               "users": [
@@ -10455,7 +10494,7 @@
             "spiderX": "/"
           }
         },
-        "tag": "srv-75"
+        "tag": "srv-76"
       },
       {
         "protocol": "vless",
@@ -10489,7 +10528,7 @@
             "mode": "auto"
           }
         },
-        "tag": "srv-76"
+        "tag": "srv-77"
       },
       {
         "protocol": "vless",
@@ -10519,7 +10558,7 @@
             "spiderX": "/"
           }
         },
-        "tag": "srv-77"
+        "tag": "srv-78"
       },
       {
         "protocol": "vless",
@@ -10553,7 +10592,7 @@
             "mode": "auto"
           }
         },
-        "tag": "srv-78"
+        "tag": "srv-79"
       },
       {
         "protocol": "vless",
@@ -10583,7 +10622,7 @@
             "spiderX": ""
           }
         },
-        "tag": "srv-79"
+        "tag": "srv-80"
       },
       {
         "protocol": "vless",
@@ -10613,7 +10652,7 @@
             "spiderX": ""
           }
         },
-        "tag": "srv-80"
+        "tag": "srv-81"
       },
       {
         "protocol": "vless",
@@ -10645,7 +10684,7 @@
             "serviceName": "telemetry.v1.IngestService/StreamEvents"
           }
         },
-        "tag": "srv-81"
+        "tag": "srv-82"
       },
       {
         "protocol": "trojan",
@@ -10669,7 +10708,7 @@
             "spiderX": ""
           }
         },
-        "tag": "srv-82"
+        "tag": "srv-83"
       },
       {
         "protocol": "vless",
@@ -10701,7 +10740,7 @@
             "serviceName": "3ed14bc3ade6"
           }
         },
-        "tag": "srv-83"
+        "tag": "srv-84"
       },
       {
         "protocol": "vless",
@@ -10732,7 +10771,7 @@
             ]
           }
         },
-        "tag": "srv-84"
+        "tag": "srv-85"
       },
       {
         "protocol": "vless",
@@ -10762,7 +10801,7 @@
             "spiderX": "/"
           }
         },
-        "tag": "srv-85"
+        "tag": "srv-86"
       },
       {
         "protocol": "vless",
@@ -10792,7 +10831,7 @@
             "spiderX": ""
           }
         },
-        "tag": "srv-86"
+        "tag": "srv-87"
       },
       {
         "protocol": "vless",
@@ -10822,7 +10861,7 @@
             "spiderX": ""
           }
         },
-        "tag": "srv-87"
+        "tag": "srv-88"
       },
       {
         "protocol": "vless",
@@ -10852,7 +10891,7 @@
             "spiderX": ""
           }
         },
-        "tag": "srv-88"
+        "tag": "srv-89"
       },
       {
         "protocol": "vless",
@@ -10882,7 +10921,7 @@
             "spiderX": ""
           }
         },
-        "tag": "srv-89"
+        "tag": "srv-90"
       },
       {
         "protocol": "vless",
@@ -10907,36 +10946,6 @@
           "tlsSettings": {
             "serverName": "figuno.karzino-connected.com",
             "fingerprint": "firefox"
-          }
-        },
-        "tag": "srv-90"
-      },
-      {
-        "protocol": "vless",
-        "settings": {
-          "vnext": [
-            {
-              "address": "90.156.218.126",
-              "port": 17109,
-              "users": [
-                {
-                  "id": "80bed87c-a7bb-402f-a278-79b656ef42d2",
-                  "encryption": "none",
-                  "flow": "xtls-rprx-vision"
-                }
-              ]
-            }
-          ]
-        },
-        "streamSettings": {
-          "network": "tcp",
-          "security": "reality",
-          "realitySettings": {
-            "serverName": "il.chick-chirik.com",
-            "fingerprint": "firefox",
-            "publicKey": "MuM-561LS982i10yHWrEFgsKZiackG-saxV_6VKYRgA",
-            "shortId": "4623bc9c878dcd5b",
-            "spiderX": ""
           }
         },
         "tag": "srv-91"
@@ -14654,6 +14663,39 @@
         "settings": {
           "vnext": [
             {
+              "address": "176.108.240.151",
+              "port": 9871,
+              "users": [
+                {
+                  "id": "5dd0841a-7668-4e0a-a46e-1151032f4ae6",
+                  "encryption": "none"
+                }
+              ]
+            }
+          ]
+        },
+        "streamSettings": {
+          "network": "grpc",
+          "security": "reality",
+          "realitySettings": {
+            "serverName": "lamoda.ru",
+            "fingerprint": "qq",
+            "publicKey": "Dfgu8Ey0M8Hz4gXGZAwQ3H9jLt2HByVsjAOTWiuKDB0",
+            "shortId": "aa",
+            "spiderX": ""
+          },
+          "grpcSettings": {
+            "serviceName": "grpc-tunnel",
+            "multiMode": true
+          }
+        },
+        "tag": "srv-75"
+      },
+      {
+        "protocol": "vless",
+        "settings": {
+          "vnext": [
+            {
               "address": "95.143.190.197",
               "port": 3443,
               "users": [
@@ -14677,7 +14719,7 @@
             "spiderX": "/"
           }
         },
-        "tag": "srv-75"
+        "tag": "srv-76"
       },
       {
         "protocol": "vless",
@@ -14711,7 +14753,7 @@
             "mode": "auto"
           }
         },
-        "tag": "srv-76"
+        "tag": "srv-77"
       },
       {
         "protocol": "vless",
@@ -14741,7 +14783,7 @@
             "spiderX": "/"
           }
         },
-        "tag": "srv-77"
+        "tag": "srv-78"
       },
       {
         "protocol": "vless",
@@ -14775,7 +14817,7 @@
             "mode": "auto"
           }
         },
-        "tag": "srv-78"
+        "tag": "srv-79"
       },
       {
         "protocol": "vless",
@@ -14805,7 +14847,7 @@
             "spiderX": ""
           }
         },
-        "tag": "srv-79"
+        "tag": "srv-80"
       },
       {
         "protocol": "vless",
@@ -14835,7 +14877,7 @@
             "spiderX": ""
           }
         },
-        "tag": "srv-80"
+        "tag": "srv-81"
       },
       {
         "protocol": "vless",
@@ -14867,7 +14909,7 @@
             "serviceName": "telemetry.v1.IngestService/StreamEvents"
           }
         },
-        "tag": "srv-81"
+        "tag": "srv-82"
       },
       {
         "protocol": "trojan",
@@ -14891,7 +14933,7 @@
             "spiderX": ""
           }
         },
-        "tag": "srv-82"
+        "tag": "srv-83"
       },
       {
         "protocol": "vless",
@@ -14923,7 +14965,7 @@
             "serviceName": "3ed14bc3ade6"
           }
         },
-        "tag": "srv-83"
+        "tag": "srv-84"
       },
       {
         "protocol": "vless",
@@ -14954,7 +14996,7 @@
             ]
           }
         },
-        "tag": "srv-84"
+        "tag": "srv-85"
       },
       {
         "protocol": "vless",
@@ -14984,7 +15026,7 @@
             "spiderX": "/"
           }
         },
-        "tag": "srv-85"
+        "tag": "srv-86"
       },
       {
         "protocol": "vless",
@@ -15014,7 +15056,7 @@
             "spiderX": ""
           }
         },
-        "tag": "srv-86"
+        "tag": "srv-87"
       },
       {
         "protocol": "vless",
@@ -15044,7 +15086,7 @@
             "spiderX": ""
           }
         },
-        "tag": "srv-87"
+        "tag": "srv-88"
       },
       {
         "protocol": "vless",
@@ -15074,7 +15116,7 @@
             "spiderX": ""
           }
         },
-        "tag": "srv-88"
+        "tag": "srv-89"
       },
       {
         "protocol": "vless",
@@ -15104,7 +15146,7 @@
             "spiderX": ""
           }
         },
-        "tag": "srv-89"
+        "tag": "srv-90"
       },
       {
         "protocol": "vless",
@@ -15129,36 +15171,6 @@
           "tlsSettings": {
             "serverName": "figuno.karzino-connected.com",
             "fingerprint": "firefox"
-          }
-        },
-        "tag": "srv-90"
-      },
-      {
-        "protocol": "vless",
-        "settings": {
-          "vnext": [
-            {
-              "address": "90.156.218.126",
-              "port": 17109,
-              "users": [
-                {
-                  "id": "80bed87c-a7bb-402f-a278-79b656ef42d2",
-                  "encryption": "none",
-                  "flow": "xtls-rprx-vision"
-                }
-              ]
-            }
-          ]
-        },
-        "streamSettings": {
-          "network": "tcp",
-          "security": "reality",
-          "realitySettings": {
-            "serverName": "il.chick-chirik.com",
-            "fingerprint": "firefox",
-            "publicKey": "MuM-561LS982i10yHWrEFgsKZiackG-saxV_6VKYRgA",
-            "shortId": "4623bc9c878dcd5b",
-            "spiderX": ""
           }
         },
         "tag": "srv-91"
@@ -18876,6 +18888,39 @@
         "settings": {
           "vnext": [
             {
+              "address": "176.108.240.151",
+              "port": 9871,
+              "users": [
+                {
+                  "id": "5dd0841a-7668-4e0a-a46e-1151032f4ae6",
+                  "encryption": "none"
+                }
+              ]
+            }
+          ]
+        },
+        "streamSettings": {
+          "network": "grpc",
+          "security": "reality",
+          "realitySettings": {
+            "serverName": "lamoda.ru",
+            "fingerprint": "qq",
+            "publicKey": "Dfgu8Ey0M8Hz4gXGZAwQ3H9jLt2HByVsjAOTWiuKDB0",
+            "shortId": "aa",
+            "spiderX": ""
+          },
+          "grpcSettings": {
+            "serviceName": "grpc-tunnel",
+            "multiMode": true
+          }
+        },
+        "tag": "srv-75"
+      },
+      {
+        "protocol": "vless",
+        "settings": {
+          "vnext": [
+            {
               "address": "95.143.190.197",
               "port": 3443,
               "users": [
@@ -18899,7 +18944,7 @@
             "spiderX": "/"
           }
         },
-        "tag": "srv-75"
+        "tag": "srv-76"
       },
       {
         "protocol": "vless",
@@ -18933,7 +18978,7 @@
             "mode": "auto"
           }
         },
-        "tag": "srv-76"
+        "tag": "srv-77"
       },
       {
         "protocol": "vless",
@@ -18963,7 +19008,7 @@
             "spiderX": "/"
           }
         },
-        "tag": "srv-77"
+        "tag": "srv-78"
       },
       {
         "protocol": "vless",
@@ -18997,7 +19042,7 @@
             "mode": "auto"
           }
         },
-        "tag": "srv-78"
+        "tag": "srv-79"
       },
       {
         "protocol": "vless",
@@ -19027,7 +19072,7 @@
             "spiderX": ""
           }
         },
-        "tag": "srv-79"
+        "tag": "srv-80"
       },
       {
         "protocol": "vless",
@@ -19057,7 +19102,7 @@
             "spiderX": ""
           }
         },
-        "tag": "srv-80"
+        "tag": "srv-81"
       },
       {
         "protocol": "vless",
@@ -19089,7 +19134,7 @@
             "serviceName": "telemetry.v1.IngestService/StreamEvents"
           }
         },
-        "tag": "srv-81"
+        "tag": "srv-82"
       },
       {
         "protocol": "trojan",
@@ -19113,7 +19158,7 @@
             "spiderX": ""
           }
         },
-        "tag": "srv-82"
+        "tag": "srv-83"
       },
       {
         "protocol": "vless",
@@ -19145,7 +19190,7 @@
             "serviceName": "3ed14bc3ade6"
           }
         },
-        "tag": "srv-83"
+        "tag": "srv-84"
       },
       {
         "protocol": "vless",
@@ -19176,7 +19221,7 @@
             ]
           }
         },
-        "tag": "srv-84"
+        "tag": "srv-85"
       },
       {
         "protocol": "vless",
@@ -19206,7 +19251,7 @@
             "spiderX": "/"
           }
         },
-        "tag": "srv-85"
+        "tag": "srv-86"
       },
       {
         "protocol": "vless",
@@ -19236,7 +19281,7 @@
             "spiderX": ""
           }
         },
-        "tag": "srv-86"
+        "tag": "srv-87"
       },
       {
         "protocol": "vless",
@@ -19266,7 +19311,7 @@
             "spiderX": ""
           }
         },
-        "tag": "srv-87"
+        "tag": "srv-88"
       },
       {
         "protocol": "vless",
@@ -19296,7 +19341,7 @@
             "spiderX": ""
           }
         },
-        "tag": "srv-88"
+        "tag": "srv-89"
       },
       {
         "protocol": "vless",
@@ -19326,7 +19371,7 @@
             "spiderX": ""
           }
         },
-        "tag": "srv-89"
+        "tag": "srv-90"
       },
       {
         "protocol": "vless",
@@ -19351,36 +19396,6 @@
           "tlsSettings": {
             "serverName": "figuno.karzino-connected.com",
             "fingerprint": "firefox"
-          }
-        },
-        "tag": "srv-90"
-      },
-      {
-        "protocol": "vless",
-        "settings": {
-          "vnext": [
-            {
-              "address": "90.156.218.126",
-              "port": 17109,
-              "users": [
-                {
-                  "id": "80bed87c-a7bb-402f-a278-79b656ef42d2",
-                  "encryption": "none",
-                  "flow": "xtls-rprx-vision"
-                }
-              ]
-            }
-          ]
-        },
-        "streamSettings": {
-          "network": "tcp",
-          "security": "reality",
-          "realitySettings": {
-            "serverName": "il.chick-chirik.com",
-            "fingerprint": "firefox",
-            "publicKey": "MuM-561LS982i10yHWrEFgsKZiackG-saxV_6VKYRgA",
-            "shortId": "4623bc9c878dcd5b",
-            "spiderX": ""
           }
         },
         "tag": "srv-91"
@@ -23098,6 +23113,39 @@
         "settings": {
           "vnext": [
             {
+              "address": "176.108.240.151",
+              "port": 9871,
+              "users": [
+                {
+                  "id": "5dd0841a-7668-4e0a-a46e-1151032f4ae6",
+                  "encryption": "none"
+                }
+              ]
+            }
+          ]
+        },
+        "streamSettings": {
+          "network": "grpc",
+          "security": "reality",
+          "realitySettings": {
+            "serverName": "lamoda.ru",
+            "fingerprint": "qq",
+            "publicKey": "Dfgu8Ey0M8Hz4gXGZAwQ3H9jLt2HByVsjAOTWiuKDB0",
+            "shortId": "aa",
+            "spiderX": ""
+          },
+          "grpcSettings": {
+            "serviceName": "grpc-tunnel",
+            "multiMode": true
+          }
+        },
+        "tag": "srv-75"
+      },
+      {
+        "protocol": "vless",
+        "settings": {
+          "vnext": [
+            {
               "address": "95.143.190.197",
               "port": 3443,
               "users": [
@@ -23121,7 +23169,7 @@
             "spiderX": "/"
           }
         },
-        "tag": "srv-75"
+        "tag": "srv-76"
       },
       {
         "protocol": "vless",
@@ -23155,7 +23203,7 @@
             "mode": "auto"
           }
         },
-        "tag": "srv-76"
+        "tag": "srv-77"
       },
       {
         "protocol": "vless",
@@ -23185,7 +23233,7 @@
             "spiderX": "/"
           }
         },
-        "tag": "srv-77"
+        "tag": "srv-78"
       },
       {
         "protocol": "vless",
@@ -23219,7 +23267,7 @@
             "mode": "auto"
           }
         },
-        "tag": "srv-78"
+        "tag": "srv-79"
       },
       {
         "protocol": "vless",
@@ -23249,7 +23297,7 @@
             "spiderX": ""
           }
         },
-        "tag": "srv-79"
+        "tag": "srv-80"
       },
       {
         "protocol": "vless",
@@ -23279,7 +23327,7 @@
             "spiderX": ""
           }
         },
-        "tag": "srv-80"
+        "tag": "srv-81"
       },
       {
         "protocol": "vless",
@@ -23311,7 +23359,7 @@
             "serviceName": "telemetry.v1.IngestService/StreamEvents"
           }
         },
-        "tag": "srv-81"
+        "tag": "srv-82"
       },
       {
         "protocol": "trojan",
@@ -23335,7 +23383,7 @@
             "spiderX": ""
           }
         },
-        "tag": "srv-82"
+        "tag": "srv-83"
       },
       {
         "protocol": "vless",
@@ -23367,7 +23415,7 @@
             "serviceName": "3ed14bc3ade6"
           }
         },
-        "tag": "srv-83"
+        "tag": "srv-84"
       },
       {
         "protocol": "vless",
@@ -23398,7 +23446,7 @@
             ]
           }
         },
-        "tag": "srv-84"
+        "tag": "srv-85"
       },
       {
         "protocol": "vless",
@@ -23428,7 +23476,7 @@
             "spiderX": "/"
           }
         },
-        "tag": "srv-85"
+        "tag": "srv-86"
       },
       {
         "protocol": "vless",
@@ -23458,7 +23506,7 @@
             "spiderX": ""
           }
         },
-        "tag": "srv-86"
+        "tag": "srv-87"
       },
       {
         "protocol": "vless",
@@ -23488,7 +23536,7 @@
             "spiderX": ""
           }
         },
-        "tag": "srv-87"
+        "tag": "srv-88"
       },
       {
         "protocol": "vless",
@@ -23518,7 +23566,7 @@
             "spiderX": ""
           }
         },
-        "tag": "srv-88"
+        "tag": "srv-89"
       },
       {
         "protocol": "vless",
@@ -23548,7 +23596,7 @@
             "spiderX": ""
           }
         },
-        "tag": "srv-89"
+        "tag": "srv-90"
       },
       {
         "protocol": "vless",
@@ -23573,36 +23621,6 @@
           "tlsSettings": {
             "serverName": "figuno.karzino-connected.com",
             "fingerprint": "firefox"
-          }
-        },
-        "tag": "srv-90"
-      },
-      {
-        "protocol": "vless",
-        "settings": {
-          "vnext": [
-            {
-              "address": "90.156.218.126",
-              "port": 17109,
-              "users": [
-                {
-                  "id": "80bed87c-a7bb-402f-a278-79b656ef42d2",
-                  "encryption": "none",
-                  "flow": "xtls-rprx-vision"
-                }
-              ]
-            }
-          ]
-        },
-        "streamSettings": {
-          "network": "tcp",
-          "security": "reality",
-          "realitySettings": {
-            "serverName": "il.chick-chirik.com",
-            "fingerprint": "firefox",
-            "publicKey": "MuM-561LS982i10yHWrEFgsKZiackG-saxV_6VKYRgA",
-            "shortId": "4623bc9c878dcd5b",
-            "spiderX": ""
           }
         },
         "tag": "srv-91"
@@ -27320,6 +27338,39 @@
         "settings": {
           "vnext": [
             {
+              "address": "176.108.240.151",
+              "port": 9871,
+              "users": [
+                {
+                  "id": "5dd0841a-7668-4e0a-a46e-1151032f4ae6",
+                  "encryption": "none"
+                }
+              ]
+            }
+          ]
+        },
+        "streamSettings": {
+          "network": "grpc",
+          "security": "reality",
+          "realitySettings": {
+            "serverName": "lamoda.ru",
+            "fingerprint": "qq",
+            "publicKey": "Dfgu8Ey0M8Hz4gXGZAwQ3H9jLt2HByVsjAOTWiuKDB0",
+            "shortId": "aa",
+            "spiderX": ""
+          },
+          "grpcSettings": {
+            "serviceName": "grpc-tunnel",
+            "multiMode": true
+          }
+        },
+        "tag": "srv-75"
+      },
+      {
+        "protocol": "vless",
+        "settings": {
+          "vnext": [
+            {
               "address": "95.143.190.197",
               "port": 3443,
               "users": [
@@ -27343,7 +27394,7 @@
             "spiderX": "/"
           }
         },
-        "tag": "srv-75"
+        "tag": "srv-76"
       },
       {
         "protocol": "vless",
@@ -27377,7 +27428,7 @@
             "mode": "auto"
           }
         },
-        "tag": "srv-76"
+        "tag": "srv-77"
       },
       {
         "protocol": "vless",
@@ -27407,7 +27458,7 @@
             "spiderX": "/"
           }
         },
-        "tag": "srv-77"
+        "tag": "srv-78"
       },
       {
         "protocol": "vless",
@@ -27441,7 +27492,7 @@
             "mode": "auto"
           }
         },
-        "tag": "srv-78"
+        "tag": "srv-79"
       },
       {
         "protocol": "vless",
@@ -27471,7 +27522,7 @@
             "spiderX": ""
           }
         },
-        "tag": "srv-79"
+        "tag": "srv-80"
       },
       {
         "protocol": "vless",
@@ -27501,7 +27552,7 @@
             "spiderX": ""
           }
         },
-        "tag": "srv-80"
+        "tag": "srv-81"
       },
       {
         "protocol": "vless",
@@ -27533,7 +27584,7 @@
             "serviceName": "telemetry.v1.IngestService/StreamEvents"
           }
         },
-        "tag": "srv-81"
+        "tag": "srv-82"
       },
       {
         "protocol": "trojan",
@@ -27557,7 +27608,7 @@
             "spiderX": ""
           }
         },
-        "tag": "srv-82"
+        "tag": "srv-83"
       },
       {
         "protocol": "vless",
@@ -27589,7 +27640,7 @@
             "serviceName": "3ed14bc3ade6"
           }
         },
-        "tag": "srv-83"
+        "tag": "srv-84"
       },
       {
         "protocol": "vless",
@@ -27620,7 +27671,7 @@
             ]
           }
         },
-        "tag": "srv-84"
+        "tag": "srv-85"
       },
       {
         "protocol": "vless",
@@ -27650,7 +27701,7 @@
             "spiderX": "/"
           }
         },
-        "tag": "srv-85"
+        "tag": "srv-86"
       },
       {
         "protocol": "vless",
@@ -27680,7 +27731,7 @@
             "spiderX": ""
           }
         },
-        "tag": "srv-86"
+        "tag": "srv-87"
       },
       {
         "protocol": "vless",
@@ -27710,7 +27761,7 @@
             "spiderX": ""
           }
         },
-        "tag": "srv-87"
+        "tag": "srv-88"
       },
       {
         "protocol": "vless",
@@ -27740,7 +27791,7 @@
             "spiderX": ""
           }
         },
-        "tag": "srv-88"
+        "tag": "srv-89"
       },
       {
         "protocol": "vless",
@@ -27770,7 +27821,7 @@
             "spiderX": ""
           }
         },
-        "tag": "srv-89"
+        "tag": "srv-90"
       },
       {
         "protocol": "vless",
@@ -27795,36 +27846,6 @@
           "tlsSettings": {
             "serverName": "figuno.karzino-connected.com",
             "fingerprint": "firefox"
-          }
-        },
-        "tag": "srv-90"
-      },
-      {
-        "protocol": "vless",
-        "settings": {
-          "vnext": [
-            {
-              "address": "90.156.218.126",
-              "port": 17109,
-              "users": [
-                {
-                  "id": "80bed87c-a7bb-402f-a278-79b656ef42d2",
-                  "encryption": "none",
-                  "flow": "xtls-rprx-vision"
-                }
-              ]
-            }
-          ]
-        },
-        "streamSettings": {
-          "network": "tcp",
-          "security": "reality",
-          "realitySettings": {
-            "serverName": "il.chick-chirik.com",
-            "fingerprint": "firefox",
-            "publicKey": "MuM-561LS982i10yHWrEFgsKZiackG-saxV_6VKYRgA",
-            "shortId": "4623bc9c878dcd5b",
-            "spiderX": ""
           }
         },
         "tag": "srv-91"
