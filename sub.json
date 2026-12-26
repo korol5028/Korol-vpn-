@@ -165,6 +165,29 @@
       {
         "protocol": "hysteria",
         "settings": {
+          "address": "91.211.27.231",
+          "port": 42848,
+          "version": 2
+        },
+        "streamSettings": {
+          "network": "hysteria",
+          "security": "tls",
+          "hysteriaSettings": {
+            "version": 2,
+            "auth": "04920673-035c-410d-94e4-5b1469d3fb6f"
+          },
+          "tlsSettings": {
+            "serverName": "171.22.183.158",
+            "alpn": [
+              "h3"
+            ]
+          }
+        },
+        "tag": "srv-0"
+      },
+      {
+        "protocol": "hysteria",
+        "settings": {
           "address": "147.45.149.88",
           "port": 8443,
           "version": 2
@@ -191,7 +214,7 @@
             ]
           }
         },
-        "tag": "srv-0"
+        "tag": "srv-1"
       },
       {
         "protocol": "hysteria",
@@ -214,44 +237,13 @@
             ]
           }
         },
-        "tag": "srv-1"
-      },
-      {
-        "protocol": "hysteria",
-        "settings": {
-          "address": "89.163.239.238",
-          "port": 8444,
-          "version": 2
-        },
-        "streamSettings": {
-          "network": "hysteria",
-          "security": "tls",
-          "hysteriaSettings": {
-            "version": 2,
-            "auth": "capadm541bb988:fWmRfOcUWJW7wS1SGhbAI1wv",
-            "udpmask": [
-              {
-                "type": "salamander",
-                "settings": {
-                  "password": "3EVwb0oCVHdstdqF"
-                }
-              }
-            ]
-          },
-          "tlsSettings": {
-            "serverName": "vpn.local",
-            "alpn": [
-              "h3"
-            ]
-          }
-        },
         "tag": "srv-2"
       },
       {
         "protocol": "hysteria",
         "settings": {
-          "address": "179.254.94.184",
-          "port": 8443,
+          "address": "bgp2.abyssvpn.com",
+          "port": 31152,
           "version": 2
         },
         "streamSettings": {
@@ -259,10 +251,10 @@
           "security": "tls",
           "hysteriaSettings": {
             "version": 2,
-            "auth": "0b396097d052915ef304b40d2bda6a2d"
+            "auth": "0768f4c8-8aaa-4f69-aff7-dcc462b93320"
           },
           "tlsSettings": {
-            "serverName": "off",
+            "serverName": "bgp2.abyssvpn.com",
             "alpn": [
               "h3"
             ]
@@ -273,8 +265,8 @@
       {
         "protocol": "hysteria",
         "settings": {
-          "address": "vpn-fr-001.fastervpn.world",
-          "port": 443,
+          "address": "43.156.36.253",
+          "port": 8443,
           "version": 2
         },
         "streamSettings": {
@@ -282,10 +274,10 @@
           "security": "tls",
           "hysteriaSettings": {
             "version": 2,
-            "auth": "H7mP2xY9kJ4nQ8wR5tF6vB3z"
+            "auth": "WvH8ooM9hom4KOOJHFJz1x5umE0aV4R0"
           },
           "tlsSettings": {
-            "serverName": "vpn-fr-001.fastervpn.world",
+            "serverName": "43.156.36.253",
             "alpn": [
               "h3"
             ]
@@ -296,7 +288,7 @@
       {
         "protocol": "hysteria",
         "settings": {
-          "address": "209.50.228.248",
+          "address": "103.97.91.17",
           "port": 2443,
           "version": 2
         },
@@ -308,59 +300,13 @@
             "auth": "b652305a-0c63-4527-8cb3-0ea582076124"
           },
           "tlsSettings": {
-            "serverName": "ma2.freeguard.org",
+            "serverName": "la.freeguard.org",
             "alpn": [
               "h3"
             ]
           }
         },
         "tag": "srv-5"
-      },
-      {
-        "protocol": "hysteria",
-        "settings": {
-          "address": "83.141.84.143",
-          "port": 443,
-          "version": 2
-        },
-        "streamSettings": {
-          "network": "hysteria",
-          "security": "tls",
-          "hysteriaSettings": {
-            "version": 2,
-            "auth": "559d806f-8143-441f-b785-ae61898ce88b"
-          },
-          "tlsSettings": {
-            "serverName": "nl-272-ouuo.tunel-to-russia.site",
-            "alpn": [
-              "h3"
-            ]
-          }
-        },
-        "tag": "srv-6"
-      },
-      {
-        "protocol": "hysteria",
-        "settings": {
-          "address": "45.132.245.195",
-          "port": 57733,
-          "version": 2
-        },
-        "streamSettings": {
-          "network": "hysteria",
-          "security": "tls",
-          "hysteriaSettings": {
-            "version": 2,
-            "auth": "f50c6965-df53-46fb-8015-bb7633af6835"
-          },
-          "tlsSettings": {
-            "serverName": "qq.edgeo.site",
-            "alpn": [
-              "h3"
-            ]
-          }
-        },
-        "tag": "srv-7"
       },
       {
         "protocol": "hysteria",
@@ -391,7 +337,7 @@
             ]
           }
         },
-        "tag": "srv-8"
+        "tag": "srv-6"
       },
       {
         "protocol": "hysteria",
@@ -414,12 +360,35 @@
             ]
           }
         },
-        "tag": "srv-9"
+        "tag": "srv-7"
       },
       {
         "protocol": "hysteria",
         "settings": {
-          "address": "23.80.89.75",
+          "address": "171.22.183.158",
+          "port": 42848,
+          "version": 2
+        },
+        "streamSettings": {
+          "network": "hysteria",
+          "security": "tls",
+          "hysteriaSettings": {
+            "version": 2,
+            "auth": "04920673-035c-410d-94e4-5b1469d3fb6f"
+          },
+          "tlsSettings": {
+            "serverName": "171.22.183.158",
+            "alpn": [
+              "h3"
+            ]
+          }
+        },
+        "tag": "srv-8"
+      },
+      {
+        "protocol": "hysteria",
+        "settings": {
+          "address": "23.82.99.162",
           "port": 2443,
           "version": 2
         },
@@ -431,13 +400,13 @@
             "auth": "b652305a-0c63-4527-8cb3-0ea582076124"
           },
           "tlsSettings": {
-            "serverName": "la7.freeguard.org",
+            "serverName": "dal3.freeguard.org",
             "alpn": [
               "h3"
             ]
           }
         },
-        "tag": "srv-10"
+        "tag": "srv-9"
       },
       {
         "protocol": "hysteria",
@@ -460,12 +429,12 @@
             ]
           }
         },
-        "tag": "srv-11"
+        "tag": "srv-10"
       },
       {
         "protocol": "hysteria",
         "settings": {
-          "address": "15.204.243.106",
+          "address": "151.242.189.247",
           "port": 2443,
           "version": 2
         },
@@ -477,13 +446,136 @@
             "auth": "b652305a-0c63-4527-8cb3-0ea582076124"
           },
           "tlsSettings": {
-            "serverName": "rs5.freeguard.org",
+            "serverName": "tw2.freeguard.org",
+            "alpn": [
+              "h3"
+            ]
+          }
+        },
+        "tag": "srv-11"
+      },
+      {
+        "protocol": "hysteria",
+        "settings": {
+          "address": "89.163.239.238",
+          "port": 8444,
+          "version": 2
+        },
+        "streamSettings": {
+          "network": "hysteria",
+          "security": "tls",
+          "hysteriaSettings": {
+            "version": 2,
+            "auth": "capadm541bb988:fWmRfOcUWJW7wS1SGhbAI1wv",
+            "udpmask": [
+              {
+                "type": "salamander",
+                "settings": {
+                  "password": "3EVwb0oCVHdstdqF"
+                }
+              }
+            ]
+          },
+          "tlsSettings": {
+            "serverName": "vpn.local",
             "alpn": [
               "h3"
             ]
           }
         },
         "tag": "srv-12"
+      },
+      {
+        "protocol": "hysteria",
+        "settings": {
+          "address": "hy0.kipfel.dev",
+          "port": 33000,
+          "version": 2
+        },
+        "streamSettings": {
+          "network": "hysteria",
+          "security": "tls",
+          "hysteriaSettings": {
+            "version": 2,
+            "auth": "21a94b87-449a-4542-8537-af5f97599d5b"
+          },
+          "tlsSettings": {
+            "serverName": "hy0.kipfel.dev",
+            "alpn": [
+              "h3"
+            ]
+          }
+        },
+        "tag": "srv-13"
+      },
+      {
+        "protocol": "hysteria",
+        "settings": {
+          "address": "bgp3.abyssvpn.com",
+          "port": 31151,
+          "version": 2
+        },
+        "streamSettings": {
+          "network": "hysteria",
+          "security": "tls",
+          "hysteriaSettings": {
+            "version": 2,
+            "auth": "0768f4c8-8aaa-4f69-aff7-dcc462b93320"
+          },
+          "tlsSettings": {
+            "serverName": "bgp3.abyssvpn.com",
+            "alpn": [
+              "h3"
+            ]
+          }
+        },
+        "tag": "srv-14"
+      },
+      {
+        "protocol": "hysteria",
+        "settings": {
+          "address": "179.254.94.184",
+          "port": 8443,
+          "version": 2
+        },
+        "streamSettings": {
+          "network": "hysteria",
+          "security": "tls",
+          "hysteriaSettings": {
+            "version": 2,
+            "auth": "0b396097d052915ef304b40d2bda6a2d"
+          },
+          "tlsSettings": {
+            "serverName": "179.254.94.184",
+            "alpn": [
+              "h3"
+            ]
+          }
+        },
+        "tag": "srv-15"
+      },
+      {
+        "protocol": "hysteria",
+        "settings": {
+          "address": "209.50.228.248",
+          "port": 2443,
+          "version": 2
+        },
+        "streamSettings": {
+          "network": "hysteria",
+          "security": "tls",
+          "hysteriaSettings": {
+            "version": 2,
+            "auth": "b652305a-0c63-4527-8cb3-0ea582076124"
+          },
+          "tlsSettings": {
+            "serverName": "ma2.freeguard.org",
+            "alpn": [
+              "h3"
+            ]
+          }
+        },
+        "tag": "srv-16"
       },
       {
         "protocol": "hysteria",
@@ -514,99 +606,53 @@
             ]
           }
         },
-        "tag": "srv-13"
-      },
-      {
-        "protocol": "hysteria",
-        "settings": {
-          "address": "91.211.27.231",
-          "port": 42848,
-          "version": 2
-        },
-        "streamSettings": {
-          "network": "hysteria",
-          "security": "tls",
-          "hysteriaSettings": {
-            "version": 2,
-            "auth": "04920673-035c-410d-94e4-5b1469d3fb6f"
-          },
-          "tlsSettings": {
-            "serverName": "171.22.183.158",
-            "alpn": [
-              "h3"
-            ]
-          }
-        },
-        "tag": "srv-14"
-      },
-      {
-        "protocol": "hysteria",
-        "settings": {
-          "address": "151.242.189.247",
-          "port": 2443,
-          "version": 2
-        },
-        "streamSettings": {
-          "network": "hysteria",
-          "security": "tls",
-          "hysteriaSettings": {
-            "version": 2,
-            "auth": "b652305a-0c63-4527-8cb3-0ea582076124"
-          },
-          "tlsSettings": {
-            "serverName": "tw2.freeguard.org",
-            "alpn": [
-              "h3"
-            ]
-          }
-        },
-        "tag": "srv-15"
-      },
-      {
-        "protocol": "hysteria",
-        "settings": {
-          "address": "43.156.36.253",
-          "port": 8443,
-          "version": 2
-        },
-        "streamSettings": {
-          "network": "hysteria",
-          "security": "tls",
-          "hysteriaSettings": {
-            "version": 2,
-            "auth": "WvH8ooM9hom4KOOJHFJz1x5umE0aV4R0"
-          },
-          "tlsSettings": {
-            "serverName": "43.156.36.253",
-            "alpn": [
-              "h3"
-            ]
-          }
-        },
-        "tag": "srv-16"
-      },
-      {
-        "protocol": "hysteria",
-        "settings": {
-          "address": "103.97.91.17",
-          "port": 2443,
-          "version": 2
-        },
-        "streamSettings": {
-          "network": "hysteria",
-          "security": "tls",
-          "hysteriaSettings": {
-            "version": 2,
-            "auth": "b652305a-0c63-4527-8cb3-0ea582076124"
-          },
-          "tlsSettings": {
-            "serverName": "la.freeguard.org",
-            "alpn": [
-              "h3"
-            ]
-          }
-        },
         "tag": "srv-17"
+      },
+      {
+        "protocol": "hysteria",
+        "settings": {
+          "address": "134.65.224.86",
+          "port": 33000,
+          "version": 2
+        },
+        "streamSettings": {
+          "network": "hysteria",
+          "security": "tls",
+          "hysteriaSettings": {
+            "version": 2,
+            "auth": "21a94b87-449a-4542-8537-af5f97599d5b"
+          },
+          "tlsSettings": {
+            "serverName": "hy1.kipfel.dev",
+            "alpn": [
+              "h3"
+            ]
+          }
+        },
+        "tag": "srv-18"
+      },
+      {
+        "protocol": "hysteria",
+        "settings": {
+          "address": "195.128.101.253",
+          "port": 2443,
+          "version": 2
+        },
+        "streamSettings": {
+          "network": "hysteria",
+          "security": "tls",
+          "hysteriaSettings": {
+            "version": 2,
+            "auth": "b652305a-0c63-4527-8cb3-0ea582076124"
+          },
+          "tlsSettings": {
+            "serverName": "ka2.freeguard.org",
+            "alpn": [
+              "h3"
+            ]
+          }
+        },
+        "tag": "srv-19"
       },
       {
         "protocol": "hysteria",
@@ -629,53 +675,53 @@
             ]
           }
         },
-        "tag": "srv-18"
-      },
-      {
-        "protocol": "hysteria",
-        "settings": {
-          "address": "zaobasg.890718.xyz",
-          "port": 16435,
-          "version": 2
-        },
-        "streamSettings": {
-          "network": "hysteria",
-          "security": "tls",
-          "hysteriaSettings": {
-            "version": 2,
-            "auth": "dca14e9f-0501-4b65-b740-b801c09fd80c"
-          },
-          "tlsSettings": {
-            "serverName": "zaobasg.890718.xyz%2csg",
-            "alpn": [
-              "h3"
-            ]
-          }
-        },
-        "tag": "srv-19"
-      },
-      {
-        "protocol": "hysteria",
-        "settings": {
-          "address": "171.22.183.158",
-          "port": 42848,
-          "version": 2
-        },
-        "streamSettings": {
-          "network": "hysteria",
-          "security": "tls",
-          "hysteriaSettings": {
-            "version": 2,
-            "auth": "04920673-035c-410d-94e4-5b1469d3fb6f"
-          },
-          "tlsSettings": {
-            "serverName": "171.22.183.158",
-            "alpn": [
-              "h3"
-            ]
-          }
-        },
         "tag": "srv-20"
+      },
+      {
+        "protocol": "hysteria",
+        "settings": {
+          "address": "23.81.37.216",
+          "port": 2443,
+          "version": 2
+        },
+        "streamSettings": {
+          "network": "hysteria",
+          "security": "tls",
+          "hysteriaSettings": {
+            "version": 2,
+            "auth": "b652305a-0c63-4527-8cb3-0ea582076124"
+          },
+          "tlsSettings": {
+            "serverName": "wa.freeguard.org",
+            "alpn": [
+              "h3"
+            ]
+          }
+        },
+        "tag": "srv-21"
+      },
+      {
+        "protocol": "hysteria",
+        "settings": {
+          "address": "23.80.89.75",
+          "port": 2443,
+          "version": 2
+        },
+        "streamSettings": {
+          "network": "hysteria",
+          "security": "tls",
+          "hysteriaSettings": {
+            "version": 2,
+            "auth": "b652305a-0c63-4527-8cb3-0ea582076124"
+          },
+          "tlsSettings": {
+            "serverName": "la7.freeguard.org",
+            "alpn": [
+              "h3"
+            ]
+          }
+        },
+        "tag": "srv-22"
       },
       {
         "protocol": "hysteria",
@@ -706,59 +752,13 @@
             ]
           }
         },
-        "tag": "srv-21"
-      },
-      {
-        "protocol": "hysteria",
-        "settings": {
-          "address": "hy0.kipfel.dev",
-          "port": 33000,
-          "version": 2
-        },
-        "streamSettings": {
-          "network": "hysteria",
-          "security": "tls",
-          "hysteriaSettings": {
-            "version": 2,
-            "auth": "21a94b87-449a-4542-8537-af5f97599d5b"
-          },
-          "tlsSettings": {
-            "serverName": "hy0.kipfel.dev",
-            "alpn": [
-              "h3"
-            ]
-          }
-        },
-        "tag": "srv-22"
-      },
-      {
-        "protocol": "hysteria",
-        "settings": {
-          "address": "134.65.224.86",
-          "port": 33000,
-          "version": 2
-        },
-        "streamSettings": {
-          "network": "hysteria",
-          "security": "tls",
-          "hysteriaSettings": {
-            "version": 2,
-            "auth": "21a94b87-449a-4542-8537-af5f97599d5b"
-          },
-          "tlsSettings": {
-            "serverName": "hy1.kipfel.dev",
-            "alpn": [
-              "h3"
-            ]
-          }
-        },
         "tag": "srv-23"
       },
       {
         "protocol": "hysteria",
         "settings": {
-          "address": "bgp3.abyssvpn.com",
-          "port": 31151,
+          "address": "179.254.94.184",
+          "port": 8443,
           "version": 2
         },
         "streamSettings": {
@@ -766,10 +766,10 @@
           "security": "tls",
           "hysteriaSettings": {
             "version": 2,
-            "auth": "0768f4c8-8aaa-4f69-aff7-dcc462b93320"
+            "auth": "0b396097d052915ef304b40d2bda6a2d"
           },
           "tlsSettings": {
-            "serverName": "bgp3.abyssvpn.com",
+            "serverName": "off",
             "alpn": [
               "h3"
             ]
@@ -780,7 +780,76 @@
       {
         "protocol": "hysteria",
         "settings": {
-          "address": "23.81.37.216",
+          "address": "vpn-fr-001.fastervpn.world",
+          "port": 443,
+          "version": 2
+        },
+        "streamSettings": {
+          "network": "hysteria",
+          "security": "tls",
+          "hysteriaSettings": {
+            "version": 2,
+            "auth": "H7mP2xY9kJ4nQ8wR5tF6vB3z"
+          },
+          "tlsSettings": {
+            "serverName": "vpn-fr-001.fastervpn.world",
+            "alpn": [
+              "h3"
+            ]
+          }
+        },
+        "tag": "srv-25"
+      },
+      {
+        "protocol": "hysteria",
+        "settings": {
+          "address": "83.141.84.143",
+          "port": 443,
+          "version": 2
+        },
+        "streamSettings": {
+          "network": "hysteria",
+          "security": "tls",
+          "hysteriaSettings": {
+            "version": 2,
+            "auth": "559d806f-8143-441f-b785-ae61898ce88b"
+          },
+          "tlsSettings": {
+            "serverName": "nl-272-ouuo.tunel-to-russia.site",
+            "alpn": [
+              "h3"
+            ]
+          }
+        },
+        "tag": "srv-26"
+      },
+      {
+        "protocol": "hysteria",
+        "settings": {
+          "address": "45.132.245.195",
+          "port": 57733,
+          "version": 2
+        },
+        "streamSettings": {
+          "network": "hysteria",
+          "security": "tls",
+          "hysteriaSettings": {
+            "version": 2,
+            "auth": "f50c6965-df53-46fb-8015-bb7633af6835"
+          },
+          "tlsSettings": {
+            "serverName": "qq.edgeo.site",
+            "alpn": [
+              "h3"
+            ]
+          }
+        },
+        "tag": "srv-27"
+      },
+      {
+        "protocol": "hysteria",
+        "settings": {
+          "address": "15.204.243.106",
           "port": 2443,
           "version": 2
         },
@@ -792,13 +861,36 @@
             "auth": "b652305a-0c63-4527-8cb3-0ea582076124"
           },
           "tlsSettings": {
-            "serverName": "wa.freeguard.org",
+            "serverName": "rs5.freeguard.org",
             "alpn": [
               "h3"
             ]
           }
         },
-        "tag": "srv-25"
+        "tag": "srv-28"
+      },
+      {
+        "protocol": "hysteria",
+        "settings": {
+          "address": "zaobasg.890718.xyz",
+          "port": 16435,
+          "version": 2
+        },
+        "streamSettings": {
+          "network": "hysteria",
+          "security": "tls",
+          "hysteriaSettings": {
+            "version": 2,
+            "auth": "dca14e9f-0501-4b65-b740-b801c09fd80c"
+          },
+          "tlsSettings": {
+            "serverName": "zaobasg.890718.xyz%2csg",
+            "alpn": [
+              "h3"
+            ]
+          }
+        },
+        "tag": "srv-29"
       },
       {
         "protocol": "hysteria",
@@ -829,53 +921,7 @@
             ]
           }
         },
-        "tag": "srv-26"
-      },
-      {
-        "protocol": "hysteria",
-        "settings": {
-          "address": "23.82.99.162",
-          "port": 2443,
-          "version": 2
-        },
-        "streamSettings": {
-          "network": "hysteria",
-          "security": "tls",
-          "hysteriaSettings": {
-            "version": 2,
-            "auth": "b652305a-0c63-4527-8cb3-0ea582076124"
-          },
-          "tlsSettings": {
-            "serverName": "dal3.freeguard.org",
-            "alpn": [
-              "h3"
-            ]
-          }
-        },
-        "tag": "srv-27"
-      },
-      {
-        "protocol": "hysteria",
-        "settings": {
-          "address": "195.128.101.253",
-          "port": 2443,
-          "version": 2
-        },
-        "streamSettings": {
-          "network": "hysteria",
-          "security": "tls",
-          "hysteriaSettings": {
-            "version": 2,
-            "auth": "b652305a-0c63-4527-8cb3-0ea582076124"
-          },
-          "tlsSettings": {
-            "serverName": "ka2.freeguard.org",
-            "alpn": [
-              "h3"
-            ]
-          }
-        },
-        "tag": "srv-28"
+        "tag": "srv-30"
       },
       {
         "protocol": "hysteria",
@@ -898,7 +944,7 @@
             ]
           }
         },
-        "tag": "srv-29"
+        "tag": "srv-31"
       },
       {
         "protocol": "hysteria",
@@ -921,7 +967,7 @@
             ]
           }
         },
-        "tag": "srv-30"
+        "tag": "srv-32"
       },
       {
         "protocol": "hysteria",
@@ -944,7 +990,7 @@
             ]
           }
         },
-        "tag": "srv-31"
+        "tag": "srv-33"
       },
       {
         "protocol": "hysteria",
@@ -967,30 +1013,7 @@
             ]
           }
         },
-        "tag": "srv-32"
-      },
-      {
-        "protocol": "hysteria",
-        "settings": {
-          "address": "bgp2.abyssvpn.com",
-          "port": 31152,
-          "version": 2
-        },
-        "streamSettings": {
-          "network": "hysteria",
-          "security": "tls",
-          "hysteriaSettings": {
-            "version": 2,
-            "auth": "0768f4c8-8aaa-4f69-aff7-dcc462b93320"
-          },
-          "tlsSettings": {
-            "serverName": "bgp2.abyssvpn.com",
-            "alpn": [
-              "h3"
-            ]
-          }
-        },
-        "tag": "srv-33"
+        "tag": "srv-34"
       },
       {
         "protocol": "hysteria",
@@ -1013,7 +1036,7 @@
             ]
           }
         },
-        "tag": "srv-34"
+        "tag": "srv-35"
       },
       {
         "protocol": "hysteria",
@@ -1036,7 +1059,7 @@
             ]
           }
         },
-        "tag": "srv-35"
+        "tag": "srv-36"
       },
       {
         "protocol": "hysteria",
@@ -1059,7 +1082,7 @@
             ]
           }
         },
-        "tag": "srv-36"
+        "tag": "srv-37"
       },
       {
         "protocol": "hysteria",
@@ -1082,7 +1105,7 @@
             ]
           }
         },
-        "tag": "srv-37"
+        "tag": "srv-38"
       },
       {
         "protocol": "hysteria",
@@ -1105,7 +1128,7 @@
             ]
           }
         },
-        "tag": "srv-38"
+        "tag": "srv-39"
       },
       {
         "protocol": "hysteria",
@@ -1123,29 +1146,6 @@
           },
           "tlsSettings": {
             "serverName": "vpn-sg-001.fastervpn.world",
-            "alpn": [
-              "h3"
-            ]
-          }
-        },
-        "tag": "srv-39"
-      },
-      {
-        "protocol": "hysteria",
-        "settings": {
-          "address": "179.254.94.184",
-          "port": 8443,
-          "version": 2
-        },
-        "streamSettings": {
-          "network": "hysteria",
-          "security": "tls",
-          "hysteriaSettings": {
-            "version": 2,
-            "auth": "0b396097d052915ef304b40d2bda6a2d"
-          },
-          "tlsSettings": {
-            "serverName": "179.254.94.184",
             "alpn": [
               "h3"
             ]
@@ -3773,6 +3773,29 @@
       {
         "protocol": "hysteria",
         "settings": {
+          "address": "91.211.27.231",
+          "port": 42848,
+          "version": 2
+        },
+        "streamSettings": {
+          "network": "hysteria",
+          "security": "tls",
+          "hysteriaSettings": {
+            "version": 2,
+            "auth": "04920673-035c-410d-94e4-5b1469d3fb6f"
+          },
+          "tlsSettings": {
+            "serverName": "171.22.183.158",
+            "alpn": [
+              "h3"
+            ]
+          }
+        },
+        "tag": "srv-0"
+      },
+      {
+        "protocol": "hysteria",
+        "settings": {
           "address": "147.45.149.88",
           "port": 8443,
           "version": 2
@@ -3799,7 +3822,7 @@
             ]
           }
         },
-        "tag": "srv-0"
+        "tag": "srv-1"
       },
       {
         "protocol": "hysteria",
@@ -3822,44 +3845,13 @@
             ]
           }
         },
-        "tag": "srv-1"
-      },
-      {
-        "protocol": "hysteria",
-        "settings": {
-          "address": "89.163.239.238",
-          "port": 8444,
-          "version": 2
-        },
-        "streamSettings": {
-          "network": "hysteria",
-          "security": "tls",
-          "hysteriaSettings": {
-            "version": 2,
-            "auth": "capadm541bb988:fWmRfOcUWJW7wS1SGhbAI1wv",
-            "udpmask": [
-              {
-                "type": "salamander",
-                "settings": {
-                  "password": "3EVwb0oCVHdstdqF"
-                }
-              }
-            ]
-          },
-          "tlsSettings": {
-            "serverName": "vpn.local",
-            "alpn": [
-              "h3"
-            ]
-          }
-        },
         "tag": "srv-2"
       },
       {
         "protocol": "hysteria",
         "settings": {
-          "address": "179.254.94.184",
-          "port": 8443,
+          "address": "bgp2.abyssvpn.com",
+          "port": 31152,
           "version": 2
         },
         "streamSettings": {
@@ -3867,10 +3859,10 @@
           "security": "tls",
           "hysteriaSettings": {
             "version": 2,
-            "auth": "0b396097d052915ef304b40d2bda6a2d"
+            "auth": "0768f4c8-8aaa-4f69-aff7-dcc462b93320"
           },
           "tlsSettings": {
-            "serverName": "off",
+            "serverName": "bgp2.abyssvpn.com",
             "alpn": [
               "h3"
             ]
@@ -3881,8 +3873,8 @@
       {
         "protocol": "hysteria",
         "settings": {
-          "address": "vpn-fr-001.fastervpn.world",
-          "port": 443,
+          "address": "43.156.36.253",
+          "port": 8443,
           "version": 2
         },
         "streamSettings": {
@@ -3890,10 +3882,10 @@
           "security": "tls",
           "hysteriaSettings": {
             "version": 2,
-            "auth": "H7mP2xY9kJ4nQ8wR5tF6vB3z"
+            "auth": "WvH8ooM9hom4KOOJHFJz1x5umE0aV4R0"
           },
           "tlsSettings": {
-            "serverName": "vpn-fr-001.fastervpn.world",
+            "serverName": "43.156.36.253",
             "alpn": [
               "h3"
             ]
@@ -3904,7 +3896,7 @@
       {
         "protocol": "hysteria",
         "settings": {
-          "address": "209.50.228.248",
+          "address": "103.97.91.17",
           "port": 2443,
           "version": 2
         },
@@ -3916,59 +3908,13 @@
             "auth": "b652305a-0c63-4527-8cb3-0ea582076124"
           },
           "tlsSettings": {
-            "serverName": "ma2.freeguard.org",
+            "serverName": "la.freeguard.org",
             "alpn": [
               "h3"
             ]
           }
         },
         "tag": "srv-5"
-      },
-      {
-        "protocol": "hysteria",
-        "settings": {
-          "address": "83.141.84.143",
-          "port": 443,
-          "version": 2
-        },
-        "streamSettings": {
-          "network": "hysteria",
-          "security": "tls",
-          "hysteriaSettings": {
-            "version": 2,
-            "auth": "559d806f-8143-441f-b785-ae61898ce88b"
-          },
-          "tlsSettings": {
-            "serverName": "nl-272-ouuo.tunel-to-russia.site",
-            "alpn": [
-              "h3"
-            ]
-          }
-        },
-        "tag": "srv-6"
-      },
-      {
-        "protocol": "hysteria",
-        "settings": {
-          "address": "45.132.245.195",
-          "port": 57733,
-          "version": 2
-        },
-        "streamSettings": {
-          "network": "hysteria",
-          "security": "tls",
-          "hysteriaSettings": {
-            "version": 2,
-            "auth": "f50c6965-df53-46fb-8015-bb7633af6835"
-          },
-          "tlsSettings": {
-            "serverName": "qq.edgeo.site",
-            "alpn": [
-              "h3"
-            ]
-          }
-        },
-        "tag": "srv-7"
       },
       {
         "protocol": "hysteria",
@@ -3999,7 +3945,7 @@
             ]
           }
         },
-        "tag": "srv-8"
+        "tag": "srv-6"
       },
       {
         "protocol": "hysteria",
@@ -4022,12 +3968,35 @@
             ]
           }
         },
-        "tag": "srv-9"
+        "tag": "srv-7"
       },
       {
         "protocol": "hysteria",
         "settings": {
-          "address": "23.80.89.75",
+          "address": "171.22.183.158",
+          "port": 42848,
+          "version": 2
+        },
+        "streamSettings": {
+          "network": "hysteria",
+          "security": "tls",
+          "hysteriaSettings": {
+            "version": 2,
+            "auth": "04920673-035c-410d-94e4-5b1469d3fb6f"
+          },
+          "tlsSettings": {
+            "serverName": "171.22.183.158",
+            "alpn": [
+              "h3"
+            ]
+          }
+        },
+        "tag": "srv-8"
+      },
+      {
+        "protocol": "hysteria",
+        "settings": {
+          "address": "23.82.99.162",
           "port": 2443,
           "version": 2
         },
@@ -4039,13 +4008,13 @@
             "auth": "b652305a-0c63-4527-8cb3-0ea582076124"
           },
           "tlsSettings": {
-            "serverName": "la7.freeguard.org",
+            "serverName": "dal3.freeguard.org",
             "alpn": [
               "h3"
             ]
           }
         },
-        "tag": "srv-10"
+        "tag": "srv-9"
       },
       {
         "protocol": "hysteria",
@@ -4068,12 +4037,12 @@
             ]
           }
         },
-        "tag": "srv-11"
+        "tag": "srv-10"
       },
       {
         "protocol": "hysteria",
         "settings": {
-          "address": "15.204.243.106",
+          "address": "151.242.189.247",
           "port": 2443,
           "version": 2
         },
@@ -4085,13 +4054,136 @@
             "auth": "b652305a-0c63-4527-8cb3-0ea582076124"
           },
           "tlsSettings": {
-            "serverName": "rs5.freeguard.org",
+            "serverName": "tw2.freeguard.org",
+            "alpn": [
+              "h3"
+            ]
+          }
+        },
+        "tag": "srv-11"
+      },
+      {
+        "protocol": "hysteria",
+        "settings": {
+          "address": "89.163.239.238",
+          "port": 8444,
+          "version": 2
+        },
+        "streamSettings": {
+          "network": "hysteria",
+          "security": "tls",
+          "hysteriaSettings": {
+            "version": 2,
+            "auth": "capadm541bb988:fWmRfOcUWJW7wS1SGhbAI1wv",
+            "udpmask": [
+              {
+                "type": "salamander",
+                "settings": {
+                  "password": "3EVwb0oCVHdstdqF"
+                }
+              }
+            ]
+          },
+          "tlsSettings": {
+            "serverName": "vpn.local",
             "alpn": [
               "h3"
             ]
           }
         },
         "tag": "srv-12"
+      },
+      {
+        "protocol": "hysteria",
+        "settings": {
+          "address": "hy0.kipfel.dev",
+          "port": 33000,
+          "version": 2
+        },
+        "streamSettings": {
+          "network": "hysteria",
+          "security": "tls",
+          "hysteriaSettings": {
+            "version": 2,
+            "auth": "21a94b87-449a-4542-8537-af5f97599d5b"
+          },
+          "tlsSettings": {
+            "serverName": "hy0.kipfel.dev",
+            "alpn": [
+              "h3"
+            ]
+          }
+        },
+        "tag": "srv-13"
+      },
+      {
+        "protocol": "hysteria",
+        "settings": {
+          "address": "bgp3.abyssvpn.com",
+          "port": 31151,
+          "version": 2
+        },
+        "streamSettings": {
+          "network": "hysteria",
+          "security": "tls",
+          "hysteriaSettings": {
+            "version": 2,
+            "auth": "0768f4c8-8aaa-4f69-aff7-dcc462b93320"
+          },
+          "tlsSettings": {
+            "serverName": "bgp3.abyssvpn.com",
+            "alpn": [
+              "h3"
+            ]
+          }
+        },
+        "tag": "srv-14"
+      },
+      {
+        "protocol": "hysteria",
+        "settings": {
+          "address": "179.254.94.184",
+          "port": 8443,
+          "version": 2
+        },
+        "streamSettings": {
+          "network": "hysteria",
+          "security": "tls",
+          "hysteriaSettings": {
+            "version": 2,
+            "auth": "0b396097d052915ef304b40d2bda6a2d"
+          },
+          "tlsSettings": {
+            "serverName": "179.254.94.184",
+            "alpn": [
+              "h3"
+            ]
+          }
+        },
+        "tag": "srv-15"
+      },
+      {
+        "protocol": "hysteria",
+        "settings": {
+          "address": "209.50.228.248",
+          "port": 2443,
+          "version": 2
+        },
+        "streamSettings": {
+          "network": "hysteria",
+          "security": "tls",
+          "hysteriaSettings": {
+            "version": 2,
+            "auth": "b652305a-0c63-4527-8cb3-0ea582076124"
+          },
+          "tlsSettings": {
+            "serverName": "ma2.freeguard.org",
+            "alpn": [
+              "h3"
+            ]
+          }
+        },
+        "tag": "srv-16"
       },
       {
         "protocol": "hysteria",
@@ -4122,99 +4214,53 @@
             ]
           }
         },
-        "tag": "srv-13"
-      },
-      {
-        "protocol": "hysteria",
-        "settings": {
-          "address": "91.211.27.231",
-          "port": 42848,
-          "version": 2
-        },
-        "streamSettings": {
-          "network": "hysteria",
-          "security": "tls",
-          "hysteriaSettings": {
-            "version": 2,
-            "auth": "04920673-035c-410d-94e4-5b1469d3fb6f"
-          },
-          "tlsSettings": {
-            "serverName": "171.22.183.158",
-            "alpn": [
-              "h3"
-            ]
-          }
-        },
-        "tag": "srv-14"
-      },
-      {
-        "protocol": "hysteria",
-        "settings": {
-          "address": "151.242.189.247",
-          "port": 2443,
-          "version": 2
-        },
-        "streamSettings": {
-          "network": "hysteria",
-          "security": "tls",
-          "hysteriaSettings": {
-            "version": 2,
-            "auth": "b652305a-0c63-4527-8cb3-0ea582076124"
-          },
-          "tlsSettings": {
-            "serverName": "tw2.freeguard.org",
-            "alpn": [
-              "h3"
-            ]
-          }
-        },
-        "tag": "srv-15"
-      },
-      {
-        "protocol": "hysteria",
-        "settings": {
-          "address": "43.156.36.253",
-          "port": 8443,
-          "version": 2
-        },
-        "streamSettings": {
-          "network": "hysteria",
-          "security": "tls",
-          "hysteriaSettings": {
-            "version": 2,
-            "auth": "WvH8ooM9hom4KOOJHFJz1x5umE0aV4R0"
-          },
-          "tlsSettings": {
-            "serverName": "43.156.36.253",
-            "alpn": [
-              "h3"
-            ]
-          }
-        },
-        "tag": "srv-16"
-      },
-      {
-        "protocol": "hysteria",
-        "settings": {
-          "address": "103.97.91.17",
-          "port": 2443,
-          "version": 2
-        },
-        "streamSettings": {
-          "network": "hysteria",
-          "security": "tls",
-          "hysteriaSettings": {
-            "version": 2,
-            "auth": "b652305a-0c63-4527-8cb3-0ea582076124"
-          },
-          "tlsSettings": {
-            "serverName": "la.freeguard.org",
-            "alpn": [
-              "h3"
-            ]
-          }
-        },
         "tag": "srv-17"
+      },
+      {
+        "protocol": "hysteria",
+        "settings": {
+          "address": "134.65.224.86",
+          "port": 33000,
+          "version": 2
+        },
+        "streamSettings": {
+          "network": "hysteria",
+          "security": "tls",
+          "hysteriaSettings": {
+            "version": 2,
+            "auth": "21a94b87-449a-4542-8537-af5f97599d5b"
+          },
+          "tlsSettings": {
+            "serverName": "hy1.kipfel.dev",
+            "alpn": [
+              "h3"
+            ]
+          }
+        },
+        "tag": "srv-18"
+      },
+      {
+        "protocol": "hysteria",
+        "settings": {
+          "address": "195.128.101.253",
+          "port": 2443,
+          "version": 2
+        },
+        "streamSettings": {
+          "network": "hysteria",
+          "security": "tls",
+          "hysteriaSettings": {
+            "version": 2,
+            "auth": "b652305a-0c63-4527-8cb3-0ea582076124"
+          },
+          "tlsSettings": {
+            "serverName": "ka2.freeguard.org",
+            "alpn": [
+              "h3"
+            ]
+          }
+        },
+        "tag": "srv-19"
       },
       {
         "protocol": "hysteria",
@@ -4237,53 +4283,53 @@
             ]
           }
         },
-        "tag": "srv-18"
-      },
-      {
-        "protocol": "hysteria",
-        "settings": {
-          "address": "zaobasg.890718.xyz",
-          "port": 16435,
-          "version": 2
-        },
-        "streamSettings": {
-          "network": "hysteria",
-          "security": "tls",
-          "hysteriaSettings": {
-            "version": 2,
-            "auth": "dca14e9f-0501-4b65-b740-b801c09fd80c"
-          },
-          "tlsSettings": {
-            "serverName": "zaobasg.890718.xyz%2csg",
-            "alpn": [
-              "h3"
-            ]
-          }
-        },
-        "tag": "srv-19"
-      },
-      {
-        "protocol": "hysteria",
-        "settings": {
-          "address": "171.22.183.158",
-          "port": 42848,
-          "version": 2
-        },
-        "streamSettings": {
-          "network": "hysteria",
-          "security": "tls",
-          "hysteriaSettings": {
-            "version": 2,
-            "auth": "04920673-035c-410d-94e4-5b1469d3fb6f"
-          },
-          "tlsSettings": {
-            "serverName": "171.22.183.158",
-            "alpn": [
-              "h3"
-            ]
-          }
-        },
         "tag": "srv-20"
+      },
+      {
+        "protocol": "hysteria",
+        "settings": {
+          "address": "23.81.37.216",
+          "port": 2443,
+          "version": 2
+        },
+        "streamSettings": {
+          "network": "hysteria",
+          "security": "tls",
+          "hysteriaSettings": {
+            "version": 2,
+            "auth": "b652305a-0c63-4527-8cb3-0ea582076124"
+          },
+          "tlsSettings": {
+            "serverName": "wa.freeguard.org",
+            "alpn": [
+              "h3"
+            ]
+          }
+        },
+        "tag": "srv-21"
+      },
+      {
+        "protocol": "hysteria",
+        "settings": {
+          "address": "23.80.89.75",
+          "port": 2443,
+          "version": 2
+        },
+        "streamSettings": {
+          "network": "hysteria",
+          "security": "tls",
+          "hysteriaSettings": {
+            "version": 2,
+            "auth": "b652305a-0c63-4527-8cb3-0ea582076124"
+          },
+          "tlsSettings": {
+            "serverName": "la7.freeguard.org",
+            "alpn": [
+              "h3"
+            ]
+          }
+        },
+        "tag": "srv-22"
       },
       {
         "protocol": "hysteria",
@@ -4314,59 +4360,13 @@
             ]
           }
         },
-        "tag": "srv-21"
-      },
-      {
-        "protocol": "hysteria",
-        "settings": {
-          "address": "hy0.kipfel.dev",
-          "port": 33000,
-          "version": 2
-        },
-        "streamSettings": {
-          "network": "hysteria",
-          "security": "tls",
-          "hysteriaSettings": {
-            "version": 2,
-            "auth": "21a94b87-449a-4542-8537-af5f97599d5b"
-          },
-          "tlsSettings": {
-            "serverName": "hy0.kipfel.dev",
-            "alpn": [
-              "h3"
-            ]
-          }
-        },
-        "tag": "srv-22"
-      },
-      {
-        "protocol": "hysteria",
-        "settings": {
-          "address": "134.65.224.86",
-          "port": 33000,
-          "version": 2
-        },
-        "streamSettings": {
-          "network": "hysteria",
-          "security": "tls",
-          "hysteriaSettings": {
-            "version": 2,
-            "auth": "21a94b87-449a-4542-8537-af5f97599d5b"
-          },
-          "tlsSettings": {
-            "serverName": "hy1.kipfel.dev",
-            "alpn": [
-              "h3"
-            ]
-          }
-        },
         "tag": "srv-23"
       },
       {
         "protocol": "hysteria",
         "settings": {
-          "address": "bgp3.abyssvpn.com",
-          "port": 31151,
+          "address": "179.254.94.184",
+          "port": 8443,
           "version": 2
         },
         "streamSettings": {
@@ -4374,10 +4374,10 @@
           "security": "tls",
           "hysteriaSettings": {
             "version": 2,
-            "auth": "0768f4c8-8aaa-4f69-aff7-dcc462b93320"
+            "auth": "0b396097d052915ef304b40d2bda6a2d"
           },
           "tlsSettings": {
-            "serverName": "bgp3.abyssvpn.com",
+            "serverName": "off",
             "alpn": [
               "h3"
             ]
@@ -4388,7 +4388,76 @@
       {
         "protocol": "hysteria",
         "settings": {
-          "address": "23.81.37.216",
+          "address": "vpn-fr-001.fastervpn.world",
+          "port": 443,
+          "version": 2
+        },
+        "streamSettings": {
+          "network": "hysteria",
+          "security": "tls",
+          "hysteriaSettings": {
+            "version": 2,
+            "auth": "H7mP2xY9kJ4nQ8wR5tF6vB3z"
+          },
+          "tlsSettings": {
+            "serverName": "vpn-fr-001.fastervpn.world",
+            "alpn": [
+              "h3"
+            ]
+          }
+        },
+        "tag": "srv-25"
+      },
+      {
+        "protocol": "hysteria",
+        "settings": {
+          "address": "83.141.84.143",
+          "port": 443,
+          "version": 2
+        },
+        "streamSettings": {
+          "network": "hysteria",
+          "security": "tls",
+          "hysteriaSettings": {
+            "version": 2,
+            "auth": "559d806f-8143-441f-b785-ae61898ce88b"
+          },
+          "tlsSettings": {
+            "serverName": "nl-272-ouuo.tunel-to-russia.site",
+            "alpn": [
+              "h3"
+            ]
+          }
+        },
+        "tag": "srv-26"
+      },
+      {
+        "protocol": "hysteria",
+        "settings": {
+          "address": "45.132.245.195",
+          "port": 57733,
+          "version": 2
+        },
+        "streamSettings": {
+          "network": "hysteria",
+          "security": "tls",
+          "hysteriaSettings": {
+            "version": 2,
+            "auth": "f50c6965-df53-46fb-8015-bb7633af6835"
+          },
+          "tlsSettings": {
+            "serverName": "qq.edgeo.site",
+            "alpn": [
+              "h3"
+            ]
+          }
+        },
+        "tag": "srv-27"
+      },
+      {
+        "protocol": "hysteria",
+        "settings": {
+          "address": "15.204.243.106",
           "port": 2443,
           "version": 2
         },
@@ -4400,13 +4469,36 @@
             "auth": "b652305a-0c63-4527-8cb3-0ea582076124"
           },
           "tlsSettings": {
-            "serverName": "wa.freeguard.org",
+            "serverName": "rs5.freeguard.org",
             "alpn": [
               "h3"
             ]
           }
         },
-        "tag": "srv-25"
+        "tag": "srv-28"
+      },
+      {
+        "protocol": "hysteria",
+        "settings": {
+          "address": "zaobasg.890718.xyz",
+          "port": 16435,
+          "version": 2
+        },
+        "streamSettings": {
+          "network": "hysteria",
+          "security": "tls",
+          "hysteriaSettings": {
+            "version": 2,
+            "auth": "dca14e9f-0501-4b65-b740-b801c09fd80c"
+          },
+          "tlsSettings": {
+            "serverName": "zaobasg.890718.xyz%2csg",
+            "alpn": [
+              "h3"
+            ]
+          }
+        },
+        "tag": "srv-29"
       },
       {
         "protocol": "hysteria",
@@ -4437,53 +4529,7 @@
             ]
           }
         },
-        "tag": "srv-26"
-      },
-      {
-        "protocol": "hysteria",
-        "settings": {
-          "address": "23.82.99.162",
-          "port": 2443,
-          "version": 2
-        },
-        "streamSettings": {
-          "network": "hysteria",
-          "security": "tls",
-          "hysteriaSettings": {
-            "version": 2,
-            "auth": "b652305a-0c63-4527-8cb3-0ea582076124"
-          },
-          "tlsSettings": {
-            "serverName": "dal3.freeguard.org",
-            "alpn": [
-              "h3"
-            ]
-          }
-        },
-        "tag": "srv-27"
-      },
-      {
-        "protocol": "hysteria",
-        "settings": {
-          "address": "195.128.101.253",
-          "port": 2443,
-          "version": 2
-        },
-        "streamSettings": {
-          "network": "hysteria",
-          "security": "tls",
-          "hysteriaSettings": {
-            "version": 2,
-            "auth": "b652305a-0c63-4527-8cb3-0ea582076124"
-          },
-          "tlsSettings": {
-            "serverName": "ka2.freeguard.org",
-            "alpn": [
-              "h3"
-            ]
-          }
-        },
-        "tag": "srv-28"
+        "tag": "srv-30"
       },
       {
         "protocol": "hysteria",
@@ -4506,7 +4552,7 @@
             ]
           }
         },
-        "tag": "srv-29"
+        "tag": "srv-31"
       },
       {
         "protocol": "hysteria",
@@ -4529,7 +4575,7 @@
             ]
           }
         },
-        "tag": "srv-30"
+        "tag": "srv-32"
       },
       {
         "protocol": "hysteria",
@@ -4552,7 +4598,7 @@
             ]
           }
         },
-        "tag": "srv-31"
+        "tag": "srv-33"
       },
       {
         "protocol": "hysteria",
@@ -4575,30 +4621,7 @@
             ]
           }
         },
-        "tag": "srv-32"
-      },
-      {
-        "protocol": "hysteria",
-        "settings": {
-          "address": "bgp2.abyssvpn.com",
-          "port": 31152,
-          "version": 2
-        },
-        "streamSettings": {
-          "network": "hysteria",
-          "security": "tls",
-          "hysteriaSettings": {
-            "version": 2,
-            "auth": "0768f4c8-8aaa-4f69-aff7-dcc462b93320"
-          },
-          "tlsSettings": {
-            "serverName": "bgp2.abyssvpn.com",
-            "alpn": [
-              "h3"
-            ]
-          }
-        },
-        "tag": "srv-33"
+        "tag": "srv-34"
       },
       {
         "protocol": "hysteria",
@@ -4621,7 +4644,7 @@
             ]
           }
         },
-        "tag": "srv-34"
+        "tag": "srv-35"
       },
       {
         "protocol": "hysteria",
@@ -4644,7 +4667,7 @@
             ]
           }
         },
-        "tag": "srv-35"
+        "tag": "srv-36"
       },
       {
         "protocol": "hysteria",
@@ -4667,7 +4690,7 @@
             ]
           }
         },
-        "tag": "srv-36"
+        "tag": "srv-37"
       },
       {
         "protocol": "hysteria",
@@ -4690,7 +4713,7 @@
             ]
           }
         },
-        "tag": "srv-37"
+        "tag": "srv-38"
       },
       {
         "protocol": "hysteria",
@@ -4713,7 +4736,7 @@
             ]
           }
         },
-        "tag": "srv-38"
+        "tag": "srv-39"
       },
       {
         "protocol": "hysteria",
@@ -4731,29 +4754,6 @@
           },
           "tlsSettings": {
             "serverName": "vpn-sg-001.fastervpn.world",
-            "alpn": [
-              "h3"
-            ]
-          }
-        },
-        "tag": "srv-39"
-      },
-      {
-        "protocol": "hysteria",
-        "settings": {
-          "address": "179.254.94.184",
-          "port": 8443,
-          "version": 2
-        },
-        "streamSettings": {
-          "network": "hysteria",
-          "security": "tls",
-          "hysteriaSettings": {
-            "version": 2,
-            "auth": "0b396097d052915ef304b40d2bda6a2d"
-          },
-          "tlsSettings": {
-            "serverName": "179.254.94.184",
             "alpn": [
               "h3"
             ]
@@ -7381,6 +7381,29 @@
       {
         "protocol": "hysteria",
         "settings": {
+          "address": "91.211.27.231",
+          "port": 42848,
+          "version": 2
+        },
+        "streamSettings": {
+          "network": "hysteria",
+          "security": "tls",
+          "hysteriaSettings": {
+            "version": 2,
+            "auth": "04920673-035c-410d-94e4-5b1469d3fb6f"
+          },
+          "tlsSettings": {
+            "serverName": "171.22.183.158",
+            "alpn": [
+              "h3"
+            ]
+          }
+        },
+        "tag": "srv-0"
+      },
+      {
+        "protocol": "hysteria",
+        "settings": {
           "address": "147.45.149.88",
           "port": 8443,
           "version": 2
@@ -7407,7 +7430,7 @@
             ]
           }
         },
-        "tag": "srv-0"
+        "tag": "srv-1"
       },
       {
         "protocol": "hysteria",
@@ -7430,44 +7453,13 @@
             ]
           }
         },
-        "tag": "srv-1"
-      },
-      {
-        "protocol": "hysteria",
-        "settings": {
-          "address": "89.163.239.238",
-          "port": 8444,
-          "version": 2
-        },
-        "streamSettings": {
-          "network": "hysteria",
-          "security": "tls",
-          "hysteriaSettings": {
-            "version": 2,
-            "auth": "capadm541bb988:fWmRfOcUWJW7wS1SGhbAI1wv",
-            "udpmask": [
-              {
-                "type": "salamander",
-                "settings": {
-                  "password": "3EVwb0oCVHdstdqF"
-                }
-              }
-            ]
-          },
-          "tlsSettings": {
-            "serverName": "vpn.local",
-            "alpn": [
-              "h3"
-            ]
-          }
-        },
         "tag": "srv-2"
       },
       {
         "protocol": "hysteria",
         "settings": {
-          "address": "179.254.94.184",
-          "port": 8443,
+          "address": "bgp2.abyssvpn.com",
+          "port": 31152,
           "version": 2
         },
         "streamSettings": {
@@ -7475,10 +7467,10 @@
           "security": "tls",
           "hysteriaSettings": {
             "version": 2,
-            "auth": "0b396097d052915ef304b40d2bda6a2d"
+            "auth": "0768f4c8-8aaa-4f69-aff7-dcc462b93320"
           },
           "tlsSettings": {
-            "serverName": "off",
+            "serverName": "bgp2.abyssvpn.com",
             "alpn": [
               "h3"
             ]
@@ -7489,8 +7481,8 @@
       {
         "protocol": "hysteria",
         "settings": {
-          "address": "vpn-fr-001.fastervpn.world",
-          "port": 443,
+          "address": "43.156.36.253",
+          "port": 8443,
           "version": 2
         },
         "streamSettings": {
@@ -7498,10 +7490,10 @@
           "security": "tls",
           "hysteriaSettings": {
             "version": 2,
-            "auth": "H7mP2xY9kJ4nQ8wR5tF6vB3z"
+            "auth": "WvH8ooM9hom4KOOJHFJz1x5umE0aV4R0"
           },
           "tlsSettings": {
-            "serverName": "vpn-fr-001.fastervpn.world",
+            "serverName": "43.156.36.253",
             "alpn": [
               "h3"
             ]
@@ -7512,7 +7504,7 @@
       {
         "protocol": "hysteria",
         "settings": {
-          "address": "209.50.228.248",
+          "address": "103.97.91.17",
           "port": 2443,
           "version": 2
         },
@@ -7524,59 +7516,13 @@
             "auth": "b652305a-0c63-4527-8cb3-0ea582076124"
           },
           "tlsSettings": {
-            "serverName": "ma2.freeguard.org",
+            "serverName": "la.freeguard.org",
             "alpn": [
               "h3"
             ]
           }
         },
         "tag": "srv-5"
-      },
-      {
-        "protocol": "hysteria",
-        "settings": {
-          "address": "83.141.84.143",
-          "port": 443,
-          "version": 2
-        },
-        "streamSettings": {
-          "network": "hysteria",
-          "security": "tls",
-          "hysteriaSettings": {
-            "version": 2,
-            "auth": "559d806f-8143-441f-b785-ae61898ce88b"
-          },
-          "tlsSettings": {
-            "serverName": "nl-272-ouuo.tunel-to-russia.site",
-            "alpn": [
-              "h3"
-            ]
-          }
-        },
-        "tag": "srv-6"
-      },
-      {
-        "protocol": "hysteria",
-        "settings": {
-          "address": "45.132.245.195",
-          "port": 57733,
-          "version": 2
-        },
-        "streamSettings": {
-          "network": "hysteria",
-          "security": "tls",
-          "hysteriaSettings": {
-            "version": 2,
-            "auth": "f50c6965-df53-46fb-8015-bb7633af6835"
-          },
-          "tlsSettings": {
-            "serverName": "qq.edgeo.site",
-            "alpn": [
-              "h3"
-            ]
-          }
-        },
-        "tag": "srv-7"
       },
       {
         "protocol": "hysteria",
@@ -7607,7 +7553,7 @@
             ]
           }
         },
-        "tag": "srv-8"
+        "tag": "srv-6"
       },
       {
         "protocol": "hysteria",
@@ -7630,12 +7576,35 @@
             ]
           }
         },
-        "tag": "srv-9"
+        "tag": "srv-7"
       },
       {
         "protocol": "hysteria",
         "settings": {
-          "address": "23.80.89.75",
+          "address": "171.22.183.158",
+          "port": 42848,
+          "version": 2
+        },
+        "streamSettings": {
+          "network": "hysteria",
+          "security": "tls",
+          "hysteriaSettings": {
+            "version": 2,
+            "auth": "04920673-035c-410d-94e4-5b1469d3fb6f"
+          },
+          "tlsSettings": {
+            "serverName": "171.22.183.158",
+            "alpn": [
+              "h3"
+            ]
+          }
+        },
+        "tag": "srv-8"
+      },
+      {
+        "protocol": "hysteria",
+        "settings": {
+          "address": "23.82.99.162",
           "port": 2443,
           "version": 2
         },
@@ -7647,13 +7616,13 @@
             "auth": "b652305a-0c63-4527-8cb3-0ea582076124"
           },
           "tlsSettings": {
-            "serverName": "la7.freeguard.org",
+            "serverName": "dal3.freeguard.org",
             "alpn": [
               "h3"
             ]
           }
         },
-        "tag": "srv-10"
+        "tag": "srv-9"
       },
       {
         "protocol": "hysteria",
@@ -7676,12 +7645,12 @@
             ]
           }
         },
-        "tag": "srv-11"
+        "tag": "srv-10"
       },
       {
         "protocol": "hysteria",
         "settings": {
-          "address": "15.204.243.106",
+          "address": "151.242.189.247",
           "port": 2443,
           "version": 2
         },
@@ -7693,13 +7662,136 @@
             "auth": "b652305a-0c63-4527-8cb3-0ea582076124"
           },
           "tlsSettings": {
-            "serverName": "rs5.freeguard.org",
+            "serverName": "tw2.freeguard.org",
+            "alpn": [
+              "h3"
+            ]
+          }
+        },
+        "tag": "srv-11"
+      },
+      {
+        "protocol": "hysteria",
+        "settings": {
+          "address": "89.163.239.238",
+          "port": 8444,
+          "version": 2
+        },
+        "streamSettings": {
+          "network": "hysteria",
+          "security": "tls",
+          "hysteriaSettings": {
+            "version": 2,
+            "auth": "capadm541bb988:fWmRfOcUWJW7wS1SGhbAI1wv",
+            "udpmask": [
+              {
+                "type": "salamander",
+                "settings": {
+                  "password": "3EVwb0oCVHdstdqF"
+                }
+              }
+            ]
+          },
+          "tlsSettings": {
+            "serverName": "vpn.local",
             "alpn": [
               "h3"
             ]
           }
         },
         "tag": "srv-12"
+      },
+      {
+        "protocol": "hysteria",
+        "settings": {
+          "address": "hy0.kipfel.dev",
+          "port": 33000,
+          "version": 2
+        },
+        "streamSettings": {
+          "network": "hysteria",
+          "security": "tls",
+          "hysteriaSettings": {
+            "version": 2,
+            "auth": "21a94b87-449a-4542-8537-af5f97599d5b"
+          },
+          "tlsSettings": {
+            "serverName": "hy0.kipfel.dev",
+            "alpn": [
+              "h3"
+            ]
+          }
+        },
+        "tag": "srv-13"
+      },
+      {
+        "protocol": "hysteria",
+        "settings": {
+          "address": "bgp3.abyssvpn.com",
+          "port": 31151,
+          "version": 2
+        },
+        "streamSettings": {
+          "network": "hysteria",
+          "security": "tls",
+          "hysteriaSettings": {
+            "version": 2,
+            "auth": "0768f4c8-8aaa-4f69-aff7-dcc462b93320"
+          },
+          "tlsSettings": {
+            "serverName": "bgp3.abyssvpn.com",
+            "alpn": [
+              "h3"
+            ]
+          }
+        },
+        "tag": "srv-14"
+      },
+      {
+        "protocol": "hysteria",
+        "settings": {
+          "address": "179.254.94.184",
+          "port": 8443,
+          "version": 2
+        },
+        "streamSettings": {
+          "network": "hysteria",
+          "security": "tls",
+          "hysteriaSettings": {
+            "version": 2,
+            "auth": "0b396097d052915ef304b40d2bda6a2d"
+          },
+          "tlsSettings": {
+            "serverName": "179.254.94.184",
+            "alpn": [
+              "h3"
+            ]
+          }
+        },
+        "tag": "srv-15"
+      },
+      {
+        "protocol": "hysteria",
+        "settings": {
+          "address": "209.50.228.248",
+          "port": 2443,
+          "version": 2
+        },
+        "streamSettings": {
+          "network": "hysteria",
+          "security": "tls",
+          "hysteriaSettings": {
+            "version": 2,
+            "auth": "b652305a-0c63-4527-8cb3-0ea582076124"
+          },
+          "tlsSettings": {
+            "serverName": "ma2.freeguard.org",
+            "alpn": [
+              "h3"
+            ]
+          }
+        },
+        "tag": "srv-16"
       },
       {
         "protocol": "hysteria",
@@ -7730,99 +7822,53 @@
             ]
           }
         },
-        "tag": "srv-13"
-      },
-      {
-        "protocol": "hysteria",
-        "settings": {
-          "address": "91.211.27.231",
-          "port": 42848,
-          "version": 2
-        },
-        "streamSettings": {
-          "network": "hysteria",
-          "security": "tls",
-          "hysteriaSettings": {
-            "version": 2,
-            "auth": "04920673-035c-410d-94e4-5b1469d3fb6f"
-          },
-          "tlsSettings": {
-            "serverName": "171.22.183.158",
-            "alpn": [
-              "h3"
-            ]
-          }
-        },
-        "tag": "srv-14"
-      },
-      {
-        "protocol": "hysteria",
-        "settings": {
-          "address": "151.242.189.247",
-          "port": 2443,
-          "version": 2
-        },
-        "streamSettings": {
-          "network": "hysteria",
-          "security": "tls",
-          "hysteriaSettings": {
-            "version": 2,
-            "auth": "b652305a-0c63-4527-8cb3-0ea582076124"
-          },
-          "tlsSettings": {
-            "serverName": "tw2.freeguard.org",
-            "alpn": [
-              "h3"
-            ]
-          }
-        },
-        "tag": "srv-15"
-      },
-      {
-        "protocol": "hysteria",
-        "settings": {
-          "address": "43.156.36.253",
-          "port": 8443,
-          "version": 2
-        },
-        "streamSettings": {
-          "network": "hysteria",
-          "security": "tls",
-          "hysteriaSettings": {
-            "version": 2,
-            "auth": "WvH8ooM9hom4KOOJHFJz1x5umE0aV4R0"
-          },
-          "tlsSettings": {
-            "serverName": "43.156.36.253",
-            "alpn": [
-              "h3"
-            ]
-          }
-        },
-        "tag": "srv-16"
-      },
-      {
-        "protocol": "hysteria",
-        "settings": {
-          "address": "103.97.91.17",
-          "port": 2443,
-          "version": 2
-        },
-        "streamSettings": {
-          "network": "hysteria",
-          "security": "tls",
-          "hysteriaSettings": {
-            "version": 2,
-            "auth": "b652305a-0c63-4527-8cb3-0ea582076124"
-          },
-          "tlsSettings": {
-            "serverName": "la.freeguard.org",
-            "alpn": [
-              "h3"
-            ]
-          }
-        },
         "tag": "srv-17"
+      },
+      {
+        "protocol": "hysteria",
+        "settings": {
+          "address": "134.65.224.86",
+          "port": 33000,
+          "version": 2
+        },
+        "streamSettings": {
+          "network": "hysteria",
+          "security": "tls",
+          "hysteriaSettings": {
+            "version": 2,
+            "auth": "21a94b87-449a-4542-8537-af5f97599d5b"
+          },
+          "tlsSettings": {
+            "serverName": "hy1.kipfel.dev",
+            "alpn": [
+              "h3"
+            ]
+          }
+        },
+        "tag": "srv-18"
+      },
+      {
+        "protocol": "hysteria",
+        "settings": {
+          "address": "195.128.101.253",
+          "port": 2443,
+          "version": 2
+        },
+        "streamSettings": {
+          "network": "hysteria",
+          "security": "tls",
+          "hysteriaSettings": {
+            "version": 2,
+            "auth": "b652305a-0c63-4527-8cb3-0ea582076124"
+          },
+          "tlsSettings": {
+            "serverName": "ka2.freeguard.org",
+            "alpn": [
+              "h3"
+            ]
+          }
+        },
+        "tag": "srv-19"
       },
       {
         "protocol": "hysteria",
@@ -7845,53 +7891,53 @@
             ]
           }
         },
-        "tag": "srv-18"
-      },
-      {
-        "protocol": "hysteria",
-        "settings": {
-          "address": "zaobasg.890718.xyz",
-          "port": 16435,
-          "version": 2
-        },
-        "streamSettings": {
-          "network": "hysteria",
-          "security": "tls",
-          "hysteriaSettings": {
-            "version": 2,
-            "auth": "dca14e9f-0501-4b65-b740-b801c09fd80c"
-          },
-          "tlsSettings": {
-            "serverName": "zaobasg.890718.xyz%2csg",
-            "alpn": [
-              "h3"
-            ]
-          }
-        },
-        "tag": "srv-19"
-      },
-      {
-        "protocol": "hysteria",
-        "settings": {
-          "address": "171.22.183.158",
-          "port": 42848,
-          "version": 2
-        },
-        "streamSettings": {
-          "network": "hysteria",
-          "security": "tls",
-          "hysteriaSettings": {
-            "version": 2,
-            "auth": "04920673-035c-410d-94e4-5b1469d3fb6f"
-          },
-          "tlsSettings": {
-            "serverName": "171.22.183.158",
-            "alpn": [
-              "h3"
-            ]
-          }
-        },
         "tag": "srv-20"
+      },
+      {
+        "protocol": "hysteria",
+        "settings": {
+          "address": "23.81.37.216",
+          "port": 2443,
+          "version": 2
+        },
+        "streamSettings": {
+          "network": "hysteria",
+          "security": "tls",
+          "hysteriaSettings": {
+            "version": 2,
+            "auth": "b652305a-0c63-4527-8cb3-0ea582076124"
+          },
+          "tlsSettings": {
+            "serverName": "wa.freeguard.org",
+            "alpn": [
+              "h3"
+            ]
+          }
+        },
+        "tag": "srv-21"
+      },
+      {
+        "protocol": "hysteria",
+        "settings": {
+          "address": "23.80.89.75",
+          "port": 2443,
+          "version": 2
+        },
+        "streamSettings": {
+          "network": "hysteria",
+          "security": "tls",
+          "hysteriaSettings": {
+            "version": 2,
+            "auth": "b652305a-0c63-4527-8cb3-0ea582076124"
+          },
+          "tlsSettings": {
+            "serverName": "la7.freeguard.org",
+            "alpn": [
+              "h3"
+            ]
+          }
+        },
+        "tag": "srv-22"
       },
       {
         "protocol": "hysteria",
@@ -7922,59 +7968,13 @@
             ]
           }
         },
-        "tag": "srv-21"
-      },
-      {
-        "protocol": "hysteria",
-        "settings": {
-          "address": "hy0.kipfel.dev",
-          "port": 33000,
-          "version": 2
-        },
-        "streamSettings": {
-          "network": "hysteria",
-          "security": "tls",
-          "hysteriaSettings": {
-            "version": 2,
-            "auth": "21a94b87-449a-4542-8537-af5f97599d5b"
-          },
-          "tlsSettings": {
-            "serverName": "hy0.kipfel.dev",
-            "alpn": [
-              "h3"
-            ]
-          }
-        },
-        "tag": "srv-22"
-      },
-      {
-        "protocol": "hysteria",
-        "settings": {
-          "address": "134.65.224.86",
-          "port": 33000,
-          "version": 2
-        },
-        "streamSettings": {
-          "network": "hysteria",
-          "security": "tls",
-          "hysteriaSettings": {
-            "version": 2,
-            "auth": "21a94b87-449a-4542-8537-af5f97599d5b"
-          },
-          "tlsSettings": {
-            "serverName": "hy1.kipfel.dev",
-            "alpn": [
-              "h3"
-            ]
-          }
-        },
         "tag": "srv-23"
       },
       {
         "protocol": "hysteria",
         "settings": {
-          "address": "bgp3.abyssvpn.com",
-          "port": 31151,
+          "address": "179.254.94.184",
+          "port": 8443,
           "version": 2
         },
         "streamSettings": {
@@ -7982,10 +7982,10 @@
           "security": "tls",
           "hysteriaSettings": {
             "version": 2,
-            "auth": "0768f4c8-8aaa-4f69-aff7-dcc462b93320"
+            "auth": "0b396097d052915ef304b40d2bda6a2d"
           },
           "tlsSettings": {
-            "serverName": "bgp3.abyssvpn.com",
+            "serverName": "off",
             "alpn": [
               "h3"
             ]
@@ -7996,7 +7996,76 @@
       {
         "protocol": "hysteria",
         "settings": {
-          "address": "23.81.37.216",
+          "address": "vpn-fr-001.fastervpn.world",
+          "port": 443,
+          "version": 2
+        },
+        "streamSettings": {
+          "network": "hysteria",
+          "security": "tls",
+          "hysteriaSettings": {
+            "version": 2,
+            "auth": "H7mP2xY9kJ4nQ8wR5tF6vB3z"
+          },
+          "tlsSettings": {
+            "serverName": "vpn-fr-001.fastervpn.world",
+            "alpn": [
+              "h3"
+            ]
+          }
+        },
+        "tag": "srv-25"
+      },
+      {
+        "protocol": "hysteria",
+        "settings": {
+          "address": "83.141.84.143",
+          "port": 443,
+          "version": 2
+        },
+        "streamSettings": {
+          "network": "hysteria",
+          "security": "tls",
+          "hysteriaSettings": {
+            "version": 2,
+            "auth": "559d806f-8143-441f-b785-ae61898ce88b"
+          },
+          "tlsSettings": {
+            "serverName": "nl-272-ouuo.tunel-to-russia.site",
+            "alpn": [
+              "h3"
+            ]
+          }
+        },
+        "tag": "srv-26"
+      },
+      {
+        "protocol": "hysteria",
+        "settings": {
+          "address": "45.132.245.195",
+          "port": 57733,
+          "version": 2
+        },
+        "streamSettings": {
+          "network": "hysteria",
+          "security": "tls",
+          "hysteriaSettings": {
+            "version": 2,
+            "auth": "f50c6965-df53-46fb-8015-bb7633af6835"
+          },
+          "tlsSettings": {
+            "serverName": "qq.edgeo.site",
+            "alpn": [
+              "h3"
+            ]
+          }
+        },
+        "tag": "srv-27"
+      },
+      {
+        "protocol": "hysteria",
+        "settings": {
+          "address": "15.204.243.106",
           "port": 2443,
           "version": 2
         },
@@ -8008,13 +8077,36 @@
             "auth": "b652305a-0c63-4527-8cb3-0ea582076124"
           },
           "tlsSettings": {
-            "serverName": "wa.freeguard.org",
+            "serverName": "rs5.freeguard.org",
             "alpn": [
               "h3"
             ]
           }
         },
-        "tag": "srv-25"
+        "tag": "srv-28"
+      },
+      {
+        "protocol": "hysteria",
+        "settings": {
+          "address": "zaobasg.890718.xyz",
+          "port": 16435,
+          "version": 2
+        },
+        "streamSettings": {
+          "network": "hysteria",
+          "security": "tls",
+          "hysteriaSettings": {
+            "version": 2,
+            "auth": "dca14e9f-0501-4b65-b740-b801c09fd80c"
+          },
+          "tlsSettings": {
+            "serverName": "zaobasg.890718.xyz%2csg",
+            "alpn": [
+              "h3"
+            ]
+          }
+        },
+        "tag": "srv-29"
       },
       {
         "protocol": "hysteria",
@@ -8045,53 +8137,7 @@
             ]
           }
         },
-        "tag": "srv-26"
-      },
-      {
-        "protocol": "hysteria",
-        "settings": {
-          "address": "23.82.99.162",
-          "port": 2443,
-          "version": 2
-        },
-        "streamSettings": {
-          "network": "hysteria",
-          "security": "tls",
-          "hysteriaSettings": {
-            "version": 2,
-            "auth": "b652305a-0c63-4527-8cb3-0ea582076124"
-          },
-          "tlsSettings": {
-            "serverName": "dal3.freeguard.org",
-            "alpn": [
-              "h3"
-            ]
-          }
-        },
-        "tag": "srv-27"
-      },
-      {
-        "protocol": "hysteria",
-        "settings": {
-          "address": "195.128.101.253",
-          "port": 2443,
-          "version": 2
-        },
-        "streamSettings": {
-          "network": "hysteria",
-          "security": "tls",
-          "hysteriaSettings": {
-            "version": 2,
-            "auth": "b652305a-0c63-4527-8cb3-0ea582076124"
-          },
-          "tlsSettings": {
-            "serverName": "ka2.freeguard.org",
-            "alpn": [
-              "h3"
-            ]
-          }
-        },
-        "tag": "srv-28"
+        "tag": "srv-30"
       },
       {
         "protocol": "hysteria",
@@ -8114,7 +8160,7 @@
             ]
           }
         },
-        "tag": "srv-29"
+        "tag": "srv-31"
       },
       {
         "protocol": "hysteria",
@@ -8137,7 +8183,7 @@
             ]
           }
         },
-        "tag": "srv-30"
+        "tag": "srv-32"
       },
       {
         "protocol": "hysteria",
@@ -8160,7 +8206,7 @@
             ]
           }
         },
-        "tag": "srv-31"
+        "tag": "srv-33"
       },
       {
         "protocol": "hysteria",
@@ -8183,30 +8229,7 @@
             ]
           }
         },
-        "tag": "srv-32"
-      },
-      {
-        "protocol": "hysteria",
-        "settings": {
-          "address": "bgp2.abyssvpn.com",
-          "port": 31152,
-          "version": 2
-        },
-        "streamSettings": {
-          "network": "hysteria",
-          "security": "tls",
-          "hysteriaSettings": {
-            "version": 2,
-            "auth": "0768f4c8-8aaa-4f69-aff7-dcc462b93320"
-          },
-          "tlsSettings": {
-            "serverName": "bgp2.abyssvpn.com",
-            "alpn": [
-              "h3"
-            ]
-          }
-        },
-        "tag": "srv-33"
+        "tag": "srv-34"
       },
       {
         "protocol": "hysteria",
@@ -8229,7 +8252,7 @@
             ]
           }
         },
-        "tag": "srv-34"
+        "tag": "srv-35"
       },
       {
         "protocol": "hysteria",
@@ -8252,7 +8275,7 @@
             ]
           }
         },
-        "tag": "srv-35"
+        "tag": "srv-36"
       },
       {
         "protocol": "hysteria",
@@ -8275,7 +8298,7 @@
             ]
           }
         },
-        "tag": "srv-36"
+        "tag": "srv-37"
       },
       {
         "protocol": "hysteria",
@@ -8298,7 +8321,7 @@
             ]
           }
         },
-        "tag": "srv-37"
+        "tag": "srv-38"
       },
       {
         "protocol": "hysteria",
@@ -8321,7 +8344,7 @@
             ]
           }
         },
-        "tag": "srv-38"
+        "tag": "srv-39"
       },
       {
         "protocol": "hysteria",
@@ -8339,29 +8362,6 @@
           },
           "tlsSettings": {
             "serverName": "vpn-sg-001.fastervpn.world",
-            "alpn": [
-              "h3"
-            ]
-          }
-        },
-        "tag": "srv-39"
-      },
-      {
-        "protocol": "hysteria",
-        "settings": {
-          "address": "179.254.94.184",
-          "port": 8443,
-          "version": 2
-        },
-        "streamSettings": {
-          "network": "hysteria",
-          "security": "tls",
-          "hysteriaSettings": {
-            "version": 2,
-            "auth": "0b396097d052915ef304b40d2bda6a2d"
-          },
-          "tlsSettings": {
-            "serverName": "179.254.94.184",
             "alpn": [
               "h3"
             ]
@@ -10989,6 +10989,29 @@
       {
         "protocol": "hysteria",
         "settings": {
+          "address": "91.211.27.231",
+          "port": 42848,
+          "version": 2
+        },
+        "streamSettings": {
+          "network": "hysteria",
+          "security": "tls",
+          "hysteriaSettings": {
+            "version": 2,
+            "auth": "04920673-035c-410d-94e4-5b1469d3fb6f"
+          },
+          "tlsSettings": {
+            "serverName": "171.22.183.158",
+            "alpn": [
+              "h3"
+            ]
+          }
+        },
+        "tag": "srv-0"
+      },
+      {
+        "protocol": "hysteria",
+        "settings": {
           "address": "147.45.149.88",
           "port": 8443,
           "version": 2
@@ -11015,7 +11038,7 @@
             ]
           }
         },
-        "tag": "srv-0"
+        "tag": "srv-1"
       },
       {
         "protocol": "hysteria",
@@ -11038,44 +11061,13 @@
             ]
           }
         },
-        "tag": "srv-1"
-      },
-      {
-        "protocol": "hysteria",
-        "settings": {
-          "address": "89.163.239.238",
-          "port": 8444,
-          "version": 2
-        },
-        "streamSettings": {
-          "network": "hysteria",
-          "security": "tls",
-          "hysteriaSettings": {
-            "version": 2,
-            "auth": "capadm541bb988:fWmRfOcUWJW7wS1SGhbAI1wv",
-            "udpmask": [
-              {
-                "type": "salamander",
-                "settings": {
-                  "password": "3EVwb0oCVHdstdqF"
-                }
-              }
-            ]
-          },
-          "tlsSettings": {
-            "serverName": "vpn.local",
-            "alpn": [
-              "h3"
-            ]
-          }
-        },
         "tag": "srv-2"
       },
       {
         "protocol": "hysteria",
         "settings": {
-          "address": "179.254.94.184",
-          "port": 8443,
+          "address": "bgp2.abyssvpn.com",
+          "port": 31152,
           "version": 2
         },
         "streamSettings": {
@@ -11083,10 +11075,10 @@
           "security": "tls",
           "hysteriaSettings": {
             "version": 2,
-            "auth": "0b396097d052915ef304b40d2bda6a2d"
+            "auth": "0768f4c8-8aaa-4f69-aff7-dcc462b93320"
           },
           "tlsSettings": {
-            "serverName": "off",
+            "serverName": "bgp2.abyssvpn.com",
             "alpn": [
               "h3"
             ]
@@ -11097,8 +11089,8 @@
       {
         "protocol": "hysteria",
         "settings": {
-          "address": "vpn-fr-001.fastervpn.world",
-          "port": 443,
+          "address": "43.156.36.253",
+          "port": 8443,
           "version": 2
         },
         "streamSettings": {
@@ -11106,10 +11098,10 @@
           "security": "tls",
           "hysteriaSettings": {
             "version": 2,
-            "auth": "H7mP2xY9kJ4nQ8wR5tF6vB3z"
+            "auth": "WvH8ooM9hom4KOOJHFJz1x5umE0aV4R0"
           },
           "tlsSettings": {
-            "serverName": "vpn-fr-001.fastervpn.world",
+            "serverName": "43.156.36.253",
             "alpn": [
               "h3"
             ]
@@ -11120,7 +11112,7 @@
       {
         "protocol": "hysteria",
         "settings": {
-          "address": "209.50.228.248",
+          "address": "103.97.91.17",
           "port": 2443,
           "version": 2
         },
@@ -11132,59 +11124,13 @@
             "auth": "b652305a-0c63-4527-8cb3-0ea582076124"
           },
           "tlsSettings": {
-            "serverName": "ma2.freeguard.org",
+            "serverName": "la.freeguard.org",
             "alpn": [
               "h3"
             ]
           }
         },
         "tag": "srv-5"
-      },
-      {
-        "protocol": "hysteria",
-        "settings": {
-          "address": "83.141.84.143",
-          "port": 443,
-          "version": 2
-        },
-        "streamSettings": {
-          "network": "hysteria",
-          "security": "tls",
-          "hysteriaSettings": {
-            "version": 2,
-            "auth": "559d806f-8143-441f-b785-ae61898ce88b"
-          },
-          "tlsSettings": {
-            "serverName": "nl-272-ouuo.tunel-to-russia.site",
-            "alpn": [
-              "h3"
-            ]
-          }
-        },
-        "tag": "srv-6"
-      },
-      {
-        "protocol": "hysteria",
-        "settings": {
-          "address": "45.132.245.195",
-          "port": 57733,
-          "version": 2
-        },
-        "streamSettings": {
-          "network": "hysteria",
-          "security": "tls",
-          "hysteriaSettings": {
-            "version": 2,
-            "auth": "f50c6965-df53-46fb-8015-bb7633af6835"
-          },
-          "tlsSettings": {
-            "serverName": "qq.edgeo.site",
-            "alpn": [
-              "h3"
-            ]
-          }
-        },
-        "tag": "srv-7"
       },
       {
         "protocol": "hysteria",
@@ -11215,7 +11161,7 @@
             ]
           }
         },
-        "tag": "srv-8"
+        "tag": "srv-6"
       },
       {
         "protocol": "hysteria",
@@ -11238,12 +11184,35 @@
             ]
           }
         },
-        "tag": "srv-9"
+        "tag": "srv-7"
       },
       {
         "protocol": "hysteria",
         "settings": {
-          "address": "23.80.89.75",
+          "address": "171.22.183.158",
+          "port": 42848,
+          "version": 2
+        },
+        "streamSettings": {
+          "network": "hysteria",
+          "security": "tls",
+          "hysteriaSettings": {
+            "version": 2,
+            "auth": "04920673-035c-410d-94e4-5b1469d3fb6f"
+          },
+          "tlsSettings": {
+            "serverName": "171.22.183.158",
+            "alpn": [
+              "h3"
+            ]
+          }
+        },
+        "tag": "srv-8"
+      },
+      {
+        "protocol": "hysteria",
+        "settings": {
+          "address": "23.82.99.162",
           "port": 2443,
           "version": 2
         },
@@ -11255,13 +11224,13 @@
             "auth": "b652305a-0c63-4527-8cb3-0ea582076124"
           },
           "tlsSettings": {
-            "serverName": "la7.freeguard.org",
+            "serverName": "dal3.freeguard.org",
             "alpn": [
               "h3"
             ]
           }
         },
-        "tag": "srv-10"
+        "tag": "srv-9"
       },
       {
         "protocol": "hysteria",
@@ -11284,12 +11253,12 @@
             ]
           }
         },
-        "tag": "srv-11"
+        "tag": "srv-10"
       },
       {
         "protocol": "hysteria",
         "settings": {
-          "address": "15.204.243.106",
+          "address": "151.242.189.247",
           "port": 2443,
           "version": 2
         },
@@ -11301,13 +11270,136 @@
             "auth": "b652305a-0c63-4527-8cb3-0ea582076124"
           },
           "tlsSettings": {
-            "serverName": "rs5.freeguard.org",
+            "serverName": "tw2.freeguard.org",
+            "alpn": [
+              "h3"
+            ]
+          }
+        },
+        "tag": "srv-11"
+      },
+      {
+        "protocol": "hysteria",
+        "settings": {
+          "address": "89.163.239.238",
+          "port": 8444,
+          "version": 2
+        },
+        "streamSettings": {
+          "network": "hysteria",
+          "security": "tls",
+          "hysteriaSettings": {
+            "version": 2,
+            "auth": "capadm541bb988:fWmRfOcUWJW7wS1SGhbAI1wv",
+            "udpmask": [
+              {
+                "type": "salamander",
+                "settings": {
+                  "password": "3EVwb0oCVHdstdqF"
+                }
+              }
+            ]
+          },
+          "tlsSettings": {
+            "serverName": "vpn.local",
             "alpn": [
               "h3"
             ]
           }
         },
         "tag": "srv-12"
+      },
+      {
+        "protocol": "hysteria",
+        "settings": {
+          "address": "hy0.kipfel.dev",
+          "port": 33000,
+          "version": 2
+        },
+        "streamSettings": {
+          "network": "hysteria",
+          "security": "tls",
+          "hysteriaSettings": {
+            "version": 2,
+            "auth": "21a94b87-449a-4542-8537-af5f97599d5b"
+          },
+          "tlsSettings": {
+            "serverName": "hy0.kipfel.dev",
+            "alpn": [
+              "h3"
+            ]
+          }
+        },
+        "tag": "srv-13"
+      },
+      {
+        "protocol": "hysteria",
+        "settings": {
+          "address": "bgp3.abyssvpn.com",
+          "port": 31151,
+          "version": 2
+        },
+        "streamSettings": {
+          "network": "hysteria",
+          "security": "tls",
+          "hysteriaSettings": {
+            "version": 2,
+            "auth": "0768f4c8-8aaa-4f69-aff7-dcc462b93320"
+          },
+          "tlsSettings": {
+            "serverName": "bgp3.abyssvpn.com",
+            "alpn": [
+              "h3"
+            ]
+          }
+        },
+        "tag": "srv-14"
+      },
+      {
+        "protocol": "hysteria",
+        "settings": {
+          "address": "179.254.94.184",
+          "port": 8443,
+          "version": 2
+        },
+        "streamSettings": {
+          "network": "hysteria",
+          "security": "tls",
+          "hysteriaSettings": {
+            "version": 2,
+            "auth": "0b396097d052915ef304b40d2bda6a2d"
+          },
+          "tlsSettings": {
+            "serverName": "179.254.94.184",
+            "alpn": [
+              "h3"
+            ]
+          }
+        },
+        "tag": "srv-15"
+      },
+      {
+        "protocol": "hysteria",
+        "settings": {
+          "address": "209.50.228.248",
+          "port": 2443,
+          "version": 2
+        },
+        "streamSettings": {
+          "network": "hysteria",
+          "security": "tls",
+          "hysteriaSettings": {
+            "version": 2,
+            "auth": "b652305a-0c63-4527-8cb3-0ea582076124"
+          },
+          "tlsSettings": {
+            "serverName": "ma2.freeguard.org",
+            "alpn": [
+              "h3"
+            ]
+          }
+        },
+        "tag": "srv-16"
       },
       {
         "protocol": "hysteria",
@@ -11338,99 +11430,53 @@
             ]
           }
         },
-        "tag": "srv-13"
-      },
-      {
-        "protocol": "hysteria",
-        "settings": {
-          "address": "91.211.27.231",
-          "port": 42848,
-          "version": 2
-        },
-        "streamSettings": {
-          "network": "hysteria",
-          "security": "tls",
-          "hysteriaSettings": {
-            "version": 2,
-            "auth": "04920673-035c-410d-94e4-5b1469d3fb6f"
-          },
-          "tlsSettings": {
-            "serverName": "171.22.183.158",
-            "alpn": [
-              "h3"
-            ]
-          }
-        },
-        "tag": "srv-14"
-      },
-      {
-        "protocol": "hysteria",
-        "settings": {
-          "address": "151.242.189.247",
-          "port": 2443,
-          "version": 2
-        },
-        "streamSettings": {
-          "network": "hysteria",
-          "security": "tls",
-          "hysteriaSettings": {
-            "version": 2,
-            "auth": "b652305a-0c63-4527-8cb3-0ea582076124"
-          },
-          "tlsSettings": {
-            "serverName": "tw2.freeguard.org",
-            "alpn": [
-              "h3"
-            ]
-          }
-        },
-        "tag": "srv-15"
-      },
-      {
-        "protocol": "hysteria",
-        "settings": {
-          "address": "43.156.36.253",
-          "port": 8443,
-          "version": 2
-        },
-        "streamSettings": {
-          "network": "hysteria",
-          "security": "tls",
-          "hysteriaSettings": {
-            "version": 2,
-            "auth": "WvH8ooM9hom4KOOJHFJz1x5umE0aV4R0"
-          },
-          "tlsSettings": {
-            "serverName": "43.156.36.253",
-            "alpn": [
-              "h3"
-            ]
-          }
-        },
-        "tag": "srv-16"
-      },
-      {
-        "protocol": "hysteria",
-        "settings": {
-          "address": "103.97.91.17",
-          "port": 2443,
-          "version": 2
-        },
-        "streamSettings": {
-          "network": "hysteria",
-          "security": "tls",
-          "hysteriaSettings": {
-            "version": 2,
-            "auth": "b652305a-0c63-4527-8cb3-0ea582076124"
-          },
-          "tlsSettings": {
-            "serverName": "la.freeguard.org",
-            "alpn": [
-              "h3"
-            ]
-          }
-        },
         "tag": "srv-17"
+      },
+      {
+        "protocol": "hysteria",
+        "settings": {
+          "address": "134.65.224.86",
+          "port": 33000,
+          "version": 2
+        },
+        "streamSettings": {
+          "network": "hysteria",
+          "security": "tls",
+          "hysteriaSettings": {
+            "version": 2,
+            "auth": "21a94b87-449a-4542-8537-af5f97599d5b"
+          },
+          "tlsSettings": {
+            "serverName": "hy1.kipfel.dev",
+            "alpn": [
+              "h3"
+            ]
+          }
+        },
+        "tag": "srv-18"
+      },
+      {
+        "protocol": "hysteria",
+        "settings": {
+          "address": "195.128.101.253",
+          "port": 2443,
+          "version": 2
+        },
+        "streamSettings": {
+          "network": "hysteria",
+          "security": "tls",
+          "hysteriaSettings": {
+            "version": 2,
+            "auth": "b652305a-0c63-4527-8cb3-0ea582076124"
+          },
+          "tlsSettings": {
+            "serverName": "ka2.freeguard.org",
+            "alpn": [
+              "h3"
+            ]
+          }
+        },
+        "tag": "srv-19"
       },
       {
         "protocol": "hysteria",
@@ -11453,53 +11499,53 @@
             ]
           }
         },
-        "tag": "srv-18"
-      },
-      {
-        "protocol": "hysteria",
-        "settings": {
-          "address": "zaobasg.890718.xyz",
-          "port": 16435,
-          "version": 2
-        },
-        "streamSettings": {
-          "network": "hysteria",
-          "security": "tls",
-          "hysteriaSettings": {
-            "version": 2,
-            "auth": "dca14e9f-0501-4b65-b740-b801c09fd80c"
-          },
-          "tlsSettings": {
-            "serverName": "zaobasg.890718.xyz%2csg",
-            "alpn": [
-              "h3"
-            ]
-          }
-        },
-        "tag": "srv-19"
-      },
-      {
-        "protocol": "hysteria",
-        "settings": {
-          "address": "171.22.183.158",
-          "port": 42848,
-          "version": 2
-        },
-        "streamSettings": {
-          "network": "hysteria",
-          "security": "tls",
-          "hysteriaSettings": {
-            "version": 2,
-            "auth": "04920673-035c-410d-94e4-5b1469d3fb6f"
-          },
-          "tlsSettings": {
-            "serverName": "171.22.183.158",
-            "alpn": [
-              "h3"
-            ]
-          }
-        },
         "tag": "srv-20"
+      },
+      {
+        "protocol": "hysteria",
+        "settings": {
+          "address": "23.81.37.216",
+          "port": 2443,
+          "version": 2
+        },
+        "streamSettings": {
+          "network": "hysteria",
+          "security": "tls",
+          "hysteriaSettings": {
+            "version": 2,
+            "auth": "b652305a-0c63-4527-8cb3-0ea582076124"
+          },
+          "tlsSettings": {
+            "serverName": "wa.freeguard.org",
+            "alpn": [
+              "h3"
+            ]
+          }
+        },
+        "tag": "srv-21"
+      },
+      {
+        "protocol": "hysteria",
+        "settings": {
+          "address": "23.80.89.75",
+          "port": 2443,
+          "version": 2
+        },
+        "streamSettings": {
+          "network": "hysteria",
+          "security": "tls",
+          "hysteriaSettings": {
+            "version": 2,
+            "auth": "b652305a-0c63-4527-8cb3-0ea582076124"
+          },
+          "tlsSettings": {
+            "serverName": "la7.freeguard.org",
+            "alpn": [
+              "h3"
+            ]
+          }
+        },
+        "tag": "srv-22"
       },
       {
         "protocol": "hysteria",
@@ -11530,59 +11576,13 @@
             ]
           }
         },
-        "tag": "srv-21"
-      },
-      {
-        "protocol": "hysteria",
-        "settings": {
-          "address": "hy0.kipfel.dev",
-          "port": 33000,
-          "version": 2
-        },
-        "streamSettings": {
-          "network": "hysteria",
-          "security": "tls",
-          "hysteriaSettings": {
-            "version": 2,
-            "auth": "21a94b87-449a-4542-8537-af5f97599d5b"
-          },
-          "tlsSettings": {
-            "serverName": "hy0.kipfel.dev",
-            "alpn": [
-              "h3"
-            ]
-          }
-        },
-        "tag": "srv-22"
-      },
-      {
-        "protocol": "hysteria",
-        "settings": {
-          "address": "134.65.224.86",
-          "port": 33000,
-          "version": 2
-        },
-        "streamSettings": {
-          "network": "hysteria",
-          "security": "tls",
-          "hysteriaSettings": {
-            "version": 2,
-            "auth": "21a94b87-449a-4542-8537-af5f97599d5b"
-          },
-          "tlsSettings": {
-            "serverName": "hy1.kipfel.dev",
-            "alpn": [
-              "h3"
-            ]
-          }
-        },
         "tag": "srv-23"
       },
       {
         "protocol": "hysteria",
         "settings": {
-          "address": "bgp3.abyssvpn.com",
-          "port": 31151,
+          "address": "179.254.94.184",
+          "port": 8443,
           "version": 2
         },
         "streamSettings": {
@@ -11590,10 +11590,10 @@
           "security": "tls",
           "hysteriaSettings": {
             "version": 2,
-            "auth": "0768f4c8-8aaa-4f69-aff7-dcc462b93320"
+            "auth": "0b396097d052915ef304b40d2bda6a2d"
           },
           "tlsSettings": {
-            "serverName": "bgp3.abyssvpn.com",
+            "serverName": "off",
             "alpn": [
               "h3"
             ]
@@ -11604,7 +11604,76 @@
       {
         "protocol": "hysteria",
         "settings": {
-          "address": "23.81.37.216",
+          "address": "vpn-fr-001.fastervpn.world",
+          "port": 443,
+          "version": 2
+        },
+        "streamSettings": {
+          "network": "hysteria",
+          "security": "tls",
+          "hysteriaSettings": {
+            "version": 2,
+            "auth": "H7mP2xY9kJ4nQ8wR5tF6vB3z"
+          },
+          "tlsSettings": {
+            "serverName": "vpn-fr-001.fastervpn.world",
+            "alpn": [
+              "h3"
+            ]
+          }
+        },
+        "tag": "srv-25"
+      },
+      {
+        "protocol": "hysteria",
+        "settings": {
+          "address": "83.141.84.143",
+          "port": 443,
+          "version": 2
+        },
+        "streamSettings": {
+          "network": "hysteria",
+          "security": "tls",
+          "hysteriaSettings": {
+            "version": 2,
+            "auth": "559d806f-8143-441f-b785-ae61898ce88b"
+          },
+          "tlsSettings": {
+            "serverName": "nl-272-ouuo.tunel-to-russia.site",
+            "alpn": [
+              "h3"
+            ]
+          }
+        },
+        "tag": "srv-26"
+      },
+      {
+        "protocol": "hysteria",
+        "settings": {
+          "address": "45.132.245.195",
+          "port": 57733,
+          "version": 2
+        },
+        "streamSettings": {
+          "network": "hysteria",
+          "security": "tls",
+          "hysteriaSettings": {
+            "version": 2,
+            "auth": "f50c6965-df53-46fb-8015-bb7633af6835"
+          },
+          "tlsSettings": {
+            "serverName": "qq.edgeo.site",
+            "alpn": [
+              "h3"
+            ]
+          }
+        },
+        "tag": "srv-27"
+      },
+      {
+        "protocol": "hysteria",
+        "settings": {
+          "address": "15.204.243.106",
           "port": 2443,
           "version": 2
         },
@@ -11616,13 +11685,36 @@
             "auth": "b652305a-0c63-4527-8cb3-0ea582076124"
           },
           "tlsSettings": {
-            "serverName": "wa.freeguard.org",
+            "serverName": "rs5.freeguard.org",
             "alpn": [
               "h3"
             ]
           }
         },
-        "tag": "srv-25"
+        "tag": "srv-28"
+      },
+      {
+        "protocol": "hysteria",
+        "settings": {
+          "address": "zaobasg.890718.xyz",
+          "port": 16435,
+          "version": 2
+        },
+        "streamSettings": {
+          "network": "hysteria",
+          "security": "tls",
+          "hysteriaSettings": {
+            "version": 2,
+            "auth": "dca14e9f-0501-4b65-b740-b801c09fd80c"
+          },
+          "tlsSettings": {
+            "serverName": "zaobasg.890718.xyz%2csg",
+            "alpn": [
+              "h3"
+            ]
+          }
+        },
+        "tag": "srv-29"
       },
       {
         "protocol": "hysteria",
@@ -11653,53 +11745,7 @@
             ]
           }
         },
-        "tag": "srv-26"
-      },
-      {
-        "protocol": "hysteria",
-        "settings": {
-          "address": "23.82.99.162",
-          "port": 2443,
-          "version": 2
-        },
-        "streamSettings": {
-          "network": "hysteria",
-          "security": "tls",
-          "hysteriaSettings": {
-            "version": 2,
-            "auth": "b652305a-0c63-4527-8cb3-0ea582076124"
-          },
-          "tlsSettings": {
-            "serverName": "dal3.freeguard.org",
-            "alpn": [
-              "h3"
-            ]
-          }
-        },
-        "tag": "srv-27"
-      },
-      {
-        "protocol": "hysteria",
-        "settings": {
-          "address": "195.128.101.253",
-          "port": 2443,
-          "version": 2
-        },
-        "streamSettings": {
-          "network": "hysteria",
-          "security": "tls",
-          "hysteriaSettings": {
-            "version": 2,
-            "auth": "b652305a-0c63-4527-8cb3-0ea582076124"
-          },
-          "tlsSettings": {
-            "serverName": "ka2.freeguard.org",
-            "alpn": [
-              "h3"
-            ]
-          }
-        },
-        "tag": "srv-28"
+        "tag": "srv-30"
       },
       {
         "protocol": "hysteria",
@@ -11722,7 +11768,7 @@
             ]
           }
         },
-        "tag": "srv-29"
+        "tag": "srv-31"
       },
       {
         "protocol": "hysteria",
@@ -11745,7 +11791,7 @@
             ]
           }
         },
-        "tag": "srv-30"
+        "tag": "srv-32"
       },
       {
         "protocol": "hysteria",
@@ -11768,7 +11814,7 @@
             ]
           }
         },
-        "tag": "srv-31"
+        "tag": "srv-33"
       },
       {
         "protocol": "hysteria",
@@ -11791,30 +11837,7 @@
             ]
           }
         },
-        "tag": "srv-32"
-      },
-      {
-        "protocol": "hysteria",
-        "settings": {
-          "address": "bgp2.abyssvpn.com",
-          "port": 31152,
-          "version": 2
-        },
-        "streamSettings": {
-          "network": "hysteria",
-          "security": "tls",
-          "hysteriaSettings": {
-            "version": 2,
-            "auth": "0768f4c8-8aaa-4f69-aff7-dcc462b93320"
-          },
-          "tlsSettings": {
-            "serverName": "bgp2.abyssvpn.com",
-            "alpn": [
-              "h3"
-            ]
-          }
-        },
-        "tag": "srv-33"
+        "tag": "srv-34"
       },
       {
         "protocol": "hysteria",
@@ -11837,7 +11860,7 @@
             ]
           }
         },
-        "tag": "srv-34"
+        "tag": "srv-35"
       },
       {
         "protocol": "hysteria",
@@ -11860,7 +11883,7 @@
             ]
           }
         },
-        "tag": "srv-35"
+        "tag": "srv-36"
       },
       {
         "protocol": "hysteria",
@@ -11883,7 +11906,7 @@
             ]
           }
         },
-        "tag": "srv-36"
+        "tag": "srv-37"
       },
       {
         "protocol": "hysteria",
@@ -11906,7 +11929,7 @@
             ]
           }
         },
-        "tag": "srv-37"
+        "tag": "srv-38"
       },
       {
         "protocol": "hysteria",
@@ -11929,7 +11952,7 @@
             ]
           }
         },
-        "tag": "srv-38"
+        "tag": "srv-39"
       },
       {
         "protocol": "hysteria",
@@ -11947,29 +11970,6 @@
           },
           "tlsSettings": {
             "serverName": "vpn-sg-001.fastervpn.world",
-            "alpn": [
-              "h3"
-            ]
-          }
-        },
-        "tag": "srv-39"
-      },
-      {
-        "protocol": "hysteria",
-        "settings": {
-          "address": "179.254.94.184",
-          "port": 8443,
-          "version": 2
-        },
-        "streamSettings": {
-          "network": "hysteria",
-          "security": "tls",
-          "hysteriaSettings": {
-            "version": 2,
-            "auth": "0b396097d052915ef304b40d2bda6a2d"
-          },
-          "tlsSettings": {
-            "serverName": "179.254.94.184",
             "alpn": [
               "h3"
             ]
@@ -14597,6 +14597,29 @@
       {
         "protocol": "hysteria",
         "settings": {
+          "address": "91.211.27.231",
+          "port": 42848,
+          "version": 2
+        },
+        "streamSettings": {
+          "network": "hysteria",
+          "security": "tls",
+          "hysteriaSettings": {
+            "version": 2,
+            "auth": "04920673-035c-410d-94e4-5b1469d3fb6f"
+          },
+          "tlsSettings": {
+            "serverName": "171.22.183.158",
+            "alpn": [
+              "h3"
+            ]
+          }
+        },
+        "tag": "srv-0"
+      },
+      {
+        "protocol": "hysteria",
+        "settings": {
           "address": "147.45.149.88",
           "port": 8443,
           "version": 2
@@ -14623,7 +14646,7 @@
             ]
           }
         },
-        "tag": "srv-0"
+        "tag": "srv-1"
       },
       {
         "protocol": "hysteria",
@@ -14646,44 +14669,13 @@
             ]
           }
         },
-        "tag": "srv-1"
-      },
-      {
-        "protocol": "hysteria",
-        "settings": {
-          "address": "89.163.239.238",
-          "port": 8444,
-          "version": 2
-        },
-        "streamSettings": {
-          "network": "hysteria",
-          "security": "tls",
-          "hysteriaSettings": {
-            "version": 2,
-            "auth": "capadm541bb988:fWmRfOcUWJW7wS1SGhbAI1wv",
-            "udpmask": [
-              {
-                "type": "salamander",
-                "settings": {
-                  "password": "3EVwb0oCVHdstdqF"
-                }
-              }
-            ]
-          },
-          "tlsSettings": {
-            "serverName": "vpn.local",
-            "alpn": [
-              "h3"
-            ]
-          }
-        },
         "tag": "srv-2"
       },
       {
         "protocol": "hysteria",
         "settings": {
-          "address": "179.254.94.184",
-          "port": 8443,
+          "address": "bgp2.abyssvpn.com",
+          "port": 31152,
           "version": 2
         },
         "streamSettings": {
@@ -14691,10 +14683,10 @@
           "security": "tls",
           "hysteriaSettings": {
             "version": 2,
-            "auth": "0b396097d052915ef304b40d2bda6a2d"
+            "auth": "0768f4c8-8aaa-4f69-aff7-dcc462b93320"
           },
           "tlsSettings": {
-            "serverName": "off",
+            "serverName": "bgp2.abyssvpn.com",
             "alpn": [
               "h3"
             ]
@@ -14705,8 +14697,8 @@
       {
         "protocol": "hysteria",
         "settings": {
-          "address": "vpn-fr-001.fastervpn.world",
-          "port": 443,
+          "address": "43.156.36.253",
+          "port": 8443,
           "version": 2
         },
         "streamSettings": {
@@ -14714,10 +14706,10 @@
           "security": "tls",
           "hysteriaSettings": {
             "version": 2,
-            "auth": "H7mP2xY9kJ4nQ8wR5tF6vB3z"
+            "auth": "WvH8ooM9hom4KOOJHFJz1x5umE0aV4R0"
           },
           "tlsSettings": {
-            "serverName": "vpn-fr-001.fastervpn.world",
+            "serverName": "43.156.36.253",
             "alpn": [
               "h3"
             ]
@@ -14728,7 +14720,7 @@
       {
         "protocol": "hysteria",
         "settings": {
-          "address": "209.50.228.248",
+          "address": "103.97.91.17",
           "port": 2443,
           "version": 2
         },
@@ -14740,59 +14732,13 @@
             "auth": "b652305a-0c63-4527-8cb3-0ea582076124"
           },
           "tlsSettings": {
-            "serverName": "ma2.freeguard.org",
+            "serverName": "la.freeguard.org",
             "alpn": [
               "h3"
             ]
           }
         },
         "tag": "srv-5"
-      },
-      {
-        "protocol": "hysteria",
-        "settings": {
-          "address": "83.141.84.143",
-          "port": 443,
-          "version": 2
-        },
-        "streamSettings": {
-          "network": "hysteria",
-          "security": "tls",
-          "hysteriaSettings": {
-            "version": 2,
-            "auth": "559d806f-8143-441f-b785-ae61898ce88b"
-          },
-          "tlsSettings": {
-            "serverName": "nl-272-ouuo.tunel-to-russia.site",
-            "alpn": [
-              "h3"
-            ]
-          }
-        },
-        "tag": "srv-6"
-      },
-      {
-        "protocol": "hysteria",
-        "settings": {
-          "address": "45.132.245.195",
-          "port": 57733,
-          "version": 2
-        },
-        "streamSettings": {
-          "network": "hysteria",
-          "security": "tls",
-          "hysteriaSettings": {
-            "version": 2,
-            "auth": "f50c6965-df53-46fb-8015-bb7633af6835"
-          },
-          "tlsSettings": {
-            "serverName": "qq.edgeo.site",
-            "alpn": [
-              "h3"
-            ]
-          }
-        },
-        "tag": "srv-7"
       },
       {
         "protocol": "hysteria",
@@ -14823,7 +14769,7 @@
             ]
           }
         },
-        "tag": "srv-8"
+        "tag": "srv-6"
       },
       {
         "protocol": "hysteria",
@@ -14846,12 +14792,35 @@
             ]
           }
         },
-        "tag": "srv-9"
+        "tag": "srv-7"
       },
       {
         "protocol": "hysteria",
         "settings": {
-          "address": "23.80.89.75",
+          "address": "171.22.183.158",
+          "port": 42848,
+          "version": 2
+        },
+        "streamSettings": {
+          "network": "hysteria",
+          "security": "tls",
+          "hysteriaSettings": {
+            "version": 2,
+            "auth": "04920673-035c-410d-94e4-5b1469d3fb6f"
+          },
+          "tlsSettings": {
+            "serverName": "171.22.183.158",
+            "alpn": [
+              "h3"
+            ]
+          }
+        },
+        "tag": "srv-8"
+      },
+      {
+        "protocol": "hysteria",
+        "settings": {
+          "address": "23.82.99.162",
           "port": 2443,
           "version": 2
         },
@@ -14863,13 +14832,13 @@
             "auth": "b652305a-0c63-4527-8cb3-0ea582076124"
           },
           "tlsSettings": {
-            "serverName": "la7.freeguard.org",
+            "serverName": "dal3.freeguard.org",
             "alpn": [
               "h3"
             ]
           }
         },
-        "tag": "srv-10"
+        "tag": "srv-9"
       },
       {
         "protocol": "hysteria",
@@ -14892,12 +14861,12 @@
             ]
           }
         },
-        "tag": "srv-11"
+        "tag": "srv-10"
       },
       {
         "protocol": "hysteria",
         "settings": {
-          "address": "15.204.243.106",
+          "address": "151.242.189.247",
           "port": 2443,
           "version": 2
         },
@@ -14909,13 +14878,136 @@
             "auth": "b652305a-0c63-4527-8cb3-0ea582076124"
           },
           "tlsSettings": {
-            "serverName": "rs5.freeguard.org",
+            "serverName": "tw2.freeguard.org",
+            "alpn": [
+              "h3"
+            ]
+          }
+        },
+        "tag": "srv-11"
+      },
+      {
+        "protocol": "hysteria",
+        "settings": {
+          "address": "89.163.239.238",
+          "port": 8444,
+          "version": 2
+        },
+        "streamSettings": {
+          "network": "hysteria",
+          "security": "tls",
+          "hysteriaSettings": {
+            "version": 2,
+            "auth": "capadm541bb988:fWmRfOcUWJW7wS1SGhbAI1wv",
+            "udpmask": [
+              {
+                "type": "salamander",
+                "settings": {
+                  "password": "3EVwb0oCVHdstdqF"
+                }
+              }
+            ]
+          },
+          "tlsSettings": {
+            "serverName": "vpn.local",
             "alpn": [
               "h3"
             ]
           }
         },
         "tag": "srv-12"
+      },
+      {
+        "protocol": "hysteria",
+        "settings": {
+          "address": "hy0.kipfel.dev",
+          "port": 33000,
+          "version": 2
+        },
+        "streamSettings": {
+          "network": "hysteria",
+          "security": "tls",
+          "hysteriaSettings": {
+            "version": 2,
+            "auth": "21a94b87-449a-4542-8537-af5f97599d5b"
+          },
+          "tlsSettings": {
+            "serverName": "hy0.kipfel.dev",
+            "alpn": [
+              "h3"
+            ]
+          }
+        },
+        "tag": "srv-13"
+      },
+      {
+        "protocol": "hysteria",
+        "settings": {
+          "address": "bgp3.abyssvpn.com",
+          "port": 31151,
+          "version": 2
+        },
+        "streamSettings": {
+          "network": "hysteria",
+          "security": "tls",
+          "hysteriaSettings": {
+            "version": 2,
+            "auth": "0768f4c8-8aaa-4f69-aff7-dcc462b93320"
+          },
+          "tlsSettings": {
+            "serverName": "bgp3.abyssvpn.com",
+            "alpn": [
+              "h3"
+            ]
+          }
+        },
+        "tag": "srv-14"
+      },
+      {
+        "protocol": "hysteria",
+        "settings": {
+          "address": "179.254.94.184",
+          "port": 8443,
+          "version": 2
+        },
+        "streamSettings": {
+          "network": "hysteria",
+          "security": "tls",
+          "hysteriaSettings": {
+            "version": 2,
+            "auth": "0b396097d052915ef304b40d2bda6a2d"
+          },
+          "tlsSettings": {
+            "serverName": "179.254.94.184",
+            "alpn": [
+              "h3"
+            ]
+          }
+        },
+        "tag": "srv-15"
+      },
+      {
+        "protocol": "hysteria",
+        "settings": {
+          "address": "209.50.228.248",
+          "port": 2443,
+          "version": 2
+        },
+        "streamSettings": {
+          "network": "hysteria",
+          "security": "tls",
+          "hysteriaSettings": {
+            "version": 2,
+            "auth": "b652305a-0c63-4527-8cb3-0ea582076124"
+          },
+          "tlsSettings": {
+            "serverName": "ma2.freeguard.org",
+            "alpn": [
+              "h3"
+            ]
+          }
+        },
+        "tag": "srv-16"
       },
       {
         "protocol": "hysteria",
@@ -14946,99 +15038,53 @@
             ]
           }
         },
-        "tag": "srv-13"
-      },
-      {
-        "protocol": "hysteria",
-        "settings": {
-          "address": "91.211.27.231",
-          "port": 42848,
-          "version": 2
-        },
-        "streamSettings": {
-          "network": "hysteria",
-          "security": "tls",
-          "hysteriaSettings": {
-            "version": 2,
-            "auth": "04920673-035c-410d-94e4-5b1469d3fb6f"
-          },
-          "tlsSettings": {
-            "serverName": "171.22.183.158",
-            "alpn": [
-              "h3"
-            ]
-          }
-        },
-        "tag": "srv-14"
-      },
-      {
-        "protocol": "hysteria",
-        "settings": {
-          "address": "151.242.189.247",
-          "port": 2443,
-          "version": 2
-        },
-        "streamSettings": {
-          "network": "hysteria",
-          "security": "tls",
-          "hysteriaSettings": {
-            "version": 2,
-            "auth": "b652305a-0c63-4527-8cb3-0ea582076124"
-          },
-          "tlsSettings": {
-            "serverName": "tw2.freeguard.org",
-            "alpn": [
-              "h3"
-            ]
-          }
-        },
-        "tag": "srv-15"
-      },
-      {
-        "protocol": "hysteria",
-        "settings": {
-          "address": "43.156.36.253",
-          "port": 8443,
-          "version": 2
-        },
-        "streamSettings": {
-          "network": "hysteria",
-          "security": "tls",
-          "hysteriaSettings": {
-            "version": 2,
-            "auth": "WvH8ooM9hom4KOOJHFJz1x5umE0aV4R0"
-          },
-          "tlsSettings": {
-            "serverName": "43.156.36.253",
-            "alpn": [
-              "h3"
-            ]
-          }
-        },
-        "tag": "srv-16"
-      },
-      {
-        "protocol": "hysteria",
-        "settings": {
-          "address": "103.97.91.17",
-          "port": 2443,
-          "version": 2
-        },
-        "streamSettings": {
-          "network": "hysteria",
-          "security": "tls",
-          "hysteriaSettings": {
-            "version": 2,
-            "auth": "b652305a-0c63-4527-8cb3-0ea582076124"
-          },
-          "tlsSettings": {
-            "serverName": "la.freeguard.org",
-            "alpn": [
-              "h3"
-            ]
-          }
-        },
         "tag": "srv-17"
+      },
+      {
+        "protocol": "hysteria",
+        "settings": {
+          "address": "134.65.224.86",
+          "port": 33000,
+          "version": 2
+        },
+        "streamSettings": {
+          "network": "hysteria",
+          "security": "tls",
+          "hysteriaSettings": {
+            "version": 2,
+            "auth": "21a94b87-449a-4542-8537-af5f97599d5b"
+          },
+          "tlsSettings": {
+            "serverName": "hy1.kipfel.dev",
+            "alpn": [
+              "h3"
+            ]
+          }
+        },
+        "tag": "srv-18"
+      },
+      {
+        "protocol": "hysteria",
+        "settings": {
+          "address": "195.128.101.253",
+          "port": 2443,
+          "version": 2
+        },
+        "streamSettings": {
+          "network": "hysteria",
+          "security": "tls",
+          "hysteriaSettings": {
+            "version": 2,
+            "auth": "b652305a-0c63-4527-8cb3-0ea582076124"
+          },
+          "tlsSettings": {
+            "serverName": "ka2.freeguard.org",
+            "alpn": [
+              "h3"
+            ]
+          }
+        },
+        "tag": "srv-19"
       },
       {
         "protocol": "hysteria",
@@ -15061,53 +15107,53 @@
             ]
           }
         },
-        "tag": "srv-18"
-      },
-      {
-        "protocol": "hysteria",
-        "settings": {
-          "address": "zaobasg.890718.xyz",
-          "port": 16435,
-          "version": 2
-        },
-        "streamSettings": {
-          "network": "hysteria",
-          "security": "tls",
-          "hysteriaSettings": {
-            "version": 2,
-            "auth": "dca14e9f-0501-4b65-b740-b801c09fd80c"
-          },
-          "tlsSettings": {
-            "serverName": "zaobasg.890718.xyz%2csg",
-            "alpn": [
-              "h3"
-            ]
-          }
-        },
-        "tag": "srv-19"
-      },
-      {
-        "protocol": "hysteria",
-        "settings": {
-          "address": "171.22.183.158",
-          "port": 42848,
-          "version": 2
-        },
-        "streamSettings": {
-          "network": "hysteria",
-          "security": "tls",
-          "hysteriaSettings": {
-            "version": 2,
-            "auth": "04920673-035c-410d-94e4-5b1469d3fb6f"
-          },
-          "tlsSettings": {
-            "serverName": "171.22.183.158",
-            "alpn": [
-              "h3"
-            ]
-          }
-        },
         "tag": "srv-20"
+      },
+      {
+        "protocol": "hysteria",
+        "settings": {
+          "address": "23.81.37.216",
+          "port": 2443,
+          "version": 2
+        },
+        "streamSettings": {
+          "network": "hysteria",
+          "security": "tls",
+          "hysteriaSettings": {
+            "version": 2,
+            "auth": "b652305a-0c63-4527-8cb3-0ea582076124"
+          },
+          "tlsSettings": {
+            "serverName": "wa.freeguard.org",
+            "alpn": [
+              "h3"
+            ]
+          }
+        },
+        "tag": "srv-21"
+      },
+      {
+        "protocol": "hysteria",
+        "settings": {
+          "address": "23.80.89.75",
+          "port": 2443,
+          "version": 2
+        },
+        "streamSettings": {
+          "network": "hysteria",
+          "security": "tls",
+          "hysteriaSettings": {
+            "version": 2,
+            "auth": "b652305a-0c63-4527-8cb3-0ea582076124"
+          },
+          "tlsSettings": {
+            "serverName": "la7.freeguard.org",
+            "alpn": [
+              "h3"
+            ]
+          }
+        },
+        "tag": "srv-22"
       },
       {
         "protocol": "hysteria",
@@ -15138,59 +15184,13 @@
             ]
           }
         },
-        "tag": "srv-21"
-      },
-      {
-        "protocol": "hysteria",
-        "settings": {
-          "address": "hy0.kipfel.dev",
-          "port": 33000,
-          "version": 2
-        },
-        "streamSettings": {
-          "network": "hysteria",
-          "security": "tls",
-          "hysteriaSettings": {
-            "version": 2,
-            "auth": "21a94b87-449a-4542-8537-af5f97599d5b"
-          },
-          "tlsSettings": {
-            "serverName": "hy0.kipfel.dev",
-            "alpn": [
-              "h3"
-            ]
-          }
-        },
-        "tag": "srv-22"
-      },
-      {
-        "protocol": "hysteria",
-        "settings": {
-          "address": "134.65.224.86",
-          "port": 33000,
-          "version": 2
-        },
-        "streamSettings": {
-          "network": "hysteria",
-          "security": "tls",
-          "hysteriaSettings": {
-            "version": 2,
-            "auth": "21a94b87-449a-4542-8537-af5f97599d5b"
-          },
-          "tlsSettings": {
-            "serverName": "hy1.kipfel.dev",
-            "alpn": [
-              "h3"
-            ]
-          }
-        },
         "tag": "srv-23"
       },
       {
         "protocol": "hysteria",
         "settings": {
-          "address": "bgp3.abyssvpn.com",
-          "port": 31151,
+          "address": "179.254.94.184",
+          "port": 8443,
           "version": 2
         },
         "streamSettings": {
@@ -15198,10 +15198,10 @@
           "security": "tls",
           "hysteriaSettings": {
             "version": 2,
-            "auth": "0768f4c8-8aaa-4f69-aff7-dcc462b93320"
+            "auth": "0b396097d052915ef304b40d2bda6a2d"
           },
           "tlsSettings": {
-            "serverName": "bgp3.abyssvpn.com",
+            "serverName": "off",
             "alpn": [
               "h3"
             ]
@@ -15212,7 +15212,76 @@
       {
         "protocol": "hysteria",
         "settings": {
-          "address": "23.81.37.216",
+          "address": "vpn-fr-001.fastervpn.world",
+          "port": 443,
+          "version": 2
+        },
+        "streamSettings": {
+          "network": "hysteria",
+          "security": "tls",
+          "hysteriaSettings": {
+            "version": 2,
+            "auth": "H7mP2xY9kJ4nQ8wR5tF6vB3z"
+          },
+          "tlsSettings": {
+            "serverName": "vpn-fr-001.fastervpn.world",
+            "alpn": [
+              "h3"
+            ]
+          }
+        },
+        "tag": "srv-25"
+      },
+      {
+        "protocol": "hysteria",
+        "settings": {
+          "address": "83.141.84.143",
+          "port": 443,
+          "version": 2
+        },
+        "streamSettings": {
+          "network": "hysteria",
+          "security": "tls",
+          "hysteriaSettings": {
+            "version": 2,
+            "auth": "559d806f-8143-441f-b785-ae61898ce88b"
+          },
+          "tlsSettings": {
+            "serverName": "nl-272-ouuo.tunel-to-russia.site",
+            "alpn": [
+              "h3"
+            ]
+          }
+        },
+        "tag": "srv-26"
+      },
+      {
+        "protocol": "hysteria",
+        "settings": {
+          "address": "45.132.245.195",
+          "port": 57733,
+          "version": 2
+        },
+        "streamSettings": {
+          "network": "hysteria",
+          "security": "tls",
+          "hysteriaSettings": {
+            "version": 2,
+            "auth": "f50c6965-df53-46fb-8015-bb7633af6835"
+          },
+          "tlsSettings": {
+            "serverName": "qq.edgeo.site",
+            "alpn": [
+              "h3"
+            ]
+          }
+        },
+        "tag": "srv-27"
+      },
+      {
+        "protocol": "hysteria",
+        "settings": {
+          "address": "15.204.243.106",
           "port": 2443,
           "version": 2
         },
@@ -15224,13 +15293,36 @@
             "auth": "b652305a-0c63-4527-8cb3-0ea582076124"
           },
           "tlsSettings": {
-            "serverName": "wa.freeguard.org",
+            "serverName": "rs5.freeguard.org",
             "alpn": [
               "h3"
             ]
           }
         },
-        "tag": "srv-25"
+        "tag": "srv-28"
+      },
+      {
+        "protocol": "hysteria",
+        "settings": {
+          "address": "zaobasg.890718.xyz",
+          "port": 16435,
+          "version": 2
+        },
+        "streamSettings": {
+          "network": "hysteria",
+          "security": "tls",
+          "hysteriaSettings": {
+            "version": 2,
+            "auth": "dca14e9f-0501-4b65-b740-b801c09fd80c"
+          },
+          "tlsSettings": {
+            "serverName": "zaobasg.890718.xyz%2csg",
+            "alpn": [
+              "h3"
+            ]
+          }
+        },
+        "tag": "srv-29"
       },
       {
         "protocol": "hysteria",
@@ -15261,53 +15353,7 @@
             ]
           }
         },
-        "tag": "srv-26"
-      },
-      {
-        "protocol": "hysteria",
-        "settings": {
-          "address": "23.82.99.162",
-          "port": 2443,
-          "version": 2
-        },
-        "streamSettings": {
-          "network": "hysteria",
-          "security": "tls",
-          "hysteriaSettings": {
-            "version": 2,
-            "auth": "b652305a-0c63-4527-8cb3-0ea582076124"
-          },
-          "tlsSettings": {
-            "serverName": "dal3.freeguard.org",
-            "alpn": [
-              "h3"
-            ]
-          }
-        },
-        "tag": "srv-27"
-      },
-      {
-        "protocol": "hysteria",
-        "settings": {
-          "address": "195.128.101.253",
-          "port": 2443,
-          "version": 2
-        },
-        "streamSettings": {
-          "network": "hysteria",
-          "security": "tls",
-          "hysteriaSettings": {
-            "version": 2,
-            "auth": "b652305a-0c63-4527-8cb3-0ea582076124"
-          },
-          "tlsSettings": {
-            "serverName": "ka2.freeguard.org",
-            "alpn": [
-              "h3"
-            ]
-          }
-        },
-        "tag": "srv-28"
+        "tag": "srv-30"
       },
       {
         "protocol": "hysteria",
@@ -15330,7 +15376,7 @@
             ]
           }
         },
-        "tag": "srv-29"
+        "tag": "srv-31"
       },
       {
         "protocol": "hysteria",
@@ -15353,7 +15399,7 @@
             ]
           }
         },
-        "tag": "srv-30"
+        "tag": "srv-32"
       },
       {
         "protocol": "hysteria",
@@ -15376,7 +15422,7 @@
             ]
           }
         },
-        "tag": "srv-31"
+        "tag": "srv-33"
       },
       {
         "protocol": "hysteria",
@@ -15399,30 +15445,7 @@
             ]
           }
         },
-        "tag": "srv-32"
-      },
-      {
-        "protocol": "hysteria",
-        "settings": {
-          "address": "bgp2.abyssvpn.com",
-          "port": 31152,
-          "version": 2
-        },
-        "streamSettings": {
-          "network": "hysteria",
-          "security": "tls",
-          "hysteriaSettings": {
-            "version": 2,
-            "auth": "0768f4c8-8aaa-4f69-aff7-dcc462b93320"
-          },
-          "tlsSettings": {
-            "serverName": "bgp2.abyssvpn.com",
-            "alpn": [
-              "h3"
-            ]
-          }
-        },
-        "tag": "srv-33"
+        "tag": "srv-34"
       },
       {
         "protocol": "hysteria",
@@ -15445,7 +15468,7 @@
             ]
           }
         },
-        "tag": "srv-34"
+        "tag": "srv-35"
       },
       {
         "protocol": "hysteria",
@@ -15468,7 +15491,7 @@
             ]
           }
         },
-        "tag": "srv-35"
+        "tag": "srv-36"
       },
       {
         "protocol": "hysteria",
@@ -15491,7 +15514,7 @@
             ]
           }
         },
-        "tag": "srv-36"
+        "tag": "srv-37"
       },
       {
         "protocol": "hysteria",
@@ -15514,7 +15537,7 @@
             ]
           }
         },
-        "tag": "srv-37"
+        "tag": "srv-38"
       },
       {
         "protocol": "hysteria",
@@ -15537,7 +15560,7 @@
             ]
           }
         },
-        "tag": "srv-38"
+        "tag": "srv-39"
       },
       {
         "protocol": "hysteria",
@@ -15555,29 +15578,6 @@
           },
           "tlsSettings": {
             "serverName": "vpn-sg-001.fastervpn.world",
-            "alpn": [
-              "h3"
-            ]
-          }
-        },
-        "tag": "srv-39"
-      },
-      {
-        "protocol": "hysteria",
-        "settings": {
-          "address": "179.254.94.184",
-          "port": 8443,
-          "version": 2
-        },
-        "streamSettings": {
-          "network": "hysteria",
-          "security": "tls",
-          "hysteriaSettings": {
-            "version": 2,
-            "auth": "0b396097d052915ef304b40d2bda6a2d"
-          },
-          "tlsSettings": {
-            "serverName": "179.254.94.184",
             "alpn": [
               "h3"
             ]
@@ -18205,6 +18205,29 @@
       {
         "protocol": "hysteria",
         "settings": {
+          "address": "91.211.27.231",
+          "port": 42848,
+          "version": 2
+        },
+        "streamSettings": {
+          "network": "hysteria",
+          "security": "tls",
+          "hysteriaSettings": {
+            "version": 2,
+            "auth": "04920673-035c-410d-94e4-5b1469d3fb6f"
+          },
+          "tlsSettings": {
+            "serverName": "171.22.183.158",
+            "alpn": [
+              "h3"
+            ]
+          }
+        },
+        "tag": "srv-0"
+      },
+      {
+        "protocol": "hysteria",
+        "settings": {
           "address": "147.45.149.88",
           "port": 8443,
           "version": 2
@@ -18231,7 +18254,7 @@
             ]
           }
         },
-        "tag": "srv-0"
+        "tag": "srv-1"
       },
       {
         "protocol": "hysteria",
@@ -18254,44 +18277,13 @@
             ]
           }
         },
-        "tag": "srv-1"
-      },
-      {
-        "protocol": "hysteria",
-        "settings": {
-          "address": "89.163.239.238",
-          "port": 8444,
-          "version": 2
-        },
-        "streamSettings": {
-          "network": "hysteria",
-          "security": "tls",
-          "hysteriaSettings": {
-            "version": 2,
-            "auth": "capadm541bb988:fWmRfOcUWJW7wS1SGhbAI1wv",
-            "udpmask": [
-              {
-                "type": "salamander",
-                "settings": {
-                  "password": "3EVwb0oCVHdstdqF"
-                }
-              }
-            ]
-          },
-          "tlsSettings": {
-            "serverName": "vpn.local",
-            "alpn": [
-              "h3"
-            ]
-          }
-        },
         "tag": "srv-2"
       },
       {
         "protocol": "hysteria",
         "settings": {
-          "address": "179.254.94.184",
-          "port": 8443,
+          "address": "bgp2.abyssvpn.com",
+          "port": 31152,
           "version": 2
         },
         "streamSettings": {
@@ -18299,10 +18291,10 @@
           "security": "tls",
           "hysteriaSettings": {
             "version": 2,
-            "auth": "0b396097d052915ef304b40d2bda6a2d"
+            "auth": "0768f4c8-8aaa-4f69-aff7-dcc462b93320"
           },
           "tlsSettings": {
-            "serverName": "off",
+            "serverName": "bgp2.abyssvpn.com",
             "alpn": [
               "h3"
             ]
@@ -18313,8 +18305,8 @@
       {
         "protocol": "hysteria",
         "settings": {
-          "address": "vpn-fr-001.fastervpn.world",
-          "port": 443,
+          "address": "43.156.36.253",
+          "port": 8443,
           "version": 2
         },
         "streamSettings": {
@@ -18322,10 +18314,10 @@
           "security": "tls",
           "hysteriaSettings": {
             "version": 2,
-            "auth": "H7mP2xY9kJ4nQ8wR5tF6vB3z"
+            "auth": "WvH8ooM9hom4KOOJHFJz1x5umE0aV4R0"
           },
           "tlsSettings": {
-            "serverName": "vpn-fr-001.fastervpn.world",
+            "serverName": "43.156.36.253",
             "alpn": [
               "h3"
             ]
@@ -18336,7 +18328,7 @@
       {
         "protocol": "hysteria",
         "settings": {
-          "address": "209.50.228.248",
+          "address": "103.97.91.17",
           "port": 2443,
           "version": 2
         },
@@ -18348,59 +18340,13 @@
             "auth": "b652305a-0c63-4527-8cb3-0ea582076124"
           },
           "tlsSettings": {
-            "serverName": "ma2.freeguard.org",
+            "serverName": "la.freeguard.org",
             "alpn": [
               "h3"
             ]
           }
         },
         "tag": "srv-5"
-      },
-      {
-        "protocol": "hysteria",
-        "settings": {
-          "address": "83.141.84.143",
-          "port": 443,
-          "version": 2
-        },
-        "streamSettings": {
-          "network": "hysteria",
-          "security": "tls",
-          "hysteriaSettings": {
-            "version": 2,
-            "auth": "559d806f-8143-441f-b785-ae61898ce88b"
-          },
-          "tlsSettings": {
-            "serverName": "nl-272-ouuo.tunel-to-russia.site",
-            "alpn": [
-              "h3"
-            ]
-          }
-        },
-        "tag": "srv-6"
-      },
-      {
-        "protocol": "hysteria",
-        "settings": {
-          "address": "45.132.245.195",
-          "port": 57733,
-          "version": 2
-        },
-        "streamSettings": {
-          "network": "hysteria",
-          "security": "tls",
-          "hysteriaSettings": {
-            "version": 2,
-            "auth": "f50c6965-df53-46fb-8015-bb7633af6835"
-          },
-          "tlsSettings": {
-            "serverName": "qq.edgeo.site",
-            "alpn": [
-              "h3"
-            ]
-          }
-        },
-        "tag": "srv-7"
       },
       {
         "protocol": "hysteria",
@@ -18431,7 +18377,7 @@
             ]
           }
         },
-        "tag": "srv-8"
+        "tag": "srv-6"
       },
       {
         "protocol": "hysteria",
@@ -18454,12 +18400,35 @@
             ]
           }
         },
-        "tag": "srv-9"
+        "tag": "srv-7"
       },
       {
         "protocol": "hysteria",
         "settings": {
-          "address": "23.80.89.75",
+          "address": "171.22.183.158",
+          "port": 42848,
+          "version": 2
+        },
+        "streamSettings": {
+          "network": "hysteria",
+          "security": "tls",
+          "hysteriaSettings": {
+            "version": 2,
+            "auth": "04920673-035c-410d-94e4-5b1469d3fb6f"
+          },
+          "tlsSettings": {
+            "serverName": "171.22.183.158",
+            "alpn": [
+              "h3"
+            ]
+          }
+        },
+        "tag": "srv-8"
+      },
+      {
+        "protocol": "hysteria",
+        "settings": {
+          "address": "23.82.99.162",
           "port": 2443,
           "version": 2
         },
@@ -18471,13 +18440,13 @@
             "auth": "b652305a-0c63-4527-8cb3-0ea582076124"
           },
           "tlsSettings": {
-            "serverName": "la7.freeguard.org",
+            "serverName": "dal3.freeguard.org",
             "alpn": [
               "h3"
             ]
           }
         },
-        "tag": "srv-10"
+        "tag": "srv-9"
       },
       {
         "protocol": "hysteria",
@@ -18500,12 +18469,12 @@
             ]
           }
         },
-        "tag": "srv-11"
+        "tag": "srv-10"
       },
       {
         "protocol": "hysteria",
         "settings": {
-          "address": "15.204.243.106",
+          "address": "151.242.189.247",
           "port": 2443,
           "version": 2
         },
@@ -18517,13 +18486,136 @@
             "auth": "b652305a-0c63-4527-8cb3-0ea582076124"
           },
           "tlsSettings": {
-            "serverName": "rs5.freeguard.org",
+            "serverName": "tw2.freeguard.org",
+            "alpn": [
+              "h3"
+            ]
+          }
+        },
+        "tag": "srv-11"
+      },
+      {
+        "protocol": "hysteria",
+        "settings": {
+          "address": "89.163.239.238",
+          "port": 8444,
+          "version": 2
+        },
+        "streamSettings": {
+          "network": "hysteria",
+          "security": "tls",
+          "hysteriaSettings": {
+            "version": 2,
+            "auth": "capadm541bb988:fWmRfOcUWJW7wS1SGhbAI1wv",
+            "udpmask": [
+              {
+                "type": "salamander",
+                "settings": {
+                  "password": "3EVwb0oCVHdstdqF"
+                }
+              }
+            ]
+          },
+          "tlsSettings": {
+            "serverName": "vpn.local",
             "alpn": [
               "h3"
             ]
           }
         },
         "tag": "srv-12"
+      },
+      {
+        "protocol": "hysteria",
+        "settings": {
+          "address": "hy0.kipfel.dev",
+          "port": 33000,
+          "version": 2
+        },
+        "streamSettings": {
+          "network": "hysteria",
+          "security": "tls",
+          "hysteriaSettings": {
+            "version": 2,
+            "auth": "21a94b87-449a-4542-8537-af5f97599d5b"
+          },
+          "tlsSettings": {
+            "serverName": "hy0.kipfel.dev",
+            "alpn": [
+              "h3"
+            ]
+          }
+        },
+        "tag": "srv-13"
+      },
+      {
+        "protocol": "hysteria",
+        "settings": {
+          "address": "bgp3.abyssvpn.com",
+          "port": 31151,
+          "version": 2
+        },
+        "streamSettings": {
+          "network": "hysteria",
+          "security": "tls",
+          "hysteriaSettings": {
+            "version": 2,
+            "auth": "0768f4c8-8aaa-4f69-aff7-dcc462b93320"
+          },
+          "tlsSettings": {
+            "serverName": "bgp3.abyssvpn.com",
+            "alpn": [
+              "h3"
+            ]
+          }
+        },
+        "tag": "srv-14"
+      },
+      {
+        "protocol": "hysteria",
+        "settings": {
+          "address": "179.254.94.184",
+          "port": 8443,
+          "version": 2
+        },
+        "streamSettings": {
+          "network": "hysteria",
+          "security": "tls",
+          "hysteriaSettings": {
+            "version": 2,
+            "auth": "0b396097d052915ef304b40d2bda6a2d"
+          },
+          "tlsSettings": {
+            "serverName": "179.254.94.184",
+            "alpn": [
+              "h3"
+            ]
+          }
+        },
+        "tag": "srv-15"
+      },
+      {
+        "protocol": "hysteria",
+        "settings": {
+          "address": "209.50.228.248",
+          "port": 2443,
+          "version": 2
+        },
+        "streamSettings": {
+          "network": "hysteria",
+          "security": "tls",
+          "hysteriaSettings": {
+            "version": 2,
+            "auth": "b652305a-0c63-4527-8cb3-0ea582076124"
+          },
+          "tlsSettings": {
+            "serverName": "ma2.freeguard.org",
+            "alpn": [
+              "h3"
+            ]
+          }
+        },
+        "tag": "srv-16"
       },
       {
         "protocol": "hysteria",
@@ -18554,99 +18646,53 @@
             ]
           }
         },
-        "tag": "srv-13"
-      },
-      {
-        "protocol": "hysteria",
-        "settings": {
-          "address": "91.211.27.231",
-          "port": 42848,
-          "version": 2
-        },
-        "streamSettings": {
-          "network": "hysteria",
-          "security": "tls",
-          "hysteriaSettings": {
-            "version": 2,
-            "auth": "04920673-035c-410d-94e4-5b1469d3fb6f"
-          },
-          "tlsSettings": {
-            "serverName": "171.22.183.158",
-            "alpn": [
-              "h3"
-            ]
-          }
-        },
-        "tag": "srv-14"
-      },
-      {
-        "protocol": "hysteria",
-        "settings": {
-          "address": "151.242.189.247",
-          "port": 2443,
-          "version": 2
-        },
-        "streamSettings": {
-          "network": "hysteria",
-          "security": "tls",
-          "hysteriaSettings": {
-            "version": 2,
-            "auth": "b652305a-0c63-4527-8cb3-0ea582076124"
-          },
-          "tlsSettings": {
-            "serverName": "tw2.freeguard.org",
-            "alpn": [
-              "h3"
-            ]
-          }
-        },
-        "tag": "srv-15"
-      },
-      {
-        "protocol": "hysteria",
-        "settings": {
-          "address": "43.156.36.253",
-          "port": 8443,
-          "version": 2
-        },
-        "streamSettings": {
-          "network": "hysteria",
-          "security": "tls",
-          "hysteriaSettings": {
-            "version": 2,
-            "auth": "WvH8ooM9hom4KOOJHFJz1x5umE0aV4R0"
-          },
-          "tlsSettings": {
-            "serverName": "43.156.36.253",
-            "alpn": [
-              "h3"
-            ]
-          }
-        },
-        "tag": "srv-16"
-      },
-      {
-        "protocol": "hysteria",
-        "settings": {
-          "address": "103.97.91.17",
-          "port": 2443,
-          "version": 2
-        },
-        "streamSettings": {
-          "network": "hysteria",
-          "security": "tls",
-          "hysteriaSettings": {
-            "version": 2,
-            "auth": "b652305a-0c63-4527-8cb3-0ea582076124"
-          },
-          "tlsSettings": {
-            "serverName": "la.freeguard.org",
-            "alpn": [
-              "h3"
-            ]
-          }
-        },
         "tag": "srv-17"
+      },
+      {
+        "protocol": "hysteria",
+        "settings": {
+          "address": "134.65.224.86",
+          "port": 33000,
+          "version": 2
+        },
+        "streamSettings": {
+          "network": "hysteria",
+          "security": "tls",
+          "hysteriaSettings": {
+            "version": 2,
+            "auth": "21a94b87-449a-4542-8537-af5f97599d5b"
+          },
+          "tlsSettings": {
+            "serverName": "hy1.kipfel.dev",
+            "alpn": [
+              "h3"
+            ]
+          }
+        },
+        "tag": "srv-18"
+      },
+      {
+        "protocol": "hysteria",
+        "settings": {
+          "address": "195.128.101.253",
+          "port": 2443,
+          "version": 2
+        },
+        "streamSettings": {
+          "network": "hysteria",
+          "security": "tls",
+          "hysteriaSettings": {
+            "version": 2,
+            "auth": "b652305a-0c63-4527-8cb3-0ea582076124"
+          },
+          "tlsSettings": {
+            "serverName": "ka2.freeguard.org",
+            "alpn": [
+              "h3"
+            ]
+          }
+        },
+        "tag": "srv-19"
       },
       {
         "protocol": "hysteria",
@@ -18669,53 +18715,53 @@
             ]
           }
         },
-        "tag": "srv-18"
-      },
-      {
-        "protocol": "hysteria",
-        "settings": {
-          "address": "zaobasg.890718.xyz",
-          "port": 16435,
-          "version": 2
-        },
-        "streamSettings": {
-          "network": "hysteria",
-          "security": "tls",
-          "hysteriaSettings": {
-            "version": 2,
-            "auth": "dca14e9f-0501-4b65-b740-b801c09fd80c"
-          },
-          "tlsSettings": {
-            "serverName": "zaobasg.890718.xyz%2csg",
-            "alpn": [
-              "h3"
-            ]
-          }
-        },
-        "tag": "srv-19"
-      },
-      {
-        "protocol": "hysteria",
-        "settings": {
-          "address": "171.22.183.158",
-          "port": 42848,
-          "version": 2
-        },
-        "streamSettings": {
-          "network": "hysteria",
-          "security": "tls",
-          "hysteriaSettings": {
-            "version": 2,
-            "auth": "04920673-035c-410d-94e4-5b1469d3fb6f"
-          },
-          "tlsSettings": {
-            "serverName": "171.22.183.158",
-            "alpn": [
-              "h3"
-            ]
-          }
-        },
         "tag": "srv-20"
+      },
+      {
+        "protocol": "hysteria",
+        "settings": {
+          "address": "23.81.37.216",
+          "port": 2443,
+          "version": 2
+        },
+        "streamSettings": {
+          "network": "hysteria",
+          "security": "tls",
+          "hysteriaSettings": {
+            "version": 2,
+            "auth": "b652305a-0c63-4527-8cb3-0ea582076124"
+          },
+          "tlsSettings": {
+            "serverName": "wa.freeguard.org",
+            "alpn": [
+              "h3"
+            ]
+          }
+        },
+        "tag": "srv-21"
+      },
+      {
+        "protocol": "hysteria",
+        "settings": {
+          "address": "23.80.89.75",
+          "port": 2443,
+          "version": 2
+        },
+        "streamSettings": {
+          "network": "hysteria",
+          "security": "tls",
+          "hysteriaSettings": {
+            "version": 2,
+            "auth": "b652305a-0c63-4527-8cb3-0ea582076124"
+          },
+          "tlsSettings": {
+            "serverName": "la7.freeguard.org",
+            "alpn": [
+              "h3"
+            ]
+          }
+        },
+        "tag": "srv-22"
       },
       {
         "protocol": "hysteria",
@@ -18746,59 +18792,13 @@
             ]
           }
         },
-        "tag": "srv-21"
-      },
-      {
-        "protocol": "hysteria",
-        "settings": {
-          "address": "hy0.kipfel.dev",
-          "port": 33000,
-          "version": 2
-        },
-        "streamSettings": {
-          "network": "hysteria",
-          "security": "tls",
-          "hysteriaSettings": {
-            "version": 2,
-            "auth": "21a94b87-449a-4542-8537-af5f97599d5b"
-          },
-          "tlsSettings": {
-            "serverName": "hy0.kipfel.dev",
-            "alpn": [
-              "h3"
-            ]
-          }
-        },
-        "tag": "srv-22"
-      },
-      {
-        "protocol": "hysteria",
-        "settings": {
-          "address": "134.65.224.86",
-          "port": 33000,
-          "version": 2
-        },
-        "streamSettings": {
-          "network": "hysteria",
-          "security": "tls",
-          "hysteriaSettings": {
-            "version": 2,
-            "auth": "21a94b87-449a-4542-8537-af5f97599d5b"
-          },
-          "tlsSettings": {
-            "serverName": "hy1.kipfel.dev",
-            "alpn": [
-              "h3"
-            ]
-          }
-        },
         "tag": "srv-23"
       },
       {
         "protocol": "hysteria",
         "settings": {
-          "address": "bgp3.abyssvpn.com",
-          "port": 31151,
+          "address": "179.254.94.184",
+          "port": 8443,
           "version": 2
         },
         "streamSettings": {
@@ -18806,10 +18806,10 @@
           "security": "tls",
           "hysteriaSettings": {
             "version": 2,
-            "auth": "0768f4c8-8aaa-4f69-aff7-dcc462b93320"
+            "auth": "0b396097d052915ef304b40d2bda6a2d"
           },
           "tlsSettings": {
-            "serverName": "bgp3.abyssvpn.com",
+            "serverName": "off",
             "alpn": [
               "h3"
             ]
@@ -18820,7 +18820,76 @@
       {
         "protocol": "hysteria",
         "settings": {
-          "address": "23.81.37.216",
+          "address": "vpn-fr-001.fastervpn.world",
+          "port": 443,
+          "version": 2
+        },
+        "streamSettings": {
+          "network": "hysteria",
+          "security": "tls",
+          "hysteriaSettings": {
+            "version": 2,
+            "auth": "H7mP2xY9kJ4nQ8wR5tF6vB3z"
+          },
+          "tlsSettings": {
+            "serverName": "vpn-fr-001.fastervpn.world",
+            "alpn": [
+              "h3"
+            ]
+          }
+        },
+        "tag": "srv-25"
+      },
+      {
+        "protocol": "hysteria",
+        "settings": {
+          "address": "83.141.84.143",
+          "port": 443,
+          "version": 2
+        },
+        "streamSettings": {
+          "network": "hysteria",
+          "security": "tls",
+          "hysteriaSettings": {
+            "version": 2,
+            "auth": "559d806f-8143-441f-b785-ae61898ce88b"
+          },
+          "tlsSettings": {
+            "serverName": "nl-272-ouuo.tunel-to-russia.site",
+            "alpn": [
+              "h3"
+            ]
+          }
+        },
+        "tag": "srv-26"
+      },
+      {
+        "protocol": "hysteria",
+        "settings": {
+          "address": "45.132.245.195",
+          "port": 57733,
+          "version": 2
+        },
+        "streamSettings": {
+          "network": "hysteria",
+          "security": "tls",
+          "hysteriaSettings": {
+            "version": 2,
+            "auth": "f50c6965-df53-46fb-8015-bb7633af6835"
+          },
+          "tlsSettings": {
+            "serverName": "qq.edgeo.site",
+            "alpn": [
+              "h3"
+            ]
+          }
+        },
+        "tag": "srv-27"
+      },
+      {
+        "protocol": "hysteria",
+        "settings": {
+          "address": "15.204.243.106",
           "port": 2443,
           "version": 2
         },
@@ -18832,13 +18901,36 @@
             "auth": "b652305a-0c63-4527-8cb3-0ea582076124"
           },
           "tlsSettings": {
-            "serverName": "wa.freeguard.org",
+            "serverName": "rs5.freeguard.org",
             "alpn": [
               "h3"
             ]
           }
         },
-        "tag": "srv-25"
+        "tag": "srv-28"
+      },
+      {
+        "protocol": "hysteria",
+        "settings": {
+          "address": "zaobasg.890718.xyz",
+          "port": 16435,
+          "version": 2
+        },
+        "streamSettings": {
+          "network": "hysteria",
+          "security": "tls",
+          "hysteriaSettings": {
+            "version": 2,
+            "auth": "dca14e9f-0501-4b65-b740-b801c09fd80c"
+          },
+          "tlsSettings": {
+            "serverName": "zaobasg.890718.xyz%2csg",
+            "alpn": [
+              "h3"
+            ]
+          }
+        },
+        "tag": "srv-29"
       },
       {
         "protocol": "hysteria",
@@ -18869,53 +18961,7 @@
             ]
           }
         },
-        "tag": "srv-26"
-      },
-      {
-        "protocol": "hysteria",
-        "settings": {
-          "address": "23.82.99.162",
-          "port": 2443,
-          "version": 2
-        },
-        "streamSettings": {
-          "network": "hysteria",
-          "security": "tls",
-          "hysteriaSettings": {
-            "version": 2,
-            "auth": "b652305a-0c63-4527-8cb3-0ea582076124"
-          },
-          "tlsSettings": {
-            "serverName": "dal3.freeguard.org",
-            "alpn": [
-              "h3"
-            ]
-          }
-        },
-        "tag": "srv-27"
-      },
-      {
-        "protocol": "hysteria",
-        "settings": {
-          "address": "195.128.101.253",
-          "port": 2443,
-          "version": 2
-        },
-        "streamSettings": {
-          "network": "hysteria",
-          "security": "tls",
-          "hysteriaSettings": {
-            "version": 2,
-            "auth": "b652305a-0c63-4527-8cb3-0ea582076124"
-          },
-          "tlsSettings": {
-            "serverName": "ka2.freeguard.org",
-            "alpn": [
-              "h3"
-            ]
-          }
-        },
-        "tag": "srv-28"
+        "tag": "srv-30"
       },
       {
         "protocol": "hysteria",
@@ -18938,7 +18984,7 @@
             ]
           }
         },
-        "tag": "srv-29"
+        "tag": "srv-31"
       },
       {
         "protocol": "hysteria",
@@ -18961,7 +19007,7 @@
             ]
           }
         },
-        "tag": "srv-30"
+        "tag": "srv-32"
       },
       {
         "protocol": "hysteria",
@@ -18984,7 +19030,7 @@
             ]
           }
         },
-        "tag": "srv-31"
+        "tag": "srv-33"
       },
       {
         "protocol": "hysteria",
@@ -19007,30 +19053,7 @@
             ]
           }
         },
-        "tag": "srv-32"
-      },
-      {
-        "protocol": "hysteria",
-        "settings": {
-          "address": "bgp2.abyssvpn.com",
-          "port": 31152,
-          "version": 2
-        },
-        "streamSettings": {
-          "network": "hysteria",
-          "security": "tls",
-          "hysteriaSettings": {
-            "version": 2,
-            "auth": "0768f4c8-8aaa-4f69-aff7-dcc462b93320"
-          },
-          "tlsSettings": {
-            "serverName": "bgp2.abyssvpn.com",
-            "alpn": [
-              "h3"
-            ]
-          }
-        },
-        "tag": "srv-33"
+        "tag": "srv-34"
       },
       {
         "protocol": "hysteria",
@@ -19053,7 +19076,7 @@
             ]
           }
         },
-        "tag": "srv-34"
+        "tag": "srv-35"
       },
       {
         "protocol": "hysteria",
@@ -19076,7 +19099,7 @@
             ]
           }
         },
-        "tag": "srv-35"
+        "tag": "srv-36"
       },
       {
         "protocol": "hysteria",
@@ -19099,7 +19122,7 @@
             ]
           }
         },
-        "tag": "srv-36"
+        "tag": "srv-37"
       },
       {
         "protocol": "hysteria",
@@ -19122,7 +19145,7 @@
             ]
           }
         },
-        "tag": "srv-37"
+        "tag": "srv-38"
       },
       {
         "protocol": "hysteria",
@@ -19145,7 +19168,7 @@
             ]
           }
         },
-        "tag": "srv-38"
+        "tag": "srv-39"
       },
       {
         "protocol": "hysteria",
@@ -19163,29 +19186,6 @@
           },
           "tlsSettings": {
             "serverName": "vpn-sg-001.fastervpn.world",
-            "alpn": [
-              "h3"
-            ]
-          }
-        },
-        "tag": "srv-39"
-      },
-      {
-        "protocol": "hysteria",
-        "settings": {
-          "address": "179.254.94.184",
-          "port": 8443,
-          "version": 2
-        },
-        "streamSettings": {
-          "network": "hysteria",
-          "security": "tls",
-          "hysteriaSettings": {
-            "version": 2,
-            "auth": "0b396097d052915ef304b40d2bda6a2d"
-          },
-          "tlsSettings": {
-            "serverName": "179.254.94.184",
             "alpn": [
               "h3"
             ]
@@ -21813,6 +21813,29 @@
       {
         "protocol": "hysteria",
         "settings": {
+          "address": "91.211.27.231",
+          "port": 42848,
+          "version": 2
+        },
+        "streamSettings": {
+          "network": "hysteria",
+          "security": "tls",
+          "hysteriaSettings": {
+            "version": 2,
+            "auth": "04920673-035c-410d-94e4-5b1469d3fb6f"
+          },
+          "tlsSettings": {
+            "serverName": "171.22.183.158",
+            "alpn": [
+              "h3"
+            ]
+          }
+        },
+        "tag": "srv-0"
+      },
+      {
+        "protocol": "hysteria",
+        "settings": {
           "address": "147.45.149.88",
           "port": 8443,
           "version": 2
@@ -21839,7 +21862,7 @@
             ]
           }
         },
-        "tag": "srv-0"
+        "tag": "srv-1"
       },
       {
         "protocol": "hysteria",
@@ -21862,44 +21885,13 @@
             ]
           }
         },
-        "tag": "srv-1"
-      },
-      {
-        "protocol": "hysteria",
-        "settings": {
-          "address": "89.163.239.238",
-          "port": 8444,
-          "version": 2
-        },
-        "streamSettings": {
-          "network": "hysteria",
-          "security": "tls",
-          "hysteriaSettings": {
-            "version": 2,
-            "auth": "capadm541bb988:fWmRfOcUWJW7wS1SGhbAI1wv",
-            "udpmask": [
-              {
-                "type": "salamander",
-                "settings": {
-                  "password": "3EVwb0oCVHdstdqF"
-                }
-              }
-            ]
-          },
-          "tlsSettings": {
-            "serverName": "vpn.local",
-            "alpn": [
-              "h3"
-            ]
-          }
-        },
         "tag": "srv-2"
       },
       {
         "protocol": "hysteria",
         "settings": {
-          "address": "179.254.94.184",
-          "port": 8443,
+          "address": "bgp2.abyssvpn.com",
+          "port": 31152,
           "version": 2
         },
         "streamSettings": {
@@ -21907,10 +21899,10 @@
           "security": "tls",
           "hysteriaSettings": {
             "version": 2,
-            "auth": "0b396097d052915ef304b40d2bda6a2d"
+            "auth": "0768f4c8-8aaa-4f69-aff7-dcc462b93320"
           },
           "tlsSettings": {
-            "serverName": "off",
+            "serverName": "bgp2.abyssvpn.com",
             "alpn": [
               "h3"
             ]
@@ -21921,8 +21913,8 @@
       {
         "protocol": "hysteria",
         "settings": {
-          "address": "vpn-fr-001.fastervpn.world",
-          "port": 443,
+          "address": "43.156.36.253",
+          "port": 8443,
           "version": 2
         },
         "streamSettings": {
@@ -21930,10 +21922,10 @@
           "security": "tls",
           "hysteriaSettings": {
             "version": 2,
-            "auth": "H7mP2xY9kJ4nQ8wR5tF6vB3z"
+            "auth": "WvH8ooM9hom4KOOJHFJz1x5umE0aV4R0"
           },
           "tlsSettings": {
-            "serverName": "vpn-fr-001.fastervpn.world",
+            "serverName": "43.156.36.253",
             "alpn": [
               "h3"
             ]
@@ -21944,7 +21936,7 @@
       {
         "protocol": "hysteria",
         "settings": {
-          "address": "209.50.228.248",
+          "address": "103.97.91.17",
           "port": 2443,
           "version": 2
         },
@@ -21956,59 +21948,13 @@
             "auth": "b652305a-0c63-4527-8cb3-0ea582076124"
           },
           "tlsSettings": {
-            "serverName": "ma2.freeguard.org",
+            "serverName": "la.freeguard.org",
             "alpn": [
               "h3"
             ]
           }
         },
         "tag": "srv-5"
-      },
-      {
-        "protocol": "hysteria",
-        "settings": {
-          "address": "83.141.84.143",
-          "port": 443,
-          "version": 2
-        },
-        "streamSettings": {
-          "network": "hysteria",
-          "security": "tls",
-          "hysteriaSettings": {
-            "version": 2,
-            "auth": "559d806f-8143-441f-b785-ae61898ce88b"
-          },
-          "tlsSettings": {
-            "serverName": "nl-272-ouuo.tunel-to-russia.site",
-            "alpn": [
-              "h3"
-            ]
-          }
-        },
-        "tag": "srv-6"
-      },
-      {
-        "protocol": "hysteria",
-        "settings": {
-          "address": "45.132.245.195",
-          "port": 57733,
-          "version": 2
-        },
-        "streamSettings": {
-          "network": "hysteria",
-          "security": "tls",
-          "hysteriaSettings": {
-            "version": 2,
-            "auth": "f50c6965-df53-46fb-8015-bb7633af6835"
-          },
-          "tlsSettings": {
-            "serverName": "qq.edgeo.site",
-            "alpn": [
-              "h3"
-            ]
-          }
-        },
-        "tag": "srv-7"
       },
       {
         "protocol": "hysteria",
@@ -22039,7 +21985,7 @@
             ]
           }
         },
-        "tag": "srv-8"
+        "tag": "srv-6"
       },
       {
         "protocol": "hysteria",
@@ -22062,12 +22008,35 @@
             ]
           }
         },
-        "tag": "srv-9"
+        "tag": "srv-7"
       },
       {
         "protocol": "hysteria",
         "settings": {
-          "address": "23.80.89.75",
+          "address": "171.22.183.158",
+          "port": 42848,
+          "version": 2
+        },
+        "streamSettings": {
+          "network": "hysteria",
+          "security": "tls",
+          "hysteriaSettings": {
+            "version": 2,
+            "auth": "04920673-035c-410d-94e4-5b1469d3fb6f"
+          },
+          "tlsSettings": {
+            "serverName": "171.22.183.158",
+            "alpn": [
+              "h3"
+            ]
+          }
+        },
+        "tag": "srv-8"
+      },
+      {
+        "protocol": "hysteria",
+        "settings": {
+          "address": "23.82.99.162",
           "port": 2443,
           "version": 2
         },
@@ -22079,13 +22048,13 @@
             "auth": "b652305a-0c63-4527-8cb3-0ea582076124"
           },
           "tlsSettings": {
-            "serverName": "la7.freeguard.org",
+            "serverName": "dal3.freeguard.org",
             "alpn": [
               "h3"
             ]
           }
         },
-        "tag": "srv-10"
+        "tag": "srv-9"
       },
       {
         "protocol": "hysteria",
@@ -22108,12 +22077,12 @@
             ]
           }
         },
-        "tag": "srv-11"
+        "tag": "srv-10"
       },
       {
         "protocol": "hysteria",
         "settings": {
-          "address": "15.204.243.106",
+          "address": "151.242.189.247",
           "port": 2443,
           "version": 2
         },
@@ -22125,13 +22094,136 @@
             "auth": "b652305a-0c63-4527-8cb3-0ea582076124"
           },
           "tlsSettings": {
-            "serverName": "rs5.freeguard.org",
+            "serverName": "tw2.freeguard.org",
+            "alpn": [
+              "h3"
+            ]
+          }
+        },
+        "tag": "srv-11"
+      },
+      {
+        "protocol": "hysteria",
+        "settings": {
+          "address": "89.163.239.238",
+          "port": 8444,
+          "version": 2
+        },
+        "streamSettings": {
+          "network": "hysteria",
+          "security": "tls",
+          "hysteriaSettings": {
+            "version": 2,
+            "auth": "capadm541bb988:fWmRfOcUWJW7wS1SGhbAI1wv",
+            "udpmask": [
+              {
+                "type": "salamander",
+                "settings": {
+                  "password": "3EVwb0oCVHdstdqF"
+                }
+              }
+            ]
+          },
+          "tlsSettings": {
+            "serverName": "vpn.local",
             "alpn": [
               "h3"
             ]
           }
         },
         "tag": "srv-12"
+      },
+      {
+        "protocol": "hysteria",
+        "settings": {
+          "address": "hy0.kipfel.dev",
+          "port": 33000,
+          "version": 2
+        },
+        "streamSettings": {
+          "network": "hysteria",
+          "security": "tls",
+          "hysteriaSettings": {
+            "version": 2,
+            "auth": "21a94b87-449a-4542-8537-af5f97599d5b"
+          },
+          "tlsSettings": {
+            "serverName": "hy0.kipfel.dev",
+            "alpn": [
+              "h3"
+            ]
+          }
+        },
+        "tag": "srv-13"
+      },
+      {
+        "protocol": "hysteria",
+        "settings": {
+          "address": "bgp3.abyssvpn.com",
+          "port": 31151,
+          "version": 2
+        },
+        "streamSettings": {
+          "network": "hysteria",
+          "security": "tls",
+          "hysteriaSettings": {
+            "version": 2,
+            "auth": "0768f4c8-8aaa-4f69-aff7-dcc462b93320"
+          },
+          "tlsSettings": {
+            "serverName": "bgp3.abyssvpn.com",
+            "alpn": [
+              "h3"
+            ]
+          }
+        },
+        "tag": "srv-14"
+      },
+      {
+        "protocol": "hysteria",
+        "settings": {
+          "address": "179.254.94.184",
+          "port": 8443,
+          "version": 2
+        },
+        "streamSettings": {
+          "network": "hysteria",
+          "security": "tls",
+          "hysteriaSettings": {
+            "version": 2,
+            "auth": "0b396097d052915ef304b40d2bda6a2d"
+          },
+          "tlsSettings": {
+            "serverName": "179.254.94.184",
+            "alpn": [
+              "h3"
+            ]
+          }
+        },
+        "tag": "srv-15"
+      },
+      {
+        "protocol": "hysteria",
+        "settings": {
+          "address": "209.50.228.248",
+          "port": 2443,
+          "version": 2
+        },
+        "streamSettings": {
+          "network": "hysteria",
+          "security": "tls",
+          "hysteriaSettings": {
+            "version": 2,
+            "auth": "b652305a-0c63-4527-8cb3-0ea582076124"
+          },
+          "tlsSettings": {
+            "serverName": "ma2.freeguard.org",
+            "alpn": [
+              "h3"
+            ]
+          }
+        },
+        "tag": "srv-16"
       },
       {
         "protocol": "hysteria",
@@ -22162,99 +22254,53 @@
             ]
           }
         },
-        "tag": "srv-13"
-      },
-      {
-        "protocol": "hysteria",
-        "settings": {
-          "address": "91.211.27.231",
-          "port": 42848,
-          "version": 2
-        },
-        "streamSettings": {
-          "network": "hysteria",
-          "security": "tls",
-          "hysteriaSettings": {
-            "version": 2,
-            "auth": "04920673-035c-410d-94e4-5b1469d3fb6f"
-          },
-          "tlsSettings": {
-            "serverName": "171.22.183.158",
-            "alpn": [
-              "h3"
-            ]
-          }
-        },
-        "tag": "srv-14"
-      },
-      {
-        "protocol": "hysteria",
-        "settings": {
-          "address": "151.242.189.247",
-          "port": 2443,
-          "version": 2
-        },
-        "streamSettings": {
-          "network": "hysteria",
-          "security": "tls",
-          "hysteriaSettings": {
-            "version": 2,
-            "auth": "b652305a-0c63-4527-8cb3-0ea582076124"
-          },
-          "tlsSettings": {
-            "serverName": "tw2.freeguard.org",
-            "alpn": [
-              "h3"
-            ]
-          }
-        },
-        "tag": "srv-15"
-      },
-      {
-        "protocol": "hysteria",
-        "settings": {
-          "address": "43.156.36.253",
-          "port": 8443,
-          "version": 2
-        },
-        "streamSettings": {
-          "network": "hysteria",
-          "security": "tls",
-          "hysteriaSettings": {
-            "version": 2,
-            "auth": "WvH8ooM9hom4KOOJHFJz1x5umE0aV4R0"
-          },
-          "tlsSettings": {
-            "serverName": "43.156.36.253",
-            "alpn": [
-              "h3"
-            ]
-          }
-        },
-        "tag": "srv-16"
-      },
-      {
-        "protocol": "hysteria",
-        "settings": {
-          "address": "103.97.91.17",
-          "port": 2443,
-          "version": 2
-        },
-        "streamSettings": {
-          "network": "hysteria",
-          "security": "tls",
-          "hysteriaSettings": {
-            "version": 2,
-            "auth": "b652305a-0c63-4527-8cb3-0ea582076124"
-          },
-          "tlsSettings": {
-            "serverName": "la.freeguard.org",
-            "alpn": [
-              "h3"
-            ]
-          }
-        },
         "tag": "srv-17"
+      },
+      {
+        "protocol": "hysteria",
+        "settings": {
+          "address": "134.65.224.86",
+          "port": 33000,
+          "version": 2
+        },
+        "streamSettings": {
+          "network": "hysteria",
+          "security": "tls",
+          "hysteriaSettings": {
+            "version": 2,
+            "auth": "21a94b87-449a-4542-8537-af5f97599d5b"
+          },
+          "tlsSettings": {
+            "serverName": "hy1.kipfel.dev",
+            "alpn": [
+              "h3"
+            ]
+          }
+        },
+        "tag": "srv-18"
+      },
+      {
+        "protocol": "hysteria",
+        "settings": {
+          "address": "195.128.101.253",
+          "port": 2443,
+          "version": 2
+        },
+        "streamSettings": {
+          "network": "hysteria",
+          "security": "tls",
+          "hysteriaSettings": {
+            "version": 2,
+            "auth": "b652305a-0c63-4527-8cb3-0ea582076124"
+          },
+          "tlsSettings": {
+            "serverName": "ka2.freeguard.org",
+            "alpn": [
+              "h3"
+            ]
+          }
+        },
+        "tag": "srv-19"
       },
       {
         "protocol": "hysteria",
@@ -22277,53 +22323,53 @@
             ]
           }
         },
-        "tag": "srv-18"
-      },
-      {
-        "protocol": "hysteria",
-        "settings": {
-          "address": "zaobasg.890718.xyz",
-          "port": 16435,
-          "version": 2
-        },
-        "streamSettings": {
-          "network": "hysteria",
-          "security": "tls",
-          "hysteriaSettings": {
-            "version": 2,
-            "auth": "dca14e9f-0501-4b65-b740-b801c09fd80c"
-          },
-          "tlsSettings": {
-            "serverName": "zaobasg.890718.xyz%2csg",
-            "alpn": [
-              "h3"
-            ]
-          }
-        },
-        "tag": "srv-19"
-      },
-      {
-        "protocol": "hysteria",
-        "settings": {
-          "address": "171.22.183.158",
-          "port": 42848,
-          "version": 2
-        },
-        "streamSettings": {
-          "network": "hysteria",
-          "security": "tls",
-          "hysteriaSettings": {
-            "version": 2,
-            "auth": "04920673-035c-410d-94e4-5b1469d3fb6f"
-          },
-          "tlsSettings": {
-            "serverName": "171.22.183.158",
-            "alpn": [
-              "h3"
-            ]
-          }
-        },
         "tag": "srv-20"
+      },
+      {
+        "protocol": "hysteria",
+        "settings": {
+          "address": "23.81.37.216",
+          "port": 2443,
+          "version": 2
+        },
+        "streamSettings": {
+          "network": "hysteria",
+          "security": "tls",
+          "hysteriaSettings": {
+            "version": 2,
+            "auth": "b652305a-0c63-4527-8cb3-0ea582076124"
+          },
+          "tlsSettings": {
+            "serverName": "wa.freeguard.org",
+            "alpn": [
+              "h3"
+            ]
+          }
+        },
+        "tag": "srv-21"
+      },
+      {
+        "protocol": "hysteria",
+        "settings": {
+          "address": "23.80.89.75",
+          "port": 2443,
+          "version": 2
+        },
+        "streamSettings": {
+          "network": "hysteria",
+          "security": "tls",
+          "hysteriaSettings": {
+            "version": 2,
+            "auth": "b652305a-0c63-4527-8cb3-0ea582076124"
+          },
+          "tlsSettings": {
+            "serverName": "la7.freeguard.org",
+            "alpn": [
+              "h3"
+            ]
+          }
+        },
+        "tag": "srv-22"
       },
       {
         "protocol": "hysteria",
@@ -22354,59 +22400,13 @@
             ]
           }
         },
-        "tag": "srv-21"
-      },
-      {
-        "protocol": "hysteria",
-        "settings": {
-          "address": "hy0.kipfel.dev",
-          "port": 33000,
-          "version": 2
-        },
-        "streamSettings": {
-          "network": "hysteria",
-          "security": "tls",
-          "hysteriaSettings": {
-            "version": 2,
-            "auth": "21a94b87-449a-4542-8537-af5f97599d5b"
-          },
-          "tlsSettings": {
-            "serverName": "hy0.kipfel.dev",
-            "alpn": [
-              "h3"
-            ]
-          }
-        },
-        "tag": "srv-22"
-      },
-      {
-        "protocol": "hysteria",
-        "settings": {
-          "address": "134.65.224.86",
-          "port": 33000,
-          "version": 2
-        },
-        "streamSettings": {
-          "network": "hysteria",
-          "security": "tls",
-          "hysteriaSettings": {
-            "version": 2,
-            "auth": "21a94b87-449a-4542-8537-af5f97599d5b"
-          },
-          "tlsSettings": {
-            "serverName": "hy1.kipfel.dev",
-            "alpn": [
-              "h3"
-            ]
-          }
-        },
         "tag": "srv-23"
       },
       {
         "protocol": "hysteria",
         "settings": {
-          "address": "bgp3.abyssvpn.com",
-          "port": 31151,
+          "address": "179.254.94.184",
+          "port": 8443,
           "version": 2
         },
         "streamSettings": {
@@ -22414,10 +22414,10 @@
           "security": "tls",
           "hysteriaSettings": {
             "version": 2,
-            "auth": "0768f4c8-8aaa-4f69-aff7-dcc462b93320"
+            "auth": "0b396097d052915ef304b40d2bda6a2d"
           },
           "tlsSettings": {
-            "serverName": "bgp3.abyssvpn.com",
+            "serverName": "off",
             "alpn": [
               "h3"
             ]
@@ -22428,7 +22428,76 @@
       {
         "protocol": "hysteria",
         "settings": {
-          "address": "23.81.37.216",
+          "address": "vpn-fr-001.fastervpn.world",
+          "port": 443,
+          "version": 2
+        },
+        "streamSettings": {
+          "network": "hysteria",
+          "security": "tls",
+          "hysteriaSettings": {
+            "version": 2,
+            "auth": "H7mP2xY9kJ4nQ8wR5tF6vB3z"
+          },
+          "tlsSettings": {
+            "serverName": "vpn-fr-001.fastervpn.world",
+            "alpn": [
+              "h3"
+            ]
+          }
+        },
+        "tag": "srv-25"
+      },
+      {
+        "protocol": "hysteria",
+        "settings": {
+          "address": "83.141.84.143",
+          "port": 443,
+          "version": 2
+        },
+        "streamSettings": {
+          "network": "hysteria",
+          "security": "tls",
+          "hysteriaSettings": {
+            "version": 2,
+            "auth": "559d806f-8143-441f-b785-ae61898ce88b"
+          },
+          "tlsSettings": {
+            "serverName": "nl-272-ouuo.tunel-to-russia.site",
+            "alpn": [
+              "h3"
+            ]
+          }
+        },
+        "tag": "srv-26"
+      },
+      {
+        "protocol": "hysteria",
+        "settings": {
+          "address": "45.132.245.195",
+          "port": 57733,
+          "version": 2
+        },
+        "streamSettings": {
+          "network": "hysteria",
+          "security": "tls",
+          "hysteriaSettings": {
+            "version": 2,
+            "auth": "f50c6965-df53-46fb-8015-bb7633af6835"
+          },
+          "tlsSettings": {
+            "serverName": "qq.edgeo.site",
+            "alpn": [
+              "h3"
+            ]
+          }
+        },
+        "tag": "srv-27"
+      },
+      {
+        "protocol": "hysteria",
+        "settings": {
+          "address": "15.204.243.106",
           "port": 2443,
           "version": 2
         },
@@ -22440,13 +22509,36 @@
             "auth": "b652305a-0c63-4527-8cb3-0ea582076124"
           },
           "tlsSettings": {
-            "serverName": "wa.freeguard.org",
+            "serverName": "rs5.freeguard.org",
             "alpn": [
               "h3"
             ]
           }
         },
-        "tag": "srv-25"
+        "tag": "srv-28"
+      },
+      {
+        "protocol": "hysteria",
+        "settings": {
+          "address": "zaobasg.890718.xyz",
+          "port": 16435,
+          "version": 2
+        },
+        "streamSettings": {
+          "network": "hysteria",
+          "security": "tls",
+          "hysteriaSettings": {
+            "version": 2,
+            "auth": "dca14e9f-0501-4b65-b740-b801c09fd80c"
+          },
+          "tlsSettings": {
+            "serverName": "zaobasg.890718.xyz%2csg",
+            "alpn": [
+              "h3"
+            ]
+          }
+        },
+        "tag": "srv-29"
       },
       {
         "protocol": "hysteria",
@@ -22477,53 +22569,7 @@
             ]
           }
         },
-        "tag": "srv-26"
-      },
-      {
-        "protocol": "hysteria",
-        "settings": {
-          "address": "23.82.99.162",
-          "port": 2443,
-          "version": 2
-        },
-        "streamSettings": {
-          "network": "hysteria",
-          "security": "tls",
-          "hysteriaSettings": {
-            "version": 2,
-            "auth": "b652305a-0c63-4527-8cb3-0ea582076124"
-          },
-          "tlsSettings": {
-            "serverName": "dal3.freeguard.org",
-            "alpn": [
-              "h3"
-            ]
-          }
-        },
-        "tag": "srv-27"
-      },
-      {
-        "protocol": "hysteria",
-        "settings": {
-          "address": "195.128.101.253",
-          "port": 2443,
-          "version": 2
-        },
-        "streamSettings": {
-          "network": "hysteria",
-          "security": "tls",
-          "hysteriaSettings": {
-            "version": 2,
-            "auth": "b652305a-0c63-4527-8cb3-0ea582076124"
-          },
-          "tlsSettings": {
-            "serverName": "ka2.freeguard.org",
-            "alpn": [
-              "h3"
-            ]
-          }
-        },
-        "tag": "srv-28"
+        "tag": "srv-30"
       },
       {
         "protocol": "hysteria",
@@ -22546,7 +22592,7 @@
             ]
           }
         },
-        "tag": "srv-29"
+        "tag": "srv-31"
       },
       {
         "protocol": "hysteria",
@@ -22569,7 +22615,7 @@
             ]
           }
         },
-        "tag": "srv-30"
+        "tag": "srv-32"
       },
       {
         "protocol": "hysteria",
@@ -22592,7 +22638,7 @@
             ]
           }
         },
-        "tag": "srv-31"
+        "tag": "srv-33"
       },
       {
         "protocol": "hysteria",
@@ -22615,30 +22661,7 @@
             ]
           }
         },
-        "tag": "srv-32"
-      },
-      {
-        "protocol": "hysteria",
-        "settings": {
-          "address": "bgp2.abyssvpn.com",
-          "port": 31152,
-          "version": 2
-        },
-        "streamSettings": {
-          "network": "hysteria",
-          "security": "tls",
-          "hysteriaSettings": {
-            "version": 2,
-            "auth": "0768f4c8-8aaa-4f69-aff7-dcc462b93320"
-          },
-          "tlsSettings": {
-            "serverName": "bgp2.abyssvpn.com",
-            "alpn": [
-              "h3"
-            ]
-          }
-        },
-        "tag": "srv-33"
+        "tag": "srv-34"
       },
       {
         "protocol": "hysteria",
@@ -22661,7 +22684,7 @@
             ]
           }
         },
-        "tag": "srv-34"
+        "tag": "srv-35"
       },
       {
         "protocol": "hysteria",
@@ -22684,7 +22707,7 @@
             ]
           }
         },
-        "tag": "srv-35"
+        "tag": "srv-36"
       },
       {
         "protocol": "hysteria",
@@ -22707,7 +22730,7 @@
             ]
           }
         },
-        "tag": "srv-36"
+        "tag": "srv-37"
       },
       {
         "protocol": "hysteria",
@@ -22730,7 +22753,7 @@
             ]
           }
         },
-        "tag": "srv-37"
+        "tag": "srv-38"
       },
       {
         "protocol": "hysteria",
@@ -22753,7 +22776,7 @@
             ]
           }
         },
-        "tag": "srv-38"
+        "tag": "srv-39"
       },
       {
         "protocol": "hysteria",
@@ -22771,29 +22794,6 @@
           },
           "tlsSettings": {
             "serverName": "vpn-sg-001.fastervpn.world",
-            "alpn": [
-              "h3"
-            ]
-          }
-        },
-        "tag": "srv-39"
-      },
-      {
-        "protocol": "hysteria",
-        "settings": {
-          "address": "179.254.94.184",
-          "port": 8443,
-          "version": 2
-        },
-        "streamSettings": {
-          "network": "hysteria",
-          "security": "tls",
-          "hysteriaSettings": {
-            "version": 2,
-            "auth": "0b396097d052915ef304b40d2bda6a2d"
-          },
-          "tlsSettings": {
-            "serverName": "179.254.94.184",
             "alpn": [
               "h3"
             ]
