@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Собирает sub.json для Happ (структура записей — как в образце xray.json).
+Собирает подписку для Happ (структура записей — как в образце xray.json).
 
 Все серверы из всех источников объединяются в один общий список (без фильтров и лимитов).
 Этот полный список лежит в записи «Автовыбор» (она первая) и в полных копиях под каждым
@@ -20,7 +20,10 @@ from collections import Counter
 from concurrent.futures import ThreadPoolExecutor
 from urllib.parse import parse_qs, unquote, urlparse
 
-OUT_FILE = os.path.join(os.path.dirname(os.path.abspath(__file__)), "output", "xray.json")
+# Файл назван по репозиторию, как в образце: output/<repo>.json (в Actions имя берётся из GITHUB_REPOSITORY)
+_REPO = (os.environ.get("GITHUB_REPOSITORY", "").split("/")[-1]
+         or os.path.basename(os.path.dirname(os.path.abspath(__file__))))
+OUT_FILE = os.path.join(os.path.dirname(os.path.abspath(__file__)), "output", f"{_REPO}.json")
 PROBE = "5m"  # как часто балансировщик проверяет пинг (как в образце)
 UA = "Happ/2.7.0"
 
