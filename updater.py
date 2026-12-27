@@ -505,6 +505,7 @@ def prioritize(outs: list) -> list:
 
 
 MAX_PRUNE = 400  # сколько серверов максимум можно выбросить при проверке ядром
+PRUNE_BUDGET = 90  # секунд на всю проверку ядром; дальше не ждём, остальные серверы оставляем
 
 
 def xray_error(cfg: dict):
@@ -516,7 +517,7 @@ def xray_error(cfg: dict):
         json.dump(cfg, f, ensure_ascii=False)
         path = f.name
     try:
-        r = subprocess.run([xray, "run", "-test", "-c", path], capture_output=True, text=True, timeout=120)
+        r = subprocess.run([xray, "run", "-test", "-c", path], capture_output=True, text=True, timeout=30)
     finally:
         os.unlink(path)
     return None if r.returncode == 0 else (r.stdout + r.stderr)
@@ -529,7 +530,12 @@ def prune_invalid(outs: list) -> list:
         print("[i] XRAY_BIN не задан: проверка ядром Xray пропущена")
         return outs
     outs, reasons = list(outs), []
+    import time
+    started = time.monotonic()
     for _ in range(MAX_PRUNE):
+        if time.monotonic() - started > PRUNE_BUDGET:
+            print(f"[i] проверка ядром заняла больше {PRUNE_BUDGET} с, остановилась; остальное не проверено")
+            break
         err = xray_error(build_config("test", json.loads(json.dumps(outs)), PROBE))
         if err is None:
             break
