@@ -585,6 +585,11 @@ def main():
         sys.exit("Серверов нет, файл не тронут")
     outs = prioritize(outs)
     outs = prune_invalid(outs)
+    # ограничение размера записи: в каждой записи не больше max_per_entry серверов (0 — без лимита)
+    _limit = int(_CFG.get("max_per_entry", 0) or 0)
+    if _limit and len(outs) > _limit:
+        print(f"[i] в записи оставлено {_limit} лучших из {len(outs)} (max_per_entry)")
+        outs = outs[:_limit]
     if not outs:
         sys.exit("После проверки серверов не осталось, файл не тронут")
 
