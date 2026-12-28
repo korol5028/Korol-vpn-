@@ -80,7 +80,7 @@ def b64d(s: str) -> str:
 
 def fetch(url: str) -> str:
     req = urllib.request.Request(url, headers={"User-Agent": UA})
-    with urllib.request.urlopen(req, timeout=40) as r:
+    with urllib.request.urlopen(req, timeout=20) as r:
         return r.read().decode("utf-8", "ignore")
 
 
@@ -466,7 +466,7 @@ def endpoint(out: dict):
         return None
 
 
-def tcp_alive(host: str, port: int, timeout: float = 3.0) -> bool:
+def tcp_alive(host: str, port: int, timeout: float = 2.0) -> bool:
     try:
         with socket.create_connection((host, port), timeout=timeout):
             return True
@@ -480,7 +480,7 @@ def prioritize(outs: list) -> list:
     поэтому он должен быть рабочим, а не случайным."""
     eps = [endpoint(o) for o in outs]
     unique = sorted({e for e in eps if e})
-    with ThreadPoolExecutor(max_workers=128) as ex:
+    with ThreadPoolExecutor(max_workers=256) as ex:
         alive = dict(zip(unique, ex.map(lambda e: tcp_alive(*e), unique)))
 
     def rank(i):
@@ -500,7 +500,7 @@ def prioritize(outs: list) -> list:
 
 
 MAX_PRUNE = 400  # сколько серверов максимум можно выбросить при проверке ядром
-PRUNE_BUDGET = 90  # секунд на всю проверку ядром; дальше не ждём, остальные серверы оставляем
+PRUNE_BUDGET = 45  # секунд на всю проверку ядром; дальше не ждём, остальные серверы оставляем
 
 
 def xray_error(cfg: dict):
@@ -550,17 +550,26 @@ def prune_invalid(outs: list) -> list:
 
 def main():
     loaded, failed = {}, []
-    for name, url in SOURCES.items():  # каждый источник — независимо
+
+    def load_one(item):  # каждый источник — независимо
+        name, url = item
         try:
             servers, skipped = load_servers(fetch(url))
             if not servers:
                 raise ValueError("серверов не найдено")
+            return name, servers, skipped, None
+        except Exception as e:
+            return name, None, None, e
+
+    with ThreadPoolExecutor(max_workers=16) as ex:
+        for name, servers, skipped, err in ex.map(load_one, SOURCES.items()):
+            if err is not None:
+                failed.append(name)
+                print(f"[!] {name}: не загрузился ({err})", file=sys.stderr)
+                continue
             loaded[name] = servers
             note = f", пропущено: {dict(skipped)}" if skipped else ""
             print(f"[ok] {name}: {len(servers)} серверов{note}")
-        except Exception as e:
-            failed.append(name)
-            print(f"[!] {name}: не загрузился ({e})", file=sys.stderr)
 
     outs = collect(loaded)
     if failed:  # недоступный источник не должен приводить к потере серверов
