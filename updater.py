@@ -1,10 +1,9 @@
 #!/usr/bin/env python3
 """
-Собирает подписку для Happ (структура записей — как в образце xray.json).
+Собирает подписку для Happ из списка источников в config.json.
 
-Все серверы из всех источников объединяются в один общий список (без фильтров и лимитов).
-Этот полный список лежит в записи «Автовыбор» (она первая) и в полных копиях под каждым
-прежним названием. Балансировщик leastPing сам выбирает самый быстрый сервер.
+Один общий список всех серверов: запись «Авто выбор» (первая) и полные одинаковые копии
+под остальными названиями из config.json -> names. Пишет output/<имя-репо>.json.
 Только стандартная библиотека Python 3.9+.
 """
 import base64
@@ -21,31 +20,24 @@ from concurrent.futures import ThreadPoolExecutor
 from urllib.parse import parse_qs, unquote, urlparse
 
 # Файл назван по репозиторию, как в образце: output/<repo>.json (в Actions имя берётся из GITHUB_REPOSITORY)
+_CFG_PATH = os.path.join(os.path.dirname(os.path.abspath(__file__)), "config.json")
+_CFG = json.load(open(_CFG_PATH, encoding="utf-8"))
 _REPO = (os.environ.get("GITHUB_REPOSITORY", "").split("/")[-1]
          or os.path.basename(os.path.dirname(os.path.abspath(__file__))))
 OUT_FILE = os.path.join(os.path.dirname(os.path.abspath(__file__)), "output", f"{_REPO}.json")
-PROBE = "5m"  # как часто балансировщик проверяет пинг (как в образце)
+PROBE = _CFG.get("probe", "5m")
 UA = "Happ/2.7.0"
 
 # Источники обрабатываются независимо друг от друга.
 _HERE = os.path.dirname(os.path.abspath(__file__))
-_CFG = json.load(open(os.path.join(_HERE, "config.json"), encoding="utf-8"))
 SOURCES = {}
 for _i, _s in enumerate(_CFG["sources"], 1):
     _host = (urlparse(_s["url"]).hostname or "src").replace(".", "_")
     SOURCES[f"{_host}_{_i}"] = _s["url"]
 
-AUTO_NAME = "🚀 Авто выбор | Лучший пинг"  # всегда первая запись
+AUTO_NAME = _CFG.get("auto_name", "🚀 Авто выбор")
 # Прежние названия записей. Каждая — полная копия «Авто выбор». Порядок и названия можно править здесь.
-OLD_NAMES = [
-    "🇪🇺 📶 LTE | Балансер",
-    "🇳🇱 ⭐ Нидерланды - Стабильный", "🇩🇪 ⭐ Германия - Стабильный",
-    "🇬🇧 👑 Великобритания - Быстрый", "🇷🇺 ⭐ Россия - Стабильный",
-    "🇺🇸 👑 США - Быстрый", "🇵🇱 🟢 Польша - Стабильный", "🇫🇮 🟢 Финляндия - Стабильный",
-    "🇰🇵 💎 КНДР - Секретный",
-    "🇪🇺 📶 LTE - Стабильный", "🇪🇺 🔥 LTE - 2 способ", "🇪🇺 👑 LTE - Быстрый",
-    "🇪🇺 🟢 LTE - 3 способ", "🇪🇺 💎 LTE - Резерв",
-]
+OLD_NAMES = _CFG.get("names", [])
 
 # Домены, которые идут напрямую и через российский DNS (как в образце xray.json)
 RU_DIRECT = """

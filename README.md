@@ -1,34 +1,13 @@
-# VPN subscription aggregator (learning project)
+# Подписка для Happ
 
-Собирает ссылки из `config.json -> sources`, убирает дубли, переименовывает
-серверы по флагу/ключевым словам и пишет `output/sub.txt` и `output/sub_base64.txt`.
-Обновление каждые 30 минут через GitHub Actions.
+Скрипт собирает серверы из источников в config.json и пишет подписку в output/<имя-репо>.json.
 
-Ссылка для клиента:
-`https://raw.githubusercontent.com/<user>/<repo>/main/output/sub_base64.txt`
+- Один общий список всех серверов. Первая запись «Авто выбор» содержит его целиком, записи из names — полные одинаковые копии.
+- Серверы проверяются по TCP, живые vless идут первыми. Ядро Xray (если доступно) выбрасывает серверы, которые не принимает.
+- allowInsecure удаляется из всех серверов.
+- Обновление каждые 30 минут через GitHub Actions (.github/workflows/sub.yml).
 
-## Автовыбор
-`output/clash.yaml` — конфиг для Clash/Mihomo-клиентов с группами:
-`⚡ Авто выбор` (самый быстрый из всех), `📶 Авто LTE` (только LTE-серверы),
-`🚀 Выбор` (ручной выбор). Проверка задержки каждые 5 минут.
+Ссылка для Happ:
+https://raw.githubusercontent.com/<логин>/<репо>/main/output/<репо>.json
 
-## JSON
-`output/servers.json` — все серверы списком: name, protocol, server, port, lte, link.
-
-## Работа с GitHub
-```
-git init
-git add .
-git commit -m "init"
-git branch -M main
-git remote add origin https://github.com/<user>/<repo>.git
-git push -u origin main
-```
-Дальше: правишь `config.json` (источники, правила) -> commit -> push.
-Запуск вручную: вкладка Actions -> update-subscription -> Run workflow.
-Перед своими правками: `git pull` (бот коммитит в output/).
-
-## Автовыбор для Happ
-`output/xray.json` — JSON-массив конфигов Xray: `⚡ Авто выбор` (балансировщик leastPing,
-до AUTO_MAX серверов, чередуя источники), `📶 Авто LTE`, затем по конфигу на каждый сервер.
-Ссылка: `.../output/xray.json`
+Настройки в config.json: probe (интервал пинга), auto_name (название первой записи), names (названия копий), sources (ссылки).
